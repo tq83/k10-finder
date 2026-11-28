@@ -1,0 +1,8 @@
+# Nov 27 phase 2: browser results (scan_browser_nov27.json, 45 entries) deduped vs listings.json (+removed) and seen list.
+# Truly new in-range 4x4: NONE. Merged batch = new_nov27_exec.json (phase 1: k10-272 BaT 1973 K20 + 14 CCD price/notes updates), removed k10-219, k10-233.
+# Published 3d75e13 (exit 3 -> Render trigger_deploy dep-dc4q8duc6qcc73eijojg -> publish.sh --wait LIVE, 173 listings, 33 comps).
+# Cross-posts (same price as tracked): eBay 147700302109=k10-30/223; eBay 147698268079=k10-31; eBay 147695071362=k10-224; eBay 257872601263=k10-98/212;
+#   eBay 147690453952 & classic CKL147S114116=k10-170 (GR $29,900, eBay/classic $30,110); classic 1968 KE148J114367 alt URL=k10-230; classic Mankato=k10-38; Runnemede=k10-99.
+# Tracked & unchanged: k10-15, 269, 271, 258, 256, 191, 244, 205, 220, 87, 68, 102, 103, 263; Mecum k10-151/259/264 (no price).
+# Seen, not added: Mecum 1181996 (J142, 2WD cab on 4x4 chassis), 1181937 (V529), 1184853 (L200, 540 resto); St George UT $18,500 (below range); out-of-range Hemmings.
+# Notes only: FB San Diego 1982 C10 LS $36,840 (2WD).
