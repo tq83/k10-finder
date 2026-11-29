@@ -1,0 +1,27 @@
+# Nov 29 phase 2 (Sun, morning run, Arizona time MST). Browser results scan_browser_nov29.json (9 entries) deduped vs listings.json (listings+removed+comps) and the seen list.
+# Batch merged: new_nov29_combined.json = phase 1 new_nov29_exec.json (k10-276 + k10-265/34/80/244/226 updates) + browser updates + 2 new eBay trucks.
+# Merge: --remove k10-04, k10-11, k10-213 (sold/off market), k10-275 (dup of k10-226), k10-205 (dup of k10-188). No --sold args. Args in run_args_nov29.txt.
+# Result: added k10-276, k10-277, k10-278; updated 11; removed 5; 172 active, 34 comps.
+# Publish: commit c884fd7, exit 3 -> Render trigger_deploy dep-dc64c14ipgvc73bp1aa0 -> publish.sh --wait LIVE (172 listings, updated 2026-11-29T08:31:39-07:00).
+
+## FB (all opened by browser run)
+# 1460058778925188 Tucson 1987 K10 $39,999 = k10-90 relist (from Nov 28). Unchanged. Notes refreshed.
+# 1095151700165442 Rimrock 1976 $20,000 = k10-243. Unchanged.
+# 1755903148835705 Yuma 1980 $45,000 = k10-266. Unchanged.
+# 936549639389056 Fountain Hills/Mesa 1985 LS $36,000 = k10-242. Unchanged.
+# 1991347678969909 Litchfield Park 1983 GMC LS $45,000 OBO = k10-260. Unchanged; 4x4 still not stated.
+# 1850335916210100 Phoenix 1978 C10 $25,000 OBO = NOT ADDED (2WD C10, out of scope). Not added to seen list.
+
+## eBay (confirmed via WebFetch; curl gets a bot wall, not bypassed)
+# 147703276739 1986 K10 Silverado SB 4x4 $28,500 OBO, 74,353 mi, McAllen TX, VIN 1GCEK14H9GF445513 = NEW k10-277. AutoCheck 16, 9 owners, title+accident "Minor Issue"; empty description.
+# 820411354064 1983 K10 Scottsdale Vortec swap $49,995 OBO, Fast Lane Classic Cars St. Charles MO, VIN 1GCEK14H8DF356415 = NEW k10-278 (Hemmings 2980787 is the same truck; never tracked). 391 mi shown -> mileage null.
+# 128222861721 1979 K-10 Bonanza $36,500 OBO, Classic Auto Mall Morgantown PA, VIN CKL149F418381 = RELIST/cross-post of k10-188 (CC 2123916; earlier eBay 128173712980). No price change.
+#   Hemmings 2976738 (k10-205) is the same truck -> k10-205 removed as a duplicate of k10-188.
+
+## CCD 432347 check
+# https://www.classiccardeals.com/Listing/432347/1973-GMC-CK-2500-Series-4WD.aspx was carried by k10-275 (added Nov 28). Page still live at $38,999, stock AMS49601 = same stock already noted on k10-226 (VIN TKY143F716312 = half-ton K15, CCD mislabels it 2500).
+# Kept k10-226 (classic.com, Drive The Coast, now Pending Sale), removed k10-275, put the CCD URL/price in k10-226 notes.
+
+## Hemmings 2945328 / 2919302 (redirect to search): not in listings, removed, comps or seen list -> nothing to remove.
+
+## Seen list: +5 URLs (Craigslist k10-276, eBay 147703276739, eBay 820411354064, Hemmings 2980787, eBay 128222861721). 522 -> 527 lines.
