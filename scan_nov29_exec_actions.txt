@@ -1,0 +1,70 @@
+K10 ALERT SCAN, PHASE 1 (executor), Sun Nov 29 2026, ~8:30 AM Arizona time (MST)
+Batch: new_nov29_exec.json (1 new + 5 updates, 0 comps). NOT merged, NOT published, seen list NOT edited.
+
+== DRY RUN (batch only) ==
+added 1: k10-276
+updated 5: k10-265(price,notes), k10-34(price,notes), k10-80(price,notes), k10-244(price,notes), k10-226(redFlags,notes)
+removed 0: -
+now 175 active listings, 34 comps
+dry run: nothing written
+
+== DRY RUN WITH PLANNED ARGS ==
+added 1: k10-276
+updated 5: k10-265(price,notes), k10-34(price,notes), k10-80(price,notes), k10-244(price,notes), k10-226(redFlags,notes)
+removed 4: k10-04, k10-11, k10-213, k10-275 [removed (gone/sold elsewhere)]
+now 171 active listings, 34 comps
+dry run: nothing written
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_nov29_exec.json \
+  --remove https://classiccars.com/listings/view/2034960 \
+           https://classiccars.com/listings/view/2119290 \
+           https://www.classic.com/veh/1985-chevrolet-k10-short-bed-pickup-12gcek14h2f115-pP3J3oW/ \
+           https://www.classiccardeals.com/Listing/432347/1973-GMC-CK-2500-Series-4WD.aspx
+(no --sold args today: no sold prices published)
+Removal reasons:
+ - k10-04  1984 K10 Hemphill TX $25,000 (CC 2034960): ClassicCars.com says "This vehicle has been sold". No price given.
+ - k10-11  1967 K10 CCD stock 431398 $27,000 (CC 2119290): ClassicCars.com says sold. No price given.
+ - k10-213 1985 K10 Muscle Car Jr. $24,890: CLASSIC.COM shows it off market ("sold or removed"), and it's no longer on the dealer's own pickup inventory page (musclecarjrinc.com/pickup-trucks-for-sale-b100030 lists only SSR, El Camino, S-10s, D100, F-150s).
+ - k10-275 CCD 432347 "1973 GMC C/K 2500" $38,999: DEDUPE MISS from Nov 28. It's the same truck as k10-226 (same CCD stock AMS49601/listing 432347 already noted on k10-226 as a cross-post with identical photos; VIN TKY143F716312). k10-226 is now Pending Sale. Optional: drop this arg if phase 2 would rather keep the CCD copy.
+
+== NEW ==
+k10-276  1975 Chevrolet K10 Silverado short bed 4x4, 350 V8, 4-speed manual, $21,000 ask
+  Colorado Springs, CO (Craigslist, private; posted Sat Nov 28 8:45 AM AZ)
+  https://www.craigslist.org/view/d/colorado-springs-1975-chevy-silverado/qDNW89snePPhL1hwjgLWDi
+  163k "original miles" per seller, 2nd owner. Says "no major rust". Original window sticker, brochure and sales order. Clean title. Paint listed as "custom".
+  Red flags: high miles. "No major rust" suggests some rust. Likely repainted. Very short ad. Seat cover hides the seat. Firm seller (cash/cashier's check, no lowballers). About 800 mi away.
+  Take: great value at $21k if the rust really is minor and it's documented (comps: BaT '79 K10 CD $18,000 11/19; k10-265 '77 K10 bid $21,000 today).
+  Dedupe: no 1975 K10 in listings, removed or seen; not a relist.
+
+== RELISTS ==
+none
+
+== PRICE / STATUS CHANGES ==
+ - k10-265 BaT 1977 K10: bid $19,000 -> $21,000 (14 bids, ~1,448 watchers). ENDS TODAY Sun Nov 29 at 11:44 AM AZ (not ended at scan time).
+ - k10-34  CC 1986 GMC K1500 (CCD consignment): $22,995 -> $24,900 (RAISED)
+ - k10-80  CC 1977 GMC K15, St. George: $13,999 OBO -> $13,500 OBO (under $20k floor)
+ - k10-244 eBay 1979 K10 383 stroker, Puyallup WA: $38,500 OBO -> $37,000 OBO (eBay updated Nov 27)
+ - k10-226 classic.com 1973 GMC K1500 Sierra Grande (Drive The Coast): now "Pending Sale", no price shown. If it sells, remove next run.
+
+== AUCTIONS ==
+ - k10-272 BaT 1973 K20 No Reserve: $23,500, 11 bids. No change. Ends Thu Dec 3 at 11:28 AM AZ.
+ - BaT live (744 lots): no other K-series pickups. BaT completed: nothing new since Nov 27.
+ - Mecum k10-151 live (Kissimmee, Jan 8 2027). Barrett-Jackson Scottsdale 2027 docket still "Coming soon".
+
+== WATCH / NOT ADDED ==
+ - Davis Auto: coming soon / no price: 78C9442 1978 K10 (18,105 mi), 83C1087T 1983 K10 Stepside, 86G3704 1986 GMC, 87C0988T R10 4x4 "COMING SOON $34,800"; 87C0736C V10 is tracked (k10-142). On davis4x4.com, the 1985 K-10 (85C8859, $55,000 on main site) and the 1980 K-20 show no price.
+ - Out of scope/range: CL ABQ 1967 Suburban K10 $16,500; CL Payson 1963 K10; CL Tucson 1986 C10s; CL Vista C10/C20; CCD 1987 K20 $13,900; CCD 1979 K1500 $14,900; Vanguard K-series $129,900+; K5 Blazers (BaT/Down South).
+
+== CHECKED LIVE, NO CHANGE ==
+CCD: all 29 tracked, same prices; Chevy/GMC pages 1-3 have nothing new. ClassicCars.com: remaining 34 tracked unchanged. Bird (k10-126 $39,000, k10-121 $49,000). GR (k10-170 $29,900; CC k10-06/30/31). Streetside (k10-165, k10-68 $48,495). WWV (k10-187 $26,900; k10-13 live, price not shown in fetch). Sparky k10-193 $29,900. B&B all tracked. Fourbie all 9. DMG k10-28 $39,990. Rickie's k10-46 $19,995. Wild About Cars k10-268 $20,000. Craigslist k10-199/207/209/210/211/234/261. Hagerty k10-176/177 (searches show nothing new). eBay k10-191 $39,995, k10-258 $28,500, k10-262 $50,495, k10-271 $30,900. classic.com k10-223 $26,110, k10-224 $28,900, k10-225 $45,000, k10-227 $36,000, k10-230 $39,900, k10-267 $29,500. Down South, Duc, PC Classic, Canyon State, Cars & Bids: nothing new in scope. Craigslist search: ~28 SW/West areas x 11 queries, $15k-55k.
+
+== UNCHECKED / BLOCKED ==
+ - 403 even via WebFetch: Unique Classic Cars, Gateway Classic Cars (incl. Scottsdale), Volo, Fast Lane page 2+ (page 1 only reaches 1964 models)
+ - classic.com search: 500 error (tracked pages were checked individually)
+ - Captcha (not bypassed): carsforsale k10-105, k10-212, k10-228
+ - Timed out: eBay k10-256, k10-263
+ - Hemmings: only titles load, so live but price unconfirmed (k10-134, 135, 138, 173, 205, 220)
+ - Mecum k10-259/264/273/274: not individually rechecked
+ - ClassicCars.com newest-listings scan: partial (search sort/keyword filters don't work)
+ - Facebook Marketplace: skipped (needs the browser pass)

@@ -1,0 +1,44 @@
+# Nov 28 phase 2 (Sat, morning run, Arizona time MST). Browser results scan_browser_nov28.json (20 entries) deduped vs listings.json (listings+removed+comps) and the seen list.
+# Batch merged: new_nov28_combined.json = phase 1 new_nov28_exec.json (k10-273 CCD 1973 GMC K2500 + k10-265/272/165 updates) + browser updates + 2 Mecum lots.
+# Merge: --sold BaT 1987 V10 (k10-257) = $46,000 (now a comp); --remove Duncan k10-74 (no price posted 2 runs in a row).
+# Result: added k10-273, k10-274, k10-275; updated 11; 174 active, 34 comps.
+# Publish: commit 46e36ec, exit 3 -> Render trigger_deploy dep-dc5fecd6e07s73ajc3k0 -> publish.sh --wait LIVE (174 listings, updated 2026-11-28T08:43:42-07:00).
+
+## FB (all opened by browser run)
+# 1460058778925188 Tucson 1987 K10 $39,999 = RELIST of k10-90 (1987 Silverado, Tucson, blue/black, 383, auto, 8in lift, 37s on 26x16, big stereo, A/C, cash-or-trade). Price cut $45,000 -> $39,999.
+#   Seller story conflicts (1 owner now vs 2 earlier; miles 2,363 FB field vs 31,450/43,000 earlier). Updated k10-90 (price, notes, redFlags). Not a new truck.
+# 1095151700165442 Rimrock 1976 $20,000 = k10-243 (same URL). Live, unchanged price. Notes refreshed.
+# 1755903148835705 Yuma 1980 $45,000 = k10-266 (same URL). Live, unchanged. Notes/redFlags refreshed.
+# 936549639389056 Fountain Hills/Mesa 1985 LS $36,000 = k10-242 (same URL). PRICE CUT $42,500 -> $36,000; valueRating fair -> great.
+# 1991347678969909 Litchfield Park 1983 GMC LS $45,000 = k10-260 (same URL). Already $45,000 in listings (the $49k struck price was the earlier cut). Still 4x4 unconfirmed. Notes refreshed.
+# FB photo URLs from today included in the batch; fetch_photos/merge kept the already-localized photos (0 relocalized), so cards still show saved photos.
+# Search cards NOT opened (not added, not put in seen): 1461020469460750 Yuma 1987 K10 stepside $18,000 (below range), 1679030173915706 Huachuca City 1986 C10 $31,000 (2WD likely).
+#   Already seen: 1142964134993766 (=k10-236), 1739411823824119, 990179857500798. Earlier FB 2408889663217411 (k10-269), 4469633756641975, 1119372294524005, 1151696671183050 not in today's searches; status unconfirmed, left as is.
+
+## eBay
+# 287745076496 1979 Bonanza $29,500 = k10-263, unchanged (no update needed; engine now said to be matching-numbers 350 per browser capture, not merged).
+# 147701678959 GR 1977 K-10 $30,110 = k10-170 (GR site $29,900). New eBay item id (3rd). Notes updated, URL added to seen.
+# Search-results repeats: all previously seen/tracked; 307280953935 1980 K-20 $29,500 was already in seen list (not tracked earlier; left alone).
+
+## Hemmings
+# 2977864 1970 K10 De Witt IA $39,997 (Thiel) = k10-229 (ClassicCars CC-2125286, same dealer/price). Added Hemmings lead photo to k10-229 (it had none) + details.
+# 2976033 1967 North East PA $43,991 = k10-173, unchanged.
+# 2972096 1981 Denver $22,900 = k10-13 (Worldwide Vintage), unchanged.
+# 2965561 1972 K10 Runnemede NJ (Gateway Philadelphia) $49,000 on Hemmings: browser note "same as eBay 168877631525" is WRONG (that eBay is a 1968 K10 in O'Fallon IL).
+#   NOT ADDED: same truck (stock 2140-PHY, 10,332 mi, 350/4-spd) is $56,000 on carsforsale/Keysy/Hypercars (over budget), and its VIN CCE242J143718 decodes as a 2WD C20, not a factory K10.
+#   Hemmings page itself is behind a Cloudflare check (not bypassed). Already in seen list since Nov 9.
+# 2976683 1972 Volo $59,998: out of range.
+# k10-220 Hemmings 1976 Lithia Springs still $50,495 per Classic.com card; Streetside (k10-165) now $48,495. Note added to k10-220.
+
+## Classic.com
+# List view only. $10,270 1984 K10 Fort Wayne card = price artifact, NOT added. 1978 Morgantown $16,500 below range. Rest = tracked cars at same prices.
+
+## Mecum Kansas City 2026 (Dec 3-5)
+# 1186141 1978 K10 Cheyenne SB 4x4, Lot F194 Fri Dec 4: NEW -> k10-274 (VIN CKL148S153445, frame-off 2026, 385hp crate 350, TH350, NP203).
+# 1180759 1985 K10 4WD, Lot F105 Fri Dec 4: NEW -> k10-275 (VIN 1GCEK14H9FS132953, Goodwrench 350, auto, A/C).
+#   Added like k10-151/259/264: priceType ask, price null, auctionEnd null (Mecum gives a sale day, no per-lot time; I didn't make one up), date/lot in redFlags.
+#   Photos: Mecum lot pages return 403 to curl (not bypassed), so imageUrls empty.
+# 1184865 1985 K10 ZZ502 frame-off (Lot S223 Sat Dec 5): NOT ADDED. 4WD isn't stated outright (4.88 gears "front and back" and 3-link front imply 4WD); ZZ502/4-link/Fox build on 37s will very likely hammer well over $50k. Put in seen list.
+# Previously tracked Mecum (Kissimmee Jan 2027) lots still in search; not re-verified.
+
+## Cars & Bids: no live K10 auctions.
