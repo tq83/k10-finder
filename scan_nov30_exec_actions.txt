@@ -1,0 +1,68 @@
+K10 ALERT SCAN, PHASE 1 (executor), Mon Nov 30 2026, ~8:30 AM Arizona time (MST)
+Batch: new_nov30_exec.json (0 new + 7 updates, 0 comps). NOT merged, NOT published, seen list NOT edited.
+
+== DRY RUN (batch only) ==
+added 0: -
+updated 7: k10-272(price,notes), k10-62(price,notes), k10-220(price,notes), k10-18(notes), k10-21(notes), k10-278(notes), k10-277(price,notes)
+removed 1: k10-265 [auction ended]
+now 171 active listings, 34 comps
+dry run: nothing written
+
+== DRY RUN WITH PLANNED ARGS ==
+added 0: -
+updated 7: k10-272(price,notes), k10-62(price,notes), k10-220(price,notes), k10-18(notes), k10-21(notes), k10-278(notes), k10-277(price,notes)
+removed 3: k10-244 [removed (gone/sold elsewhere)], k10-263 [removed (gone/sold elsewhere)], k10-265 [sold $28500]
+now 169 active listings, 35 comps
+dry run: nothing written
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_nov30_exec.json \
+  --remove https://www.ebay.com/itm/198768393742 \
+           https://www.ebay.com/itm/287745076496 \
+  --sold https://bringatrailer.com/listing/1977-chevrolet-k10-pickup-20/=28500
+Removal reasons:
+ - k10-265 BaT 1977 K10 (--sold 28500): SOLD for $28,500 on Sun Nov 29, 27 bids, winner Tiretrend; ended about 11:47 AM AZ. Note: --sold stamps soldDate as the merge date (2026-11-30), but the real sale date is 2026-11-29. Phase 2 can fix that in the comp if it wants.
+ - k10-244 eBay 1979 K10 383 stroker, Puyallup WA, $37,000 OBO: eBay says "ended by the seller ... because there was an error in the listing" (shown as Sun Nov 29 5:27 AM, time zone not given). This seller has relisted this truck before (198688844246 -> 198768393742), so watch for a relist.
+ - k10-263 eBay 1979 K10 Bonanza, Owingsville KY, $29,500 OBO: eBay says "ended by the seller ... because the item is no longer available" (shown as Sat Nov 28 1:02 PM, time zone not given). No sale price, so no comp.
+
+== NEW ==
+none. Every in-scope truck I opened is already in listings.json, removed, comps or the seen list.
+
+== RELISTS ==
+none. Watch for a relist of k10-244 (seller ended it because of "an error in the listing").
+
+== PRICE / STATUS CHANGES ==
+ - k10-277 eBay 1986 K10 Silverado, McAllen TX: $28,500 OBO -> $25,000 (no Best Offer shown now; revised Nov 29 at 1:29 PM AZ). AutoCheck 16, 9 owners, title and accident "Minor Issue" are still flagged.
+ - k10-62 CC 1977 GMC Sierra Grande 15 (CCD): $22,895 -> $24,900 (RAISED)
+ - k10-220 Hemmings 1976 K10, Lithia Springs GA: $50,495 -> $48,495 (from the Hemmings search page). Now matches Streetside k10-165, which is the same truck.
+ - k10-18 CCD 1987 K10 Silverado (AZ truck): the CCD listing page now redirects to CCD's inventory page. The same truck is still live on ClassicCars.com, CC-2107633 at $29,900. Kept for now; recheck next run (possibly sold).
+ - k10-244 eBay 1979 K10 383 stroker: ENDED by seller ("error in the listing"). Removal planned above.
+ - k10-263 eBay 1979 K10 Bonanza: ENDED by seller ("no longer available"). Removal planned above.
+ - Cross-posts noted (no price change): k10-278 Fast Lane 1983 K10 is also CC-2130738 (same VIN, $49,995). The CC copy confirms a 6.0L Vortec, 4L60E, GM 10-bolt and a 2in Rough Country lift. k10-21 CCD 1977 GMC K15 is also CC-2130103 (same stock 430922, $45,995, "~70K original miles").
+ - k10-226 classic.com 1973 GMC K1500: still "Pending Sale", no price.
+
+== AUCTIONS ==
+ - k10-265 BaT 1977 K10: SOLD $28,500 on Sun Nov 29 (27 bids; the last scan saw $21,000/14 bids). Ended about 11:47 AM AZ after late-bid extensions. Use as a comp.
+ - k10-272 BaT 1973 K20 No Reserve, Fort Wayne IN: $23,500/11 bids -> $27,000/12 bids (high bidder 2wheeladvr). Ends Thu Dec 3 at 11:28 AM AZ. Last July it was bid to $39,500 on BaT without selling.
+ - BaT live: no other K-series pickups. BaT completed: only k10-265 is new.
+ - Cars & Bids: no live K-series. Barrett-Jackson Scottsdale 2027 (Jan 23-31) docket still says "Coming soon". Mecum is left to the browser pass.
+
+== WATCH / NOT ADDED ==
+ - Davis Auto: same stock as yesterday. Coming soon / no price: 1987 R10 4x4, 1987 V10, 1986 GMC C/K 1500, 1983 C/K 10 Stepside, 1978 K10. davis4x4.com 86G6999 is $39,995, same as the main site (k10-270). davis4x4.com shows no price for the 1985 K-10 ($55,000 on the main site) or the 1980 K-20. k10-249 (1271812) is live at $29,500 but isn't on Davis's square-body page.
+ - Out of scope/range: Gateway STL CC-2129482 1984 GMC Sierra ($49,000; VIN 2GTDC14H = 2WD, LS3); CC-2127221 1987 GMC Sierra (R-series 2WD, Premier Auction Dec 3-5); CC-2118366 1987 K10 Silverado $60,000 (over budget; already seen); CC-2094123 1979 GMC K1500 $14,900; CL ABQ 1967 Suburban K10 $16,500; CL Payson 1963 K10 $32,500; CL Tucson 1986 C10s; CL Modesto/Roseville/Tucson K30s (already seen); Duc 1987 R20 Suburban; Vanguard 1969 GMC 1500 4x4 $129,900; Fast Lane 1952 Chevy 6400 4x4.
+ - Hemmings titles I couldn't verify (the search shows no links): "1984 K10 Scottsdale 4X4 $29,995" (looks like the old Streetside ad, sold Jan 2026), "1972 K10 $49,000", "1972 K10 $59,998", "1979 K10 Silverado $13,900".
+ - Hagerty search: the 1986 K10 at $29,900 is already in the seen list. The 1984 K10 at $16,900 is under the floor. The others are K5 Blazers.
+ - k10-256 eBay 1983 K10, $44,999 OBO: no change. The AutoCheck 3 / 25 owners / title "Minor Issue" are already in redFlags.
+
+== CHECKED LIVE, NO CHANGE ==
+CCD: 27 tracked unchanged (k10-18 aside); Chevy/GMC pages 1-3 have nothing new. ClassicCars.com: all 38 tracked opened one by one with WebFetch (curl gets 403 today); 37 unchanged, including k10-80 at $13,500 OBO. Bird (k10-121 $49,000, k10-126 $39,000). GR k10-170 $29,900 (the CC copy shows $30,110). Streetside (k10-165, k10-68 $48,495). WWV (k10-187 $26,900; k10-13 live, but the fetch doesn't show a price; CC/Hemmings show $22,900). Sparky's k10-193 $29,900. B&B: all 72 links unchanged. Fourbie: all 9. DMG k10-28 $39,990. Rickie's k10-46 $19,995. Wild About Cars k10-268 $20,000. Craigslist: all 8 tracked unchanged; the ~28-area search found nothing new in scope. Hagerty k10-176 $33,995, k10-177 $39,500 OBO. eBay k10-191 $39,995 OBO, k10-256 $44,999 OBO, k10-258 $28,500 OBO, k10-262 $50,495, k10-271 $30,900, k10-278 $49,995 OBO. classic.com: k10-223 $26,110, k10-224 $28,900, k10-225 $45,000, k10-227 $36,000, k10-230 $39,900, k10-267 $29,500; the 3rd-gen K10 market page (newest first) shows nothing that isn't already tracked or seen. Hemmings k10-134/135/173 live with prices on the search page. Down South, Duc, PC Classic, Canyon State (4 cars, no trucks), Fast Lane page 1, Vanguard: nothing new in scope.
+
+== UNCHECKED / BLOCKED ==
+ - Gateway Classic Cars: WebFetch loads, but the make/location/keyword filters are ignored, so I only saw the newest ~30 (one K-series: the 2WD 1984 GMC above). The Scottsdale showroom wasn't checked on its own. Two unidentified Gateway Chevys weren't opened (1969 Chevrolet $53,000 PHY 2201; 1970 Chevrolet $46,000 KCM 1521).
+ - Unique Classic Cars: the keyword filter is ignored, so the list is sorted by year and the fetch stops at 1949. Not checked for K-series.
+ - Volo: WebFetch only returns the museum homepage. Inventory not checked.
+ - Fast Lane: page 1 only reaches 1964 models.
+ - Captcha (not bypassed): carsforsale k10-105, k10-212, k10-228.
+ - Hemmings: k10-138 isn't on search page 1, and detail pages load titles only. k10-205 not confirmed.
+ - Mecum k10-259/264/273/274, Facebook Marketplace and eBay search: left to the browser pass.
+ - Seen-list store file gave EAGAIN errors; dedupe used the asset copy (01M8PH27RGNRKAEACCEAWPY1MV.txt), read-only.

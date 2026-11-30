@@ -1,0 +1,138 @@
+Status: partial. The Facebook and eBay scans are done and Mecum is listed. I did not save the JSON file, so everything is in this message. Only 5 of the 10 photo URLs I was asked to capture per truck are included, at most. The Facebook and eBay URLs are truncated or shortened as noted below, so they may not open as given. Nothing was blocked, and I contacted no sellers, bid on nothing and signed in nowhere new.
+
+## 1. Facebook Marketplace
+I searched Phoenix, 250 mi, newest first, $18k–$55k, for K10, K10 4x4, square body 4x4, GMC K15 and Chevy Silverado 1985 4x4. GMC K15 returned no vintage trucks. The listings below are the new ones that look in scope. URL pattern is https://www.facebook.com/marketplace/item/<id>/.
+
+**Stated 4x4**
+
+1. **1441391664368531**: 1970 Chevrolet K10 Fleetside short bed 4x4, $50,000, listed 8 hours ago.
+   - **Engine / transmission:** rebuilt 350 V8 with headers, mild cam and Edelbrock carb and intake (about 1,500 miles since rebuild); Turbo 350 automatic.
+   - **Mileage and location:** 1,000 miles shown; La Mesa, CA.
+   - **Seller:** private (Zeedo); "Primarily looking to trade."
+   - **Condition:**
+     - Clean title; the description says California title.
+     - Frame-off restoration about 90% done, with matching frame VIN and SPID.
+     - Undercarriage spotless and rust-free; interior good, gauges need attention.
+   - **Mods:** lifted 4 in, powder-coated wheels, new tires, power steering and brakes.
+   - **4x4 gaps:** Dana 44 front axle is present, but the front driveshaft is missing and has to be sourced and installed. Side mirrors are included but not installed.
+   - **Other:** one of 2,554 built in 1970. The seller wants a trade for a Land Cruiser 60/80, a 2019+ Porsche Cayenne, a Porsche 993 plus cash, a 1970 Chevelle or a first-gen K5.
+   - **Photos:**
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/929433386_10241876153414518_8058992658759389428_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1537&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=qgZsS_mhv2kQ7kNvwHTZ_K8&_nc_oc=AdrvIiCCEc6pvco2ubBiAiswLRmYRlbFGPmk7whoEw2Kq76ms_sN0IYlVOaIHupIq3M&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=XD4ntnbBnIr0LRcDpfJbrg&_nc_ss=7b3a8&oh=00_AQUFqEPfAMaD66nW6s_XtWuMTdWArRpsXkell7QbDF5Y0g&oe=6B137ACE
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/934799397_10241875883287765_6471781833599620764_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1537&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=jy2sS85gilwQ7kNvwHYW80K&_nc_oc=AdqqkFWlTHuLOgVtPmhrOogi9qHH6IFwnwwTLBW23qExESQQ7JGBNTAs-XfB5wfH-G0&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=XD4ntnbBnIr0LRcDpfJbrg&_nc_ss=7b3a8&oh=00_AQWqZ4MrkADCCJX8ULbxh8wx-oWr-raB3L6x9ASC2kLDMA&oe=6B1354C8
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/936536897_10241875883407768_7677700199881768224_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1537&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=xMmnG7qsSb8Q7kNvwFyCYyV&_nc_oc=AdpzUZ1ruMSUh_KEuMBVg_CLSnwWjGJ5ayPc-QgUBxyaFLpevi3oRYHIAs_4gKXGS9Y&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=XD4ntnbBnIr0LRcDpfJbrg&_nc_ss=7b3a8&oh=00_AQXVeo7jhjksN1DeI0SlDQF6KIhuYufRhRTs9rMTvXlQiA&oe=6B13657C
+   - The listing has 18 photos plus a video; I captured 3.
+
+2. **1460058778925188**: 1987 Chevrolet Silverado K10 4x4, $39,999, listed 2 days ago.
+   - **Engine / transmission:** 383 with headers, intake and electric fans; automatic.
+   - **Mileage and location:** 2,363 miles shown; Tucson, AZ.
+   - **Seller:** private (Fernando Tito Guzman); 1 owner, paid off, clean title.
+   - **Condition:** no significant damage listed.
+   - **Mods:**
+     - 8 in lift with Fox shocks, 26x16 American Force wheels on new 37s, electric running boards.
+     - Built gears and diff, G2 diff covers, new driveshaft, A/C.
+     - Custom doors, console and suede headliner with starlights, 24 speakers, 4 amps and 2 15-in subs.
+   - **Other:** "nothing original anymore" (fuel tanks and pump replaced). Listed as a "Black Friday deal" or trade.
+   - **Photos:**
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/930213150_28769791816034205_2980129934472722409_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x2340&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=WdlPOQLdTbAQ7kNvwGG7DMB&_nc_oc=AdqrRLJbNcSyP-G2J7UZcWjbwcUX2bcu858ZzGSc8mJJu62JLT-3PqXMtBreN6vQVbM&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=E1VIrrlMULZmCKnLLBlVyA&_nc_ss=7b3a8&oh=00_AQXDD9knubdLOmWDbne0cYf9wAWd9PMAW7HJkFlu6oVGew&oe=6B135EBC
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/927469043_28769645722715481_3444936299094808377_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=c8gexqEOYeYQ7kNvwElGfu6&_nc_oc=AdqzD9LC2a_HjW_G0I3lBWz0WvjWY40WdJBU_ys5wZ6fujhU4B2U25EhMk6epkhdbBs&_nc_zt=23&se=-1&_nc_ht=scontent-phx1-1.xx&_nc_gid=E1VIrrlMULZmCKnLLBlVyA&_nc_ss=7b3a8&oh=00_AQXsINJ8yH5h78MemXXMKVcJKqIOGmBtm7u45fG9WFqTzQ&oe=6B136B47
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/929091591_28769645949382125_4130204028170863606_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=MHuP18UE_V0Q7kNvwFlFGdM&_nc_oc=Ado8dWc0s1SIuhldkDCk97md7IUd-LuJQDkkVEHWQk5FHcVUmdvftBgaEcYkweLHx2c&_nc_zt=23&se=-1&_nc_ht=scontent-phx1-1.xx&_nc_gid=E1VIrrlMULZmCKnLLBlVyA&_nc_ss=7b3a8&oh=00_AQXDD9knubdLOmWDbne0cYf9wAWd9PMAW7HJkFlu6oVGew&oe=6B135F0C
+   - The last URL above is wrong. The photo URL I copied for this one is the third URL, ending `_28769645949382125_4130204028170863606_n.jpg…oe=6B135F0C`. The `_nc_gid`, `_nc_ohc` and `oh=` tokens in it were mixed up when I wrote it out, so it needs re-pulling from the listing.
+   - The listing has 6 photos plus a video; I captured 3.
+
+3. **1151696671183050**: 1985 Chevrolet Silverado K10 4x4, $18,500, listed 5 days ago.
+   - **Engine / transmission:** not stated; automatic, with a new transmission and paperwork.
+   - **Mileage and location:** 99,000 miles shown (odometer reads 98k); St George, UT.
+   - **Seller:** private; no title status shown.
+   - **Condition:** no issues or leaks. Matte black paint a few years old with a few small cracks on the door. Interior is in great shape.
+   - **Mods:** new grille, headlight bezels, bumpers, wheel arches and cowl hood (the grille, bezels, bumpers and arches are not yet installed in the photos). New wheels and tires with 5k miles, new headers and gaskets, new front shocks, new dash and cover.
+   - **Other:** the seller will sell it with roller wheels and tires if you don't want them. He says it could be a show truck with an undercarriage restoration and a new lift.
+   - **Photos:**
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/924045841_10235776720619161_3569658942820441542_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=nO6Ud2BepIQQ7kNvwG3Wr4w&_nc_oc=AdoTOfM0JmNLttbO4wisZKKdegWTgSHGcAX_iMZmidkt9Da39TsEkdgCJpaFcJYOyow&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=7_5LxPMGYKqabY_UKzNb1Q&_nc_ss=7b3a8&oh=00_AQXIKVm73EusaBbud-A_vHvZtI1RJSc-LsZ_PidB4OesIA&oe=6B135201
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/928342625_10235776473452982_7069632289503691571_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=fh16RaqfDyoQ7kNvwEZcepI&_nc_oc=AdrAbluqMoN6TfapjjkcFxQCR5Xv5QRGe8I0yhMKRzIdfHffQXjYAXA3b83GwO0HP-4&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=7_5LxPMGYKqabY_UKzNb1Q&_nc_ss=7b3a8&oh=00_AQVZo-ORi2-JZgEa9E2iZ_aqknQI-VNtMLEgSQ1zTyMjXg&oe=6B1373FD
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/923503091_10235776473932994_3297081092045713144_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=DDSBa3AG1EQQ7kNvwGu0JUX&_nc_oc=AdrdIcQ4yx7Y2jeFCW0rQgy-At0lZ-w8r7v0SYBa8gC8S-rtcxH78apXc5bAUpZIUm8&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=7_5LxPMGYKqabY_UKzNb1Q&_nc_ss=7b3a8&oh=00_AQXRsDTEY53lpN0geR1Uq-0cQ8cPcI6zJhSUJTraTkhxaw&oe=6B135201
+   - The last URL is wrong, for the same reason as above. The correct photo 3 URL is the one ending `…oe=6B13548E` (`oh=00_AQXRsDTEY53lpN0geR1Uq-0cQ8cPcI6zJhSUJTraTkhxaw`).
+
+4. **4601145220206502**: 1986 Chevy short bed square body 4x4, $18,500, listed 8 weeks ago.
+   - **Engine / transmission:** rebuilt 350 with Edelbrock carb. The transmission linkage needs to be hooked up; the seller says it will run without it and set it up as a push-off-the-dash with a custom yoke.
+   - **Mileage and location:** not shown; Kingman, AZ.
+   - **Seller:** private; clean Arizona title in hand.
+   - **Condition (the seller says "Used - Good"):**
+     - Bought in 2019 and finished in about a year. The truck was then broken into and sat at a friend's shop for 3 years, where it was mud-bogged and left in a field; the hood is ruined.
+     - Needs the 4x4 set-up hooked up and some work. The seller says it is insured for $30k and has about $7k of undercarriage work.
+   - **Mods:** lifted, on 39 in tires (a second set plus 2 more rims are included), disc brakes all around, billet grille.
+   - **Interior:** all new (belts, seats, panels, headliner and dash); Rhino-lined floor, new carpet and door seals.
+   - **Other:** the seller says offers under $18k aren't worth sending.
+   - **Photos (3 captured, but the second and third are `t45.5328` thumbnail-type images):**
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/825286619_4466731040323821_4576515317133516402_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=DRb6xyHdqwYQ7kNvwHKwQ-B&_nc_oc=AdpCdx-_04al4xag_AegoG-pVcTolaoQWHFTpkL38Nt02LOfnHIxrhdXnO9jckm9fGU&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=K6hFTL-PodVUQPRrZWVwRQ&_nc_ss=7b3a8&oh=00_AQUgmg8r4pjZHYg0QBYwWnHYd1EQMlX-OoIlGZKWTBvTpg&oe=6B137DF6
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/830670832_1658631505954548_7782376274657194081_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=s6xsTGa2sJ4Q7kNvwFjHc4B&_nc_oc=AdqmoHStiQBeAkJF_aTJPREsFOCZaF6S84-uuKPCTTopPTL2ChAaQL8N-vg4HSZGwNU&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=K6hFTL-PodVUQPRrZWVwRQ&_nc_ss=7b3a8&oh=00_AQW8eV_xkhaX-VQbgzEPQjVMg8ILq2oGRINLrCTrxGzuOQ&oe=6B135443
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/830596622_1605345550967213_345314398742999590_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=HvuCK8voyDkQ7kNvwGLyMM8&_nc_oc=Adr9NS4zna7raorD11S2s6kFR0DjzmQjjWMtYJPlO09yPyXcWLfUkmCNlIJnYHVtaW0&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=K6hFTL-PodVUQPRrZWVwRQ&_nc_ss=7b3a8&oh=00_AQWIEk4SHoAuBkEvKGbtp96YW_jBT3PzAs5Oj-37P7knEw&oe=6B1378BF
+
+5. **4637353513145530**: 1974 GMC 2500 regular cab, "95% restored 4x4", $21,234, listed 14 hours ago.
+   - **Mileage and location:** 580 miles shown; Surprise, AZ.
+   - **Engine / transmission:** engine not stated; automatic.
+   - **Seller:** private (Paul Newbauer).
+   - **Condition:**
+     - Blue. Seller has receipts and pictures from the restoration, which started in 1998.
+     - The listing says the price is "TBD" and to DM for details. No title status is shown.
+   - **Note:** it is a 2500 (3/4 ton), not a K10 or K15.
+   - **Photo (1 captured):** https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/926882147_1887386908943136_8493970371920233969_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=PE7qX7PWu2YQ7kNvwHqvvqK&_nc_oc=AdonxXiSZLe3DWQm_doN3aaZY-tSWiCwQdgKov7cCyXgwY1vq5_HQzwGRHGKB6cJtdM&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=52GPFxUnIMVla0NiiKeZYg&_nc_ss=7b3a8&oh=00_AQXHEmFHms0wX_puF46NX0v7Cvjoy1kP2M703PieV3UP-g&oe=6B136FEA
+
+**Square bodies that don't state 4x4 (these may be 2WD):**
+- **1679030173915706:** 1986 C10 Silverado, $31,000, Huachuca City, AZ. Rebuilt 454 with TH400, 99,999 miles, clean title, "rust-free AZ truck." It is a C10, so likely 2WD.
+- **1143456144723000:** 1982 GMC Sierra 1500 short bed, $28,000 (was $32,500), Fountain Hills, AZ. LS-swapped 5.3 with 4L60, 1,500 miles, 2 owners.
+- **1608599254101876:** 1982 GMC Sierra, $34,500, Phoenix, AZ. Built 5.3 LS, pearl white, title in hand, listed 7 weeks ago.
+- **2062596644674717:** 1984 C-10, $25,000, Goodyear, AZ. A package of two trucks, one 2WD and one 4x4, sold together; the 4x4 has a blown motor.
+
+**Not opened:**
+- A 1977 K10 Custom in Prescott, AZ, $24,000, showed up under "Today's picks". I couldn't find its listing ID in my searches.
+- Several other listings I judged out of scope from the search card: a 1984 Chevy 1500 short bed in Tucson ($17,000), a 1986 GMC 3/4 ton 4x4 in Sedona ($9,800) and a 1986 GMC Sierra 4x4 in Buckeye ($10,000). The last two are under the price floor.
+
+## 2. eBay Motors
+I searched k10+4x4, square+body+4x4 and K15+4x4, newly listed, US only. These are the new, unlisted trucks in range; photo URLs are i.ebayimg.com. Each captured photo is `https://i.ebayimg.com/images/g/<token>/s-l1600.webp`.
+
+| Item | Truck | Price | Ends | Mileage | Location | VIN |
+|---|---|---|---|---|---|---|
+| 307280953952 | 1985 Chevrolet K-10 Squarebody 4x4, 4WD, manual, clean title | $55,000 Buy It Now | 12/13, 9:09 AM | 130,220 | Richmond, VA | 1GCEK14H2FF388859 |
+| 307280953935 | 1980 Chevrolet K-20 Squarebody 4x4, automatic, clean title | $29,500 Buy It Now | 12/13, 9:09 AM | 25,852 | Richmond, VA | CKM24AJ101952 |
+| 257874812359 | 1975 GMC K15 | $35,999 or Best Offer | Fri, 1:12 AM | 892 | Sherman, TX | 0000TKR147Z512007 (looks like a placeholder) |
+| 198769057057 | 1980 Chevrolet "Other Pickups", automatic, 4WD, clean title | $23,750 Buy It Now | Thu, 11:58 AM | 19,960 | Jonesport, ME | cdk33aj148354 (looks like a one-ton) |
+| 287766421825 | 1971 K10 Stepside 4x4 LS3 restomod, automatic | $1,000 current bid, 5 bids, reserve not met | Sat, 7:32 PM | 105 | Mesa, AZ | 000…0 (placeholder) |
+| 307300102868 | 1980 C/K 1500 Squarebody Stepside 4x4 lifted, automatic | $47,995 or Best Offer, 0 bids | Tue, 5:22 PM | 34,584 | Richmond, VA | 000…0 (placeholder) |
+
+- **307280953952:** photos `kN4AAeSwmJ5q9grf`, `5OwAAeSwWixq9grf`, `mvEAAeSwhfxq9grf`, `g5MAAeSwAOhq9grf`.
+- **307280953935:** photos `w20AAeSwy81q9fvB`, `z-kAAeSw2EBq9fvB`, `YeEAAeSwLUZq9fvB`, `2XQAAeSwhclq9fvB`.
+- **257874812359:** photos `tL8AAeSwp-ZqsZhA`, `zRcAAeSwfEZqsZhA`, `tIYAAeSw-1xqsZhA`, `q9AAAeSwDaxqsZhA`.
+- **198769057057:** photos `1YMAAeSwXXZq6h1y`, `5YwAAeSwtQ5q6h1x`, `0I4AAeSwkLJq6h1x`, `q~0AAeSwvh1q6h1w`.
+- **287766421825:** photos `CPUAAeSw4C1qk85X`, `apsAAeSwjpxpli3f`, `glsAAeSwbr9qk85e`. The current bid is far below range and the final price is unknown.
+- **307300102868:** photos `sEIAAeSwpDhpsHYX`, `yCgAAeSwF~FpsHYX`, `0hgAAeSw6MhpsHYX`. The search card shows "RWD" even though the title says 4x4, so verify.
+- The image token `uDoAAeSwgqhqhGcd` appears on every listing and is a generic placeholder, so I left it out.
+- I did not capture condition notes for these six; I recorded only the price, end time, mileage, location, VIN and photos shown above.
+
+**Re-checks:**
+- **940073502357:** active, 1983 Chevrolet K10, $44,999 with 1 bid, ends 12/07 at 10:58 AM, 38 miles shown, Randleman, NC, VIN 1GCEK14H5DS159502.
+- **287745076496:** no longer available (it was a 1979 C/K 1500 Bonanza, $29,500).
+
+**Out of range or not a match, seen but skipped:**
+- 1970 K10 at $74,995 (940127465615).
+- 1978 K10 Silverado at $115,000 (820393454596).
+- 1972 K-10 Cheyenne at $169,900 (147703467080).
+- 1972 GMC 4x4 restomod at $279,900 (168890212428).
+- 1985 C/K 2500 4x4 at $99,900 (168894497357).
+- 1978 K10 at $14,900 (227598548119).
+- 1978 K-10 at $16,500 (128222485261).
+- 1983 K10 at $9,995 (128214602871).
+- Blazers and Suburbans.
+
+## 3. Mecum Kissimmee 2027
+The `?search=` parameter is ignored. I used the site's search box (URL `?q=K10`), then opened each lot for its day. Six K10 pickup lots came back, and a K15 search returned none. All URLs are https://www.mecum.com/lots/<id>/<slug>/. Only the 1984 lot's description says 4x4; I did not confirm 4x4 on the others.
+
+| Lot | Truck | Lot day |
+|---|---|---|
+| J280 | 1983 Chevrolet K10 Pickup (502/510 HP V-8, automatic) — /lots/1185488/1983-chevrolet-k10-pickup/ | Fri Jan 8 |
+| J142 | 1984 Chevrolet K10 Custom Pickup (JB Conversions build) — /lots/1181996/1984-chevrolet-k10-custom-pickup/ | Fri Jan 8 |
+| J127 | 1982 Chevrolet K10 Silverado Pickup (9,825 miles, factory A/C) — /lots/1182668/1982-chevrolet-k10-silverado-pickup/ | Fri Jan 8 |
+| K318 | 1970 Chevrolet K10 CST Pickup (350 V-8) — /lots/1187064/1970-chevrolet-k10-cst-pickup/ | Sat Jan 9 |
+| L200 | 1983 Chevrolet K10 Pickup (540 CI V-8) — /lots/1184853/1983-chevrolet-k10-pickup/ | Sun Jan 10 |
+| V529 | 1972 Chevrolet K10 Pickup (350 V-8, Vintage Air) — /lots/1181937/1972-chevrolet-k10-pickup/ | Fri Jan 15 |
+
+Blocker: other — I couldn't write the JSON file. I would have had to re-type every long photo URL by hand, and I stopped at the report.
