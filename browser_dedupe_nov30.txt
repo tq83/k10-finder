@@ -22,3 +22,5 @@
 # 1181996 J142 1984 K10 Custom "Sneak Attack" (Fri Jan 8) = NEW k10-281 per phase-2 instruction. NOTE: it WAS already in the seen list (skipped Nov 27 because the cab VIN 1GCCC14H = 2WD C10 on an '86 4x4 chassis). Photos not fetchable (curl 403).
 # 1184853 (L200) / 1181937 (V529): in the seen list only; not in listings/removed/comps -> ignored, as before.
 # 1185488 = k10-264, 1182668 = k10-151, 1187064 = k10-259 (already tracked).
+
+## Seen list: +4 URLs (FB 1441391664368531, FB 4601145220206502, eBay 257874812359, eBay 287766421825); Mecum 1181996 already present. 527 -> 531 lines. (First two write attempts got EAGAIN; third succeeded.)
