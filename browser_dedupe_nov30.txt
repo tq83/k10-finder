@@ -1,0 +1,24 @@
+# Nov 30 phase 2 (Mon, morning run, Arizona time MST). Browser report scan_browser_nov30.txt (text only; the browser pass couldn't write JSON) deduped vs listings.json (listings+removed+comps) and the seen list.
+# Batch merged: new_nov30_combined.json = phase 1 new_nov30_exec.json (7 updates) + 3 new (2 FB, 1 Mecum) + updates to k10-47 and k10-256.
+# Merge: --remove k10-244 (eBay 198768393742, ended by seller "error in listing"), k10-263 (eBay 287745076496, ended "no longer available"); --sold BaT k10-265 1977 K10 = $28,500. Comp soldDate corrected 2026-11-30 -> 2026-11-29.
+# Result: added k10-279, k10-280, k10-281; updated 9; removed 3; 172 active, 35 comps.
+# Publish: commit 4592faa, exit 3 -> Render trigger_deploy dep-dc6pk6c9v7es73epe1og -> publish.sh --wait LIVE (172 listings, updated 2026-11-30T08:42:58-07:00).
+
+## FB (browser report data and photo URLs used as-is; FB pages not fetched)
+# 1441391664368531 La Mesa CA 1970 K10 Fleetside SB 4x4 $50,000 = NEW k10-279 (pricey; front driveshaft missing, seller prefers trade). 3/3 photos saved.
+# 4601145220206502 Kingman AZ 1986 SB 4x4 project $18,500 = NEW k10-280 (below floor, pricey; mud-bogged, ruined hood, 4x4 + trans linkage not hooked up). 3/3 photos saved (incl. 2 thumbnail links).
+# 1460058778925188 Tucson 1987 K10 $39,999 = k10-90 relist (already tracked).
+# 1151696671183050 St George UT 1985 K10 $18,500 = already seen Nov 27 (below range). Not added.
+# 4637353513145530 Surprise AZ 1974 GMC 2500 = 3/4 ton, out of scope. Not added.
+# 1679030173915706 / 1143456144723000 / 1608599254101876 / 2062596644674717 = square bodies without stated 4x4. Not added.
+
+## eBay (WebFetch; curl gets 403)
+# 257874812359 1975 GMC K15 $35,999 OBO Sherman TX = CROSS-POST of k10-47 (CC 2074598, Gearhead Classics; VIN TKR147Z512007 matches). Not added as new; noted on k10-47. WebFetch timed out twice; data from browser report.
+# 287766421825 1971 K10 Stepside LS3 restomod, Mesa AZ (Streetside Classics stock 5267-PHX), $1,000 bid / 5 bids RNM, ends Sat Dec 5 ~7:32 PM AZ = NOT ADDED: same truck is retail $190,495 on streetsideclassics.com ($189,995-$198,394 on aggregators); reserve auction is far over budget.
+# 940073502357 k10-256: browser says $44,999 w/ 1 bid, ends Mon Dec 7 10:58 AM AZ; WebFetch still shows $44,999 OBO, no bids. Set auctionEnd 2026-12-07T10:58-07:00, kept priceType ask; noted as unconfirmed.
+# 198769057057 CDK33 one-ton, skipped. 307280953952/307280953935/307300102868 Richmond VA: not in scope of this phase (not assigned).
+
+## Mecum
+# 1181996 J142 1984 K10 Custom "Sneak Attack" (Fri Jan 8) = NEW k10-281 per phase-2 instruction. NOTE: it WAS already in the seen list (skipped Nov 27 because the cab VIN 1GCCC14H = 2WD C10 on an '86 4x4 chassis). Photos not fetchable (curl 403).
+# 1184853 (L200) / 1181937 (V529): in the seen list only; not in listings/removed/comps -> ignored, as before.
+# 1185488 = k10-264, 1182668 = k10-151, 1187064 = k10-259 (already tracked).
