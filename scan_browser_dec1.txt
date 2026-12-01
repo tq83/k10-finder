@@ -1,0 +1,204 @@
+Status: partial
+
+The scan covered all four parts. Most listings came from search-result cards, so several fields you asked for are missing (see "Not captured" at the end). I didn't contact, message, bid on, sign up for or log into anything.
+
+**Blocked or empty searches**
+- **Facebook Marketplace:** nothing was blocked, but nearly everything in the 3-day window is out of scope. Searches were Phoenix, 250 mi, $18k–55k, newest first, last 3 days. Searches run: "K10", "K10 4x4", "square body 4x4", "Chevy Silverado 1985 4x4" and "GMC K15".
+- **Cars & Bids:** "K10" shows 0 live auctions. The 4 results are all past sales, so nothing is active. I did not run a separate "K5" search.
+- **Hemmings auctions:** the auctions page showed no K10, K15 or square-body trucks. Only a 1966 C10, which is out of scope, came up.
+- **Mecum "K15":** no K15 lots.
+- **Mecum "K-10":** returns the same K10 lots listed below.
+- **Mecum "Chevrolet 4x4 pickup 1973-1987":** the site search didn't handle that phrase (error page), so I didn't run it. I used "K1500" instead, which only found a GMC C1500 (2WD).
+- **Classic.com:** it loaded for plain "K10". My first attempt with extra filter parameters hit an error page with a Cloudflare Turnstile marker. The plain URL then worked.
+
+**1) Facebook Marketplace**
+
+Only one in-scope listing:
+- **1980 GMC 3/4 ton, $18,500**
+  - URL: https://www.facebook.com/marketplace/item/1457213582668979/
+  - Listed 13 hours ago in Lake Havasu City, AZ. Condition "Used - Fair". Seller "Kathy Bushie" (individual, 8 ratings, "Highly rated", joined 2008).
+  - Mileage not stated.
+  - Description: "ps, power brakes, AC, 454, 4-speed stick with granny low gear, 38” super Swampers, 12” wide wheels, new windshield, new rear slider, new 750 Holley carb, new Fox shocks, new 8” lift, runs good drives pretty good [hidden information]."
+  - It doesn't say "4x4" outright, but the 8” lift and 38” tires point to 4x4.
+  - Red flags: heavily lifted and modified, and no title status or mileage given.
+  - Photos (first six; the page also loads thumbnails of other listings, which I left out):
+    1. https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/932922428_3680682112094441_7206233240800034259_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=NSfFw2l6Hx8Q7kNvwGaT9yH&_nc_oc=Adojz7caEArASbv0S4UT6V1PMJ62Id46VuHBDsRm4gSILGwPuw08VWfqoIDPlY1TtiTWeT0Sdelqrb5c-IoTxRDC&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQVg1Kc7wEOcBNd1DItn3rTo2kG9Uz9YgIw2XbKB7qWGkw&oe=6B14C18F
+    2. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/937960669_1153429710742587_365317901318852626_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=biRcMxtnN54Q7kNvwGaT9yH&_nc_oc=Adqgyyk22Egd2AznaE9Gf4MsSNEGCZsoh8IeBD9jDju2B2Em5ru1EmgrZnQyO16EVl6wI56KoaZQI1aHdf6Ag3Ao&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQW_Kkm8bIWl0ST4KrXVIV-2kNZwMYo_xPB50u282p9oVA&oe=6B14BD0D
+    3. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/936536283_1028329356247064_280449719847473206_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=NNhVBaUc5MEQ7kNvwGUY_-0&_nc_oc=AdqX_EdDPdzPjfxzVIH7omEn_b4gJ1CfMkSXM4-Eu9KmdduoD9UsWzlaD1cDXwbCoG06snmUfBp0ubGg9zxIpTtT&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQWGqV4jl769uMTkZzRpKgCtALNZrkaQ1AJkFNojwBJRCg&oe=6B149F31
+    4. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/939120971_2374638453290507_3504517663685478878_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=rikA-NZAqhgQ7kNvwGADW08&_nc_oc=Adr_BRh08-np_MMBKDqmxaxJGABIZLXfen_bFmVGsPpwA26___-XIMy3quStvvAhgc8azEGcBy4Ef76Sz4S_d0Se&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQXQdMlKxdy84wztXej-_rOP9I42ZmO_BmCz6L0d4ky9jw&oe=6B14B4DB
+    5. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/937867892_1880070042997363_8407795567713808780_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=pEOHLKwJqvQQ7kNvwEDU8Ud&_nc_oc=AdolsXN50hCswkHiBA7lRjNkLY2xrck-xGr1vyXfdTTfsb1JKqxwIgYysdUJcyFiGJcqlau3tj_SUBQdwaIcKY_N&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQWBCmvPVkg-JuPXkgm8AB4Howw1CPTnuOjlnuGsx3XNlA&oe=6B14B494
+    6. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/938072010_2377903206298654_8987880166284918822_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=aaoH4mde1NkQ7kNvwHJdZ8D&_nc_oc=Adqlbasvw5GU1n2zFv0IoSYnWjIyXbL8qQj8tPV6QD1v8ZZU0Jg3r_R-Dbzrl4FAgcXUSk7l9lqsjBnoV60ZwREa&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=qZ-pFYvq1mN1qHQxQneeVA&_nc_ss=7b3a8&oh=00_AQWkiIOUpUv1slYfyot9hZkDi-PlsRKNVbJFNjA3uv1uig&oe=6B14BD0D
+
+Near misses (not in scope, or 2WD):
+- **1970 Chevy C10 long bed, $25,000**, Litchfield Park, 12 hours ago.
+  - URL: https://www.facebook.com/marketplace/item/2718069358639529/
+  - It's a 2WD C10: 400 SBC, TH350, clean title. Not a 4x4.
+- **1977 Chevy C10 "Big 10", $18,999**, Avondale, 2 days ago.
+  - URL: https://www.facebook.com/marketplace/item/29624141773876694/
+  - Also 2WD: 350, TH350, clean title, mileage unknown, no AC.
+- **1976 Chevrolet Blazer Chalet 4x4, $47,000**, Mesa, https://www.facebook.com/marketplace/item/1082651044790899/. It's a Blazer, not a pickup.
+- **1984 Blazer K5, $19,500**, Phoenix, https://www.facebook.com/marketplace/item/1637659120904449/. Also a Blazer.
+- **1985 Blazer, $18,000**, Safford, https://www.facebook.com/marketplace/item/3077819265893180/. Also a Blazer.
+- **Unchecked suggestions on the item pages (no URLs captured):**
+  - 1983 GMC Sierra Pickup 2D, $42,500, Litchfield Park.
+  - 1974 GMC 2500 regular cab, $21,234, Surprise.
+  - 1972 Chevrolet K20, $189,900, Phoenix. This one is over budget.
+
+**2) eBay Motors**
+
+I searched "K10 4x4" and "square body 4x4" in the Cars & Trucks category with newly listed first. Most results are fixed-price or classified ads, not auctions. No end times or bid counts appeared on the cards, except the one noted below. Images are the first listing photos; I left out a shared banner image that appears on every page.
+
+Pickups that looked 4x4 or K-series, $18k–55k:
+- **1979 Chevrolet K-10 Bonanza short bed 4x4**, $36,500 or best offer.
+  - URL: https://www.ebay.com/itm/128222861721
+  - 45,380 mi, automatic, seller Classic Auto Mall Morgantown (PA).
+  - Images: https://i.ebayimg.com/images/g/z18AAeSwAwZq6oih/s-l1600.webp, https://i.ebayimg.com/images/g/zecAAeSwbNlq6oih/s-l1600.webp, https://i.ebayimg.com/images/g/0bMAAeSwSO1q6oih/s-l1600.webp, https://i.ebayimg.com/images/g/yyMAAeSwejxq6oih/s-l1600.webp, https://i.ebayimg.com/images/g/0ZAAAeSwadlq6oii/s-l1600.webp
+- **1977 Chevrolet K-10**, $30,110 or best offer.
+  - URL: https://www.ebay.com/itm/147701678959
+  - 350 V8, 4-speed manual, 33,621 mi, seller grautogallery.
+  - Images: https://i.ebayimg.com/images/g/eUoAAeSwVnJq5UMd/s-l1600.webp, https://i.ebayimg.com/images/g/Ne0AAeSwOXZq5UMd/s-l1600.webp, https://i.ebayimg.com/images/g/7-cAAeSwfjFq5UMd/s-l1600.webp, https://i.ebayimg.com/images/g/dEIAAeSwomBq5UMd/s-l1600.webp, https://i.ebayimg.com/images/g/7TwAAeSwWKVq5UMd/s-l1600.webp
+- **1967 Chevrolet K10**, $47,999 or best offer.
+  - URL: https://www.ebay.com/itm/257872601263
+  - Automatic, 62,385 mi, seller gearheadclassics (Sherman, TX per Classic.com).
+  - Images: https://i.ebayimg.com/images/g/SzAAAeSwYHpq2WcW/s-l1600.webp, https://i.ebayimg.com/images/g/QzUAAeSwUOdq2WcV/s-l1600.webp, https://i.ebayimg.com/images/g/RscAAeSwQYhq2WcW/s-l1600.webp, https://i.ebayimg.com/images/g/O3sAAeSw1Tpq2WcW/s-l1600.webp, https://i.ebayimg.com/images/g/P6kAAeSwA~tq2WcW/s-l1600.webp
+- **1984 Chevrolet K10 Silverado 4x4**, V8 crate engine, AC, automatic, $30,900 Buy It Now, clean title.
+  - URL: https://www.ebay.com/itm/227630805683
+  - 108,315 mi, 22 watchers.
+  - Images: https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.webp, https://i.ebayimg.com/images/g/Ao8AAeSwCclqert7/s-l1600.webp, https://i.ebayimg.com/images/g/mnsAAeSwnu5qert7/s-l1600.webp, https://i.ebayimg.com/images/g/gTcAAeSwO2lqert7/s-l1600.webp, https://i.ebayimg.com/images/g/mnoAAeSwnu5qert7/s-l1600.webp
+- **1971 Chevrolet K10 4x4**, $50,495 classified ad with best offer.
+  - URL: https://www.ebay.com/itm/940112728655
+  - Automatic, listed mileage 2,024, seller streetsideclassiccars.
+  - Images: https://i.ebayimg.com/images/g/3jgAAeSwgNdqssS2/s-l1600.webp, https://i.ebayimg.com/images/g/fLwAAeSwHbtpljD~/s-l1600.webp, https://i.ebayimg.com/images/g/4x0AAeSwOXdqssS2/s-l1600.webp, https://i.ebayimg.com/images/g/TU0AAeSwQXVqssS2/s-l1600.webp, https://i.ebayimg.com/images/g/TUwAAeSwQXVqssS2/s-l1600.webp
+- **1985 Chevrolet K-10 Squarebody 4x4**, $55,000 Buy It Now, clean title.
+  - URL: https://www.ebay.com/itm/307280953952
+  - Manual, 4WD, 130,220 mi, 14 watchers.
+  - Images: https://i.ebayimg.com/images/g/kN4AAeSwmJ5q9grf/s-l1600.webp, https://i.ebayimg.com/images/g/5OwAAeSwWixq9grf/s-l1600.webp, https://i.ebayimg.com/images/g/mvEAAeSwhfxq9grf/s-l1600.webp, https://i.ebayimg.com/images/g/g5MAAeSwAOhq9grf/s-l1600.webp
+- **1971 Chevrolet K-10 4X4**, $39,995 or best offer, clean title.
+  - URL: https://www.ebay.com/itm/147662620454
+  - Automatic, 97,158 mi, seller classicsandbeyond. No images pulled.
+- **1980 Chevrolet K-20 Squarebody 4x4**, $29,500 Buy It Now, clean title.
+  - URL: https://www.ebay.com/itm/307280953935
+  - Automatic, 25,852 mi, 23 watchers. It's a K20 (3/4 ton). No images pulled.
+- **1986 Chevrolet K10 Silverado 4x4 short bed**, $28,500 Buy It Now.
+  - URL: https://www.ebay.com/itm/147703276739
+  - Verified clean title, automatic, 74,35x mi (the card text cut off the last digit). No images pulled.
+- **1979 Chevy K10 squarebody**, 383 stroker V8 with EFI, $36,000 or best offer, clean title.
+  - URL: https://www.ebay.com/itm/198833767540
+  - Automatic, 4WD, 5,994 mi. No images pulled.
+- **1980 Chevrolet "Other Pickups"**, $23,750 Buy It Now, clean title.
+  - URL: https://www.ebay.com/itm/198769057057
+  - Automatic, 4WD, 19,960 mi, 13 watchers. No images pulled.
+- **1980 Chevrolet C/K 1500 Squarebody Stepside 4x4 Lifted**, $47,995 or best offer.
+  - URL: https://www.ebay.com/itm/307300102868
+  - The listing is tagged RWD despite the "4x4" title, so verify. 34,584 mi. No images pulled.
+- **1985 Chevrolet K10**, $26,000 classified ad.
+  - URL: https://www.ebay.com/itm/168877626284
+  - Clean title, 83,593 mi, seller gateway-classic-cars. Drivetrain not stated. No images pulled.
+- **1968 Chevrolet K10**, $49,000 classified ad.
+  - URL: https://www.ebay.com/itm/168877631525
+  - Manual, 89,689 mi, seller gateway-classic-cars. No images pulled.
+- **1981 Chevrolet K10**, $22,900 classified ad.
+  - URL: https://www.ebay.com/itm/880112836399
+  - Clean title, manual, 28,917 mi, seller worldwidevintageautos. No images pulled.
+- **1983 Chevrolet K10**, $49,995 or best offer.
+  - URL: https://www.ebay.com/itm/820411354064
+  - Clean title, automatic, listed mileage 391, seller Fast Lane Classic Cars St. Charles. No images pulled.
+- **1976 Chevrolet K-20**, $45,000 classified ad.
+  - URL: https://www.ebay.com/itm/168883616700
+  - Automatic, 70,563 mi, seller gateway-classic-cars. No images pulled.
+- **1978 Chevrolet K-10 Custom Deluxe stepside** is $16,500, just under range.
+  - URL: https://www.ebay.com/itm/128222485261
+  - Manual, 39,726 mi, Classic Auto Mall.
+- **Not pickups (square-body SUVs):**
+  - 1977 K5 Blazer, https://www.ebay.com/itm/287764553648
+  - 1977 Blazer, https://www.ebay.com/itm/307280953942
+  - 1984 Blazer, https://www.ebay.com/itm/168894707635. This is the one auction: $32,400 with 0 bids, Buy It Now $54,000. End time not captured.
+
+**3) Hemmings, Classic.com, Cars & Bids**
+
+Hemmings classifieds, "Chevrolet K10". Prices are from the results page, with no mileage or end times (these are classifieds). The listing URL prefix for each is https://www.hemmings.com/classifieds/listing/. In-scope price band, 4x4 where the title says so:
+- 1980 Chevrolet K10, Denver CO, $31,900: `1980-chevrolet-k10-denver-co-2980985`
+- 1983 Chevrolet K10, St. Charles MO, $49,995: `1983-chevrolet-k10-st-charles-mo-2980787`
+- 1970 Chevrolet K10 Classic Car, De Witt IA, $39,997: `1970-chevrolet-k10-de-witt-ia-2977864`
+- 1976 Chevrolet K10 Stepside 4x4, Lithia Springs GA, $48,495: `1976-chevrolet-k10-lithia-springs-ga-2977185`
+- 1979 Chevrolet K10 Bonanza Short Bed 4x4, Morgantown PA, $36,500: `1979-chevrolet-k10-morgantown-pa-2976738` (the same truck as the eBay 128222861721)
+- 1967 Chevrolet K10 Pickup, North East PA, $43,991: `1967-chevrolet-k10-north-east-pa-2976033`
+- 1977 Chevrolet K10, Grand Rapids MI, $30,110: `1977-chevrolet-k10-grand-rapids-mi-2975886` (the same truck as the eBay 147701678959)
+- 1985 Chevrolet K10, Runnemede NJ, $26,000: `1985-chevrolet-k10-runnemede-nj-2974306`
+- 1986 Chevrolet K10 4x4, Mankato MN, $30,175: `1986-chevrolet-k10-mankato-mn-2973426`
+- 1981 Chevrolet K10, Denver CO, $22,900: `1981-chevrolet-k10-denver-co-2972096`
+- 1986 Chevrolet K10, Commerce Twp MI, $40,110: `1986-chevrolet-k10-commerce-twp-mi-2969818`
+- 1985 Chevrolet K10, Grand Rapids MI, $26,110: `1985-chevrolet-k10-grand-rapids-mi-2968719`
+- 1971 Chevrolet K10 4x4, Concord NC, $50,495: `1971-chevrolet-k10-concord-nc-2968336`
+- 1972 Chevrolet K10, Runnemede NJ, $49,000: `1972-chevrolet-k10-runnemede-nj-2965561`
+- 1967 Chevrolet K10 Pickup, Reno NV, $35,000: `1967-chevrolet-reno-nv-2819170`
+- 1971 Chevrolet K10 4X4, Wayne MI, $39,995: `1971-chevrolet-k10-wayne-mi-2956897`
+- 1981 Chevrolet K10, Grand Rapids MI, $28,900: `1981-chevrolet-k10-grand-rapids-mi-2956895`
+- 1987 Chevrolet K10 4x4, Concord NC, $29,995: `1987-chevrolet-k10-concord-nc-2945328`
+- 1984 Chevrolet K10 Scottsdale 4X4, Lithia Springs GA, $29,995: `1984-chevrolet-k10-lithia-springs-ga-2919302`
+- 1986 Chevrolet K10 4x4 Tribute Show Truck, Fort Worth TX, $48,495: `1986-chevrolet-k10-fort-worth-tx-2911721`
+- 1968 Chevrolet K10, O'Fallon IL, $49,000: `1968-chevrolet-k10-o%27fallon-il-2961408`
+- 1979 Chevrolet K10 Pickup, Fort Lauderdale FL, $40,995: `1979-chevrolet-k10-fort-lauderdale-fl-2944069`
+
+Hemmings listings priced over range: 1972 Marietta GA $144,900, 1972 Volo IL $59,998, 1971 Bellevue WA $69,950, 1987 Morgantown PA $60,000, 1969 Mesa AZ LS3 restomod $190,495, 1972 Traverse City MI $169,900, 1970 Chatsworth CA $150,950, 1978 Fredericksburg TX $115,000.
+
+Hemmings auctions: no K10 or square-body pickups found (see above).
+
+Classic.com "K10", for sale. Page 1 of 100, sorted by lot date. Search URL: https://www.classic.com/search/?q=K10. Prices are fixed. In range, with location, mileage and date listed:
+- 1976 K10 Scottsdale, Lithia Springs GA, 3k mi, $48,495, Nov 28
+- 1986 K10 long bed, Fort Worth TX, 51k mi, $48,495, Nov 13
+- 1970 K10 stepside, Brookings SD, mileage not listed, $35,950, Nov 6
+- 1972 K10 stepside, Brookings SD, 77k mi, $35,950, Nov 6
+- 1968 K10 long bed, Bismarck ND, 3k mi, $39,900, Nov 4
+- 1979 K10 Bonanza, Morgantown PA, 45k mi, $36,500, Nov 4
+- 1977 K10, Grand Rapids MI, 33k mi, $30,110, Oct 31
+- 1986 K10, Commerce Charter Twp MI, 124 mi, $40,110, Oct 31
+- 1986 K10, Mankato MN, 60k mi, $30,175, Oct 24
+- 1967 K10, Sherman TX, 62k mi, $47,999, Oct 22
+- 1985 K10 flat bed, Camden County NJ, 83k mi, $26,000, Oct 22
+- 1985 K10 Custom/Deluxe, Grand Rapids MI, 74k mi, $26,110, Oct 21
+- 1978 K10 long bed, Brookings SD, 96k mi, $27,050, Oct 8
+- 1983 K10 Silverado, Portland OR, 88k mi, $19,995, Oct 2
+
+Classic.com listings out of range or suspect: 1972 Marietta GA $144,900 (Dec 1), 1984 K10 Fort Wayne IN $9,270 (Dec 1, likely a data error), 1978 Morgantown PA $16,500, 1969 Mesa AZ $190,495, 1972 Volo IL $59,998, 1986 Brookings $14,050, 1971 Brookings $12,550, 1971 Bellevue $69,950.
+
+Classic.com listings don't show a 4x4 flag on the cards, though K-designation implies 4WD. I did not capture individual Classic.com listing URLs. They are search-result links with session tokens.
+
+Cars & Bids: 0 live auctions. The 4 past results are:
+- 1986 K5 Blazer, sold $5,850, ended 9/3/26
+- 1985 K10 Silverado, sold after for $18,000, ended 7/23/24
+- 1984 K10, sold $20,750, ended 12/4/23
+- 1984 K10, sold $19,250, ended 9/26/23
+
+**4) Mecum Kissimmee 2027 (Jan 5–17, 2027)**
+
+Lot URL prefix is https://www.mecum.com/lots/. The "K10" search returned six Kissimmee K10 lots. Pre-auction estimates and photo galleries aren't on the pages I read, and none of these pages say 4x4.
+- **Lot J280, 1983 K10 Pickup**
+  - https://www.mecum.com/lots/1185488/1983-chevrolet-k10-pickup/
+  - Fri Jan 8. 502/510 HP V-8, automatic, orange/yellow with red interior. 50 photos.
+- **Lot J142, 1984 K10 Custom Pickup**
+  - https://www.mecum.com/lots/1181996/1984-chevrolet-k10-custom-pickup/
+  - Fri Jan 8. 350/280 HP V-8, automatic, red. "Sneak Attack" period custom by John White of JB Conversions.
+- **Lot J127, 1982 K10 Silverado Pickup**
+  - https://www.mecum.com/lots/1182668/1982-chevrolet-k10-silverado-pickup/
+  - Fri Jan 8. 9,825 miles, V-8, automatic, factory AC, brown/tan. Reportedly bought new by a Chevrolet dealer's owner and kept in his private collection.
+- **Lot K318, 1970 K10 CST Pickup**
+  - https://www.mecum.com/lots/1187064/1970-chevrolet-k10-cst-pickup/
+  - Sat Jan 9. 350 V-8, automatic, red, 45,512 miles, factory short bed. 141 photos.
+- **Lot L200, 1983 K10 Pickup**
+  - https://www.mecum.com/lots/1184853/1983-chevrolet-k10-pickup/
+  - Sun Jan 10. 540 CI big-block, automatic, maroon, nut-and-bolt restoration.
+- **Lot V529, 1972 K10 Pickup**
+  - https://www.mecum.com/lots/1181937/1972-chevrolet-k10-pickup/
+  - Fri Jan 15. 350 V-8, automatic, Victory Red, frame-off rebuild of a "rare 4-wheel drive truck", Vintage Air.
+- Other K10s in the all-auctions search (not Kissimmee Jan 2027):
+  - Lot S223, 1985 K10 pickup, Kansas City 2026, https://www.mecum.com/lots/1184865/1985-chevrolet-k10-pickup/
+  - 1978 K10 Cheyenne, https://www.mecum.com/lots/1186141/1978-chevrolet-k10-cheyenne-pickup/
+  - 1985 K10, https://www.mecum.com/lots/1180759/1985-chevrolet-k10-pickup/
+
+**Not captured**
+- The first eBay photo set includes the first six images per listing, minus the shared banner, so some show five.
+- eBay item location and end time weren't captured. My location parsing failed, and the cards only showed "Located in United States".
+- For all eBay listings I read the description only from card text, not the full item pages.
+- eBay and Classic.com listing dates (how recently each was posted) weren't captured, so "listed in last 2 days" isn't confirmed for those.
+- I used Computer for nothing; everything ran in the browser tools.

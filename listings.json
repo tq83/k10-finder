@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:42:58-07:00",
+  "updated": "2026-12-01T08:41:33-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -391,7 +391,7 @@
         "broker"
       ],
       "redFlags": "VIN shown is the stock # (AMS49089), so get the real VIN to confirm a factory K10 (V10 for '87). Patina paint, so check the cab corners, rockers and bed sides in person. The broker doesn't list the city.",
-      "notes": "Broker listing (Cadillac, MI dealer) for a truck in Arizona. Stepside bed and a mild lift per the photos. Loaded (power windows/locks, tilt, cruise, dual tanks), new A/C and alternator, and serviced by the same mechanic for 8 years. Nov 27: CCD raised the ask $24,495 -> $29,900 (page title). At $29.9k with 162k miles it is now pricey against BaT 1987 V10 Custom Deluxe 4-speed $10,000 (11/18) and 1987 GMC V1500 Sierra Classic $29,524 (8/12). Nov 30: the CCD listing page (429995) now redirects to CCD's inventory page, but the same truck is still live on ClassicCars.com as https://classiccars.com/listings/view/2107633 at $29,900. Could be sold or just pulled from CCD's site; recheck next run.",
+      "notes": "Broker listing (Cadillac, MI dealer) for a truck in Arizona. Stepside bed and a mild lift per the photos. Loaded (power windows/locks, tilt, cruise, dual tanks), new A/C and alternator, and serviced by the same mechanic for 8 years. Nov 27: CCD raised the ask $24,495 -> $29,900 (page title). At $29.9k with 162k miles it is now pricey against BaT 1987 V10 Custom Deluxe 4-speed $10,000 (11/18) and 1987 GMC V1500 Sierra Classic $29,524 (8/12). Nov 30: the CCD listing page (429995) now redirects to CCD's inventory page, but the same truck is still live on ClassicCars.com as https://classiccars.com/listings/view/2107633 at $29,900. Could be sold or just pulled from CCD's site; recheck next run. Dec 1: CCD page still redirects to inventory (2nd day); the ClassicCars.com K-10 search still shows the '1987 K10 Silverado 1500, 162,000 miles' card at $29,900.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-17T13:19:32-07:00",
       "id": "k10-18"
@@ -3025,7 +3025,7 @@
         "reupholstered interior"
       ],
       "redFlags": "Listed 90+ days, and the price slipped from $44,999 to $44,000. The 6,000-mile figure isn't credible as total mileage. The description is a bare spec list. Florida truck, so check for rust.",
-      "notes": "Nov 15: carsforsale shows $41,499, down from $43,000. Exotic Car Trader, Fort Lauderdale. VIN CKL149S163724. 6,000 on the odometer. 383 stroker with Holley Terminator EFI, 3-speed auto. Listed 90+ days.",
+      "notes": "Nov 15: carsforsale shows $41,499, down from $43,000. Exotic Car Trader, Fort Lauderdale. VIN CKL149S163724. 6,000 on the odometer. 383 stroker with Holley Terminator EFI, 3-speed auto. Listed 90+ days. Dec 1: Hemmings copy (k10-138) now $40,995; probable eBay copy https://www.ebay.com/itm/198833767540 at $36,000 OBO (383 stroker EFI, 5,994 mi; seller unconfirmed, page wouldn't load). carsforsale not rechecked (captcha).",
       "valueRating": "pricey",
       "firstSeen": "2026-10-23T08:21:41-07:00",
       "id": "k10-105"
@@ -3454,7 +3454,7 @@
         "dealer"
       ],
       "redFlags": "Price is at the top of the budget for a modified driver. Dealer is by appointment only; no title/condition report stated.",
-      "notes": "Stock BB503002, VIN TKL146Z503002. Cowl hood, spray-in liner, sliding rear glass, Kenwood Bluetooth.",
+      "notes": "Stock BB503002, VIN TKL146Z503002. Cowl hood, spray-in liner, sliding rear glass, Kenwood Bluetooth. Dec 1: also on Fourbie Exchange as https://www.fourbieexchange.com/listing/1976-gmc-k1500 (Bird Imports stock BB503002, $49,000, 454, auto, 56,946 TMU, VIN TKL146Z503002, clean title).",
       "valueRating": "pricey",
       "firstSeen": "2026-10-24T18:12:14-07:00",
       "id": "k10-121"
@@ -3606,7 +3606,7 @@
         "dealer"
       ],
       "redFlags": "Dealer says the tach and A/C don't work and the dome light needs work; they promise to fix them before sale. Pricey for the condition.",
-      "notes": "Stock 80C9569, VIN CKL14A1139569. Silver, painted stripes, Decor hood, OBS-style seat.",
+      "notes": "Stock 80C9569, VIN CKL14A1139569. Silver, painted stripes, Decor hood, OBS-style seat. Dec 1: also on eBay as https://www.ebay.com/itm/307300102868 ('1980 C/K 1500 Squarebody Stepside 4x4 Lifted', $47,995 OBO, 34,584 mi; eBay item specifics say RWD, which contradicts the 4x4 title).",
       "valueRating": "pricey",
       "firstSeen": "2026-10-24T18:12:14-07:00",
       "id": "k10-125"
@@ -3926,7 +3926,7 @@
       "trim": "Pickup 4x4",
       "engine": "383 stroker V8, Holley Terminator EFI",
       "transmission": "3-speed automatic",
-      "price": 41499,
+      "price": 40995,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": 6000,
@@ -3947,7 +3947,7 @@
         "reupholstered interior"
       ],
       "redFlags": "Heavily modified; rust and title not stated in what we read.",
-      "notes": "Exotic Car Trader. Aftermarket suspension, wheels and radiator. Nov 22: Hemmings' Chevrolet K10 results show this '1979 Chevrolet K10 Pickup' at $41,499, down from the tracked $44,999. That matches the carsforsale ask (k10-105, same Exotic Car Trader truck). The Hemmings detail page wouldn't load past the title, so the cut was read from the results card.",
+      "notes": "Exotic Car Trader. Aftermarket suspension, wheels and radiator. Nov 22: Hemmings' Chevrolet K10 results show this '1979 Chevrolet K10 Pickup' at $41,499, down from the tracked $44,999. That matches the carsforsale ask (k10-105, same Exotic Car Trader truck). The Hemmings detail page wouldn't load past the title, so the cut was read from the results card. Dec 1: Hemmings results card now shows $40,995, down from $41,499. eBay item https://www.ebay.com/itm/198833767540 (1979 K10, 383 stroker with EFI, auto, 4WD, 5,994 mi, $36,000 OBO, clean title) looks like this same Exotic Car Trader truck at a lower ask; eBay page wouldn't load (timeout/403), so seller/VIN unconfirmed.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-26T13:20:47-07:00",
       "id": "k10-138"
@@ -4882,7 +4882,7 @@
         "hood rust"
       ],
       "redFlags": "3/4-ton K25. Rust on the front of the hood (dealer photos). Truck is at the consignor's home, not the Cadillac, MI showroom, so ask where it is. Listing ID suggests it has been up since around fall 2025.",
-      "notes": "Front discs/rear drums, dual fuel tanks. Dealer calls it strong-running and mechanically sound, needing minor cosmetics. Stock AMS45220.",
+      "notes": "Front discs/rear drums, dual fuel tanks. Dealer calls it strong-running and mechanically sound, needing minor cosmetics. Stock AMS45220. Dec 1: cross-posted on ClassicCars.com as https://classiccars.com/listings/view/2130300 (same CCD stock 412501, $21,995): 350/350 auto, manual hubs, 4in Rough Country lift on 35s, dual tanks, good floors and rockers, rust on the front of the hood, 27,000 on the odometer. Truck is at the consignor's home, not Cadillac MI.",
       "valueRating": "fair",
       "firstSeen": "2026-11-02T08:31:37-07:00",
       "id": "k10-180"
@@ -5890,7 +5890,7 @@
         "chrome bed rails"
       ],
       "redFlags": "Michigan truck: check for rust. In 1981 the 'H' VIN code is the 305, so the claimed 350 needs confirming. Listed since Jul 28 (over 3 months), so there's room to negotiate.",
-      "notes": "VIN 1GCEK14H2BF350140. GR's own pages are blocked (403); seen on Classic.com.",
+      "notes": "VIN 1GCEK14H2BF350140. GR's own pages are blocked (403); seen on Classic.com. Dec 1: same truck also on Hemmings as https://www.hemmings.com/classifieds/listing/1981-chevrolet-k10-grand-rapids-mi-2956895 at $28,900 (no change).",
       "valueRating": "fair",
       "firstSeen": "2026-11-10T08:34:52-07:00",
       "id": "k10-224"
@@ -6477,7 +6477,7 @@
         "Undercarriage left untreated for inspection"
       ],
       "redFlags": "Two-tone white was added later and has imperfections where applied. Dealer is still reconditioning (carpet, seat cover, door pockets) and says the asking price will rise as work is done. Mileage not verified.",
-      "notes": "Stock 80C1952, VIN CKM24AJ101952. Listed on davisautosales.com inventory at $29,500 and on davis4x4.com Squarebody page at $29,500 (same price both sites). Not yet on the square_body_inventory page. Comparable ask: Craigslist 1980 K20 long bed, Corrales NM, $19,970 (k10-208). Pricey for a long-bed K20 unless the condition is exceptional.",
+      "notes": "Stock 80C1952, VIN CKM24AJ101952. Listed on davisautosales.com inventory at $29,500 and on davis4x4.com Squarebody page at $29,500 (same price both sites). Not yet on the square_body_inventory page. Comparable ask: Craigslist 1980 K20 long bed, Corrales NM, $19,970 (k10-208). Pricey for a long-bed K20 unless the condition is exceptional. Dec 1: also on eBay as https://www.ebay.com/itm/307280953935 ($29,500 Buy It Now, 25,852 mi).",
       "valueRating": "pricey",
       "firstSeen": "2026-11-14T08:26:55-07:00",
       "id": "k10-249"
@@ -6986,10 +6986,10 @@
       "year": 1980,
       "make": "Chevrolet",
       "model": "K10",
-      "trim": "K10 (trim not stated; 4x4 not explicitly stated)",
-      "engine": "Not stated",
+      "trim": "Custom Deluxe short bed 4x4, 5.3L LS swap (cammed), lifted, tan/white two-tone",
+      "engine": "5.3L LS V8 swap, cammed, fuel injected (per ClassicCars.com ad)",
       "transmission": "Automatic",
-      "price": 45000,
+      "price": 35000,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": 120000,
@@ -7007,9 +7007,14 @@
         "photos/k10-266/13954b95a8ab.jpg",
         "photos/k10-266/9c248781d950.jpg"
       ],
-      "condition": [],
-      "redFlags": "Very thin listing: no engine, title, condition, or 4x4 statement. New (2025) seller account, so scam-check before any deposit. Pricey for 120k miles unless restored.",
-      "notes": "Nov 28: still live at $45,000 (listed 5 days ago). Brown, automatic, 120,000 miles per FB field. Seller Aryam Ramos. Nothing else in the description. Nov 29: still live at $45,000 (listed 6 days ago). No change.",
+      "condition": [
+        "tan and white two-tone, lifted on large all-terrains (photos)",
+        "Custom Deluxe trim, tan leather bucket seats, power seats, custom stereo/CD (CC ad)",
+        "5.3 cammed, 'many upgraded' (CC ad); partially restored, engine rebuilt per CC form",
+        "clear title (CC ad)"
+      ],
+      "redFlags": "Thin descriptions on both ads. CC form says 'front-wheel drive' (obvious form error; photos show a lifted 4x4). Swap quality unknown, so get a PPI. FB seller account is new (2025); scam-check before any deposit. Seller asked $45,000 OBO on FB, now $35,000 OBO on ClassicCars.com.",
+      "notes": "Nov 28: still live at $45,000 (listed 5 days ago). Brown, automatic, 120,000 miles per FB field. Seller Aryam Ramos. Nothing else in the description. Nov 29: still live at $45,000 (listed 6 days ago). No change. Dec 1: SAME TRUCK cross-posted on ClassicCars.com as https://classiccars.com/listings/view/2130675 (private seller, Yuma AZ, 120,000 miles, white/tan, '1980 chevy k10 custom deluxe power seats automatic 5.3 cammed, many upgraded') at $35,000 OBO, a $10,000 cut from the FB ask. The photos match the FB set (same two-tone, wheels and Yuma driveway; the FB for-sale sign reads '1980 Chevy K-10 5.3 ... 120,000 miles ... $45,000 OBO'). The FB ad itself wasn't re-checked today (browser pass). Comps: tracked Mesa LS-swap 1985 K10 (k10-242) asks $36,000; BaT 1977 K10 $28,500 (11/29/26), BaT 1979 K10 Custom Deluxe $18,000 (11/19/26, Sierra Vista AZ), BaT 1986 K10 383 $37,500 (11/1/26). Fair for a private LS-swapped 120k driver is ~$27k-32k; $35k OBO is in range to negotiate, and it's local to Arizona.",
       "valueRating": "fair",
       "firstSeen": "2026-11-23T08:30:33-07:00",
       "id": "k10-266"
@@ -7238,7 +7243,7 @@
       "trim": "4x4 Fleetside (3/4-ton), refurbished, lifted (No Reserve)",
       "engine": "350 V8, rebuilt 2025 (.030 over), Edelbrock 4-barrel",
       "transmission": "3-speed automatic, dual-range transfer case",
-      "price": 27000,
+      "price": 27250,
       "priceType": "bid",
       "auctionEnd": "2026-12-03T11:28:00-07:00",
       "mileage": null,
@@ -7280,7 +7285,7 @@
         "Kansas title branded 'Antique' (vehicle class, not salvage)"
       ],
       "redFlags": "3/4-ton K20, not a K10 (heavier ride, 8-lug). Repaint, replaced hood and bedsides: check cab corners, rockers, floors and frame for rust/filler. True mileage unknown. Gooseneck hitch means it did work-truck duty. Same truck ran on BaT in July 2026 (lot 252,690) and was bid to $39,500 without selling; now relisted with No Reserve. Base interior (heater, lap belts, no A/C mentioned).",
-      "notes": "BaT lot #277,511, dealer seller BDAS, chassis CKY243J117957. Nov 28 AM: still $23,500 (11 bids, high bidder Samerar1). No Reserve. Ends Thu Dec 3 at 11:28 AM Arizona time (10:28 AM PT), extends on late bids. Earlier BaT run: https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-6/ bid to $39,500 on 7/16/26, reserve not met. K20 comps (BaT): 1978 K20 Scottsdale 383 $24,000 (10/30/26), 1986 K20 Silverado ZZ4 $21,750 (11/3/26), 1985 K20 Scottsdale $17,155 (11/5/26), 1975 K20 454 Fall Guy tribute $57,500 (11/5/26). Fair hammer for a refreshed 3/4-ton driver is about $22k-30k; fair at today's bid, pricey above ~$32k. Nov 30 AM: bid $27,000 (12 bids, high bidder 2wheeladvr), up from $23,500/11 bids. Still No Reserve; ends Thu Dec 3 at 11:28 AM Arizona time.",
+      "notes": "BaT lot #277,511, dealer seller BDAS, chassis CKY243J117957. Nov 28 AM: still $23,500 (11 bids, high bidder Samerar1). No Reserve. Ends Thu Dec 3 at 11:28 AM Arizona time (10:28 AM PT), extends on late bids. Earlier BaT run: https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-6/ bid to $39,500 on 7/16/26, reserve not met. K20 comps (BaT): 1978 K20 Scottsdale 383 $24,000 (10/30/26), 1986 K20 Silverado ZZ4 $21,750 (11/3/26), 1985 K20 Scottsdale $17,155 (11/5/26), 1975 K20 454 Fall Guy tribute $57,500 (11/5/26). Fair hammer for a refreshed 3/4-ton driver is about $22k-30k; fair at today's bid, pricey above ~$32k. Nov 30 AM: bid $27,000 (12 bids, high bidder 2wheeladvr), up from $23,500/11 bids. Dec 1 AM: bid $27,250 (13 bids, high bidder Samerar1 again). Still No Reserve; ends Thu Dec 3 at 11:28 AM Arizona time.",
       "valueRating": "fair",
       "firstSeen": "2026-11-27T08:37:20-07:00",
       "id": "k10-272"
@@ -7439,7 +7444,7 @@
         "Buy It Now $28,500 or Best Offer, $500 deposit"
       ],
       "redFlags": "AutoCheck score 16 (below the 55-72 range for similar trucks): 9 owners, and both Title check and Accidents flagged 'Minor Issue'. Seller description is empty, so no rust, service or mods disclosure. Get the AutoCheck details and photos of cab corners, rockers, floors and frame. ~1,000 mi from Phoenix.",
-      "notes": "Nov 29 new on eBay (just listed, revised Nov 29). VIN 1GCEK14H9GF445513. Comps: BaT 1986 GMC K1500 Sierra Classic $32,500 (8/31), 1984 K10 Silverado $29,500 (10/2), 1985 GMC K1500 Sierra Classic $17,000 (11/16). $28.5k is market money for a clean Silverado, but the history flags and blank description argue for an offer in the low-to-mid $20s. Nov 30: eBay now asks $25,000 (no Best Offer shown), down from $28,500 OBO (revised Nov 29 at 1:29 PM AZ). 6 watchers.",
+      "notes": "Nov 29 new on eBay (just listed, revised Nov 29). VIN 1GCEK14H9GF445513. Comps: BaT 1986 GMC K1500 Sierra Classic $32,500 (8/31), 1984 K10 Silverado $29,500 (10/2), 1985 GMC K1500 Sierra Classic $17,000 (11/16). $28.5k is market money for a clean Silverado, but the history flags and blank description argue for an offer in the low-to-mid $20s. Nov 30: eBay now asks $25,000 (no Best Offer shown), down from $28,500 OBO (revised Nov 29 at 1:29 PM AZ). 6 watchers. Dec 1: browser search card shows $28,500 Buy It Now again (vs $25,000 seen Nov 30); item page wouldn't load (eBay timeout/403), so price kept at $25,000 until confirmed.",
       "valueRating": "fair",
       "firstSeen": "2026-11-29T08:31:39-07:00",
       "id": "k10-277"
@@ -7582,8 +7587,24 @@
       "lng": -81.41,
       "source": "Mecum Auctions (Kissimmee 2027)",
       "url": "https://www.mecum.com/lots/1181996/1984-chevrolet-k10-custom-pickup/",
-      "imageUrl": null,
-      "imageUrls": [],
+      "imageUrl": "https://res.cloudinary.com/mecum/image/upload/v1791812410/auctions/FL27/1181996/367553.jpg",
+      "imageUrls": [
+        "https://res.cloudinary.com/mecum/image/upload/v1791812410/auctions/FL27/1181996/367553.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/524093.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812420/auctions/FL27/1181996/868156.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812418/auctions/FL27/1181996/287048.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812422/auctions/FL27/1181996/397301.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/252329.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/712931.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/773671.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/198230.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812418/auctions/FL27/1181996/194088.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812417/auctions/FL27/1181996/824516.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812418/auctions/FL27/1181996/101375.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812419/auctions/FL27/1181996/487351.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812419/auctions/FL27/1181996/346639.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1791812419/auctions/FL27/1181996/973836.jpg"
+      ],
       "condition": [
         "period custom build (2006)",
         "OFF-ROAD Magazine cover truck (Jan 2007)",
@@ -7595,10 +7616,158 @@
         "auction"
       ],
       "redFlags": "Auction lot, not a buy-now ad: crosses the block Fri Jan 8, 2027 (Kissimmee, Lot J142); Mecum doesn't post a time per lot. No estimate or bid shown. Not a factory K10: the cab, doors, front clip and bed are from a 1984 2WD truck (VIN 1GCCC14H2EF315638 = C10), on a 1986 4x4 chassis with an '87 Suburban interior; title will read as a 2WD C10. A 20-year-old trail build on 1-ton axles (heavy, crossover steering). Add the buyer's premium and transport from Florida.",
-      "notes": "Built by John White of JB Conversions with Norman Neely and James Law (Law's Motorsports); featured on the cover of OFF-ROAD Magazine, Jan 2007 (shot in Moab). Tom Wood's driveshafts, Dynatrac disc brakes, Lee steering box with hydraulic-assist-ready crossover steering, Superlift J10 dropped pitman arm, dual steering stabilizers, in-bed toolbox/fuel tank, bed-mounted spare. 48 photos on the Mecum page (couldn't be fetched). Seen Nov 18-27 and skipped then because of the 2WD cab VIN; added Nov 30 for tracking.",
+      "notes": "Built by John White of JB Conversions with Norman Neely and James Law (Law's Motorsports); featured on the cover of OFF-ROAD Magazine, Jan 2007 (shot in Moab). Tom Wood's driveshafts, Dynatrac disc brakes, Lee steering box with hydraulic-assist-ready crossover steering, Superlift J10 dropped pitman arm, dual steering stabilizers, in-bed toolbox/fuel tank, bed-mounted spare. 48 photos on the Mecum page (first 15 added Dec 1). Seen Nov 18-27 and skipped then because of the 2WD cab VIN; added Nov 30 for tracking.",
       "valueRating": "fair",
       "firstSeen": "2026-11-30T08:42:58-07:00",
       "id": "k10-281"
+    },
+    {
+      "year": 1980,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Short bed 4x4 restomod (6.0L LQ9 Vortec / 4L60E), lifted, dark red",
+      "engine": "6.0L LQ9 Vortec V8 swap (per dealer; dealer says engine size/specs not verified)",
+      "transmission": "4L60E 4-speed automatic",
+      "price": 31900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 40283,
+      "mileageNote": "Odometer reading 40,283; sold mileage exempt, so true miles unknown",
+      "location": "Denver, CO",
+      "state": "CO",
+      "lat": 39.7736,
+      "lng": -104.9277,
+      "source": "ClassicCars.com (Worldwide Vintage Autos, consignment dealer, stock MHM4400)",
+      "url": "https://classiccars.com/listings/view/2130896",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/213/896/62470320-1980-chevrolet-k-10-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470320-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470313-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470314-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470315-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470316-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470317-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470318-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470319-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470321-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470322-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470323-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470324-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470325-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470326-1980-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/896/62470327-1980-chevrolet-k-10-std.jpg"
+      ],
+      "condition": [
+        "dark red over white bench, red dash",
+        "dealer calls it restored, 'high dollar paint', a few chips/imperfections disclosed",
+        "6.0L LQ9 Vortec + 4L60E, cold A/C, PS/PB/power windows",
+        "short bed, lift kit, black wheels on all-terrains",
+        "VIN CKL14AS154810 (K = factory 4x4)",
+        "WWV 30-point inspection sheet in photos"
+      ],
+      "redFlags": "Consignment dealer does not verify engine, frame, floor pans or suspension; swap quality and wiring/ECU unknown, so get a PPI. Mileage exempt. Was on WWV's list Nov 27 at $29,900 (stock MHM4400), now $31,900 on ClassicCars.com and Hemmings (+$2,000). ~820 mi from Phoenix.",
+      "notes": "Dec 1 new on ClassicCars.com (CC-2130896, listed by Worldwide Vintage Autos). Same truck is on WWV's own inventory list as stock MHM4400 at $31,900 and on Hemmings search ('1980 Chevrolet K10 $31,900'). Nov 27 scan saw it on WWV's list at $29,900 but couldn't open a detail page, so it was never added. Comps: BaT 1987 GMC V1500 6.0L $45,000 (8/14/26), BaT 1987 V10 Silverado $46,000 (11/27/26), BaT 1986 K10 383 stroker $37,500 (11/1/26); tracked Vortec 6.0 1983 K10 (k10-278) asks $49,995. A sorted LQ9/4L60E short bed usually brings high-$30s to mid-$40s, so $31.9k is good money if the swap and body check out. Fair price ~$30k-36k.",
+      "valueRating": "great",
+      "firstSeen": "2026-12-01T08:41:33-07:00",
+      "id": "k10-282"
+    },
+    {
+      "year": 1971,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Long bed Fleetside 4x4, frame-on resto-mod (2020), blue/white",
+      "engine": "Rebuilt 350 V8 (under 2k miles since rebuild), converted to propane",
+      "transmission": "Manual (type not stated)",
+      "price": 35000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 6830,
+      "mileageNote": "Odometer 6,830 (5-digit; true miles unknown). Engine rebuild has under 2k miles",
+      "location": "Newcastle, CA",
+      "state": "CA",
+      "lat": 38.8741,
+      "lng": -121.1335,
+      "source": "ClassicCars.com (private seller)",
+      "url": "https://classiccars.com/listings/view/2130153",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/213/153/62450180-1971-chevrolet-1-2-ton-pickup-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450180-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450173-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450174-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450175-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450176-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450177-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450178-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450179-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450181-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450182-1971-chevrolet-1-2-ton-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/153/62450183-1971-chevrolet-1-2-ton-pickup-std.jpg"
+      ],
+      "condition": [
+        "dark blue and white two-tone, 'good paint but not perfect'",
+        "owned since 1988; frame-on resto-mod 2020",
+        "new rebuilt 350, serpentine drive, Retro Air",
+        "posi rear and transfer case rebuilt ~20 years ago",
+        "straight body and frame, new interior and dash (per seller)",
+        "clear title; light work/parade truck"
+      ],
+      "redFlags": "Propane conversion: limited fueling, possible registration/inspection and insurance hassles; budget to convert back to gasoline. Long bed. Transmission type not stated. $35,000 OBO is a private-party ask. ~750 mi from Phoenix.",
+      "notes": "Dec 1 new on ClassicCars.com (CC-2130153). Photos show a lifted-stance blue/white long-bed K10 with a chromed small block and a clean dash. Comps: BaT 1972 K10 454 4-speed $25,250 (11/6/26), Hagerty 1972 K10 Custom 4-speed $25,025 (11/25/26), BaT 1970 K10 modified short-bed conversion $45,750 (11/20/26). Tracked 1971 K10 long beds ask $39,995 (k10-86/134/191). Fair price for a propane long-bed driver is ~$25k-30k, so it's fair only with a solid discount from the OBO ask.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-01T08:41:33-07:00",
+      "id": "k10-283"
+    },
+    {
+      "year": 1972,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Cheyenne 4x4, frame-off rebuild, Victory Red (Mecum Kissimmee lot V529)",
+      "engine": "GM Goodwrench 350 V8, original 4-bbl intake/carb, headers, dual exhaust",
+      "transmission": "Turbo 700R4 4-speed automatic (overdrive); factory 12-bolt rear",
+      "price": null,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Not shown on the Mecum page",
+      "location": "Kissimmee, FL (Mecum auction)",
+      "state": "FL",
+      "lat": 28.292,
+      "lng": -81.4076,
+      "source": "Mecum Auctions (Kissimmee 2027)",
+      "url": "https://www.mecum.com/lots/1181937/1972-chevrolet-k10-pickup/",
+      "imageUrl": "https://res.cloudinary.com/mecum/image/upload/v1790012404/auctions/FL27/1181937/286927.jpg",
+      "imageUrls": [
+        "https://res.cloudinary.com/mecum/image/upload/v1790012404/auctions/FL27/1181937/286927.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012407/auctions/FL27/1181937/109095.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012409/auctions/FL27/1181937/870242.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012409/auctions/FL27/1181937/498986.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012410/auctions/FL27/1181937/813093.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012407/auctions/FL27/1181937/995422.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012407/auctions/FL27/1181937/479087.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012407/auctions/FL27/1181937/964009.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012407/auctions/FL27/1181937/674940.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012460/auctions/FL27/1181937/972810.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012408/auctions/FL27/1181937/671809.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012408/auctions/FL27/1181937/607504.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012408/auctions/FL27/1181937/747319.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012408/auctions/FL27/1181937/131771.jpg",
+        "https://res.cloudinary.com/mecum/image/upload/v1790012408/auctions/FL27/1181937/632304.jpg"
+      ],
+      "condition": [
+        "comprehensive frame-off rebuild",
+        "Vintage Air and heat",
+        "power steering, power front disc brakes",
+        "new springs and shocks",
+        "33x12.5 BFG tires on refinished factory steel wheels",
+        "oak bed floor with stainless strips",
+        "black Cheyenne interior, tach",
+        "auction"
+      ],
+      "redFlags": "Auction lot, not a buy-now ad: crosses the block Fri Jan 15, 2027 (Kissimmee, Lot V529); Mecum doesn't post a time per lot. No estimate or bid shown. Mileage not stated. 700R4 swap and Goodwrench crate replace the original drivetrain (not numbers-matching). Fresh frame-off red '72s often hammer near or above the top of the budget; add Mecum's buyer's premium (~10%) and transport from Florida.",
+      "notes": "VIN CKE142B150199 (C/K E = 1/2-ton, K = 4WD per the 'rare 4-wheel drive truck' highlight). Mecum: 350 V-8, automatic, Victory Red/black, Vintage Air, 42 photos; options include bed light, front bumper guards, door guards, upgraded sound, 14in factory-style wheel. First seen Nov 25-27 and left in the seen list; added Dec 1 for tracking. Comps: BaT '72 K10 454 4-speed $25,250 (11/6/26), Hagerty '72 K10 Custom 350/4-speed $25,025 (11/25/26), BaT '70 K10 modified short-bed $45,750 (11/20/26), BaT '71 K10 Custom 9k mi $78,500 (11/17/26, outlier). Fair all-in for a fresh frame-off '72 K10 driver with A/C is roughly $35k-45k; anything over ~$45k hammer plus premium is pricey.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-01T08:41:33-07:00",
+      "id": "k10-284"
     }
   ],
   "comps": [
