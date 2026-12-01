@@ -1,0 +1,35 @@
+# Dec 1 phase 2 (Tue, morning run, Arizona time MST). Browser report scan_browser_dec1.txt (text only) deduped vs listings.json (listings+removed+comps), the seen list and phase-1 new_dec1_exec.json.
+# Batch merged: new_dec1_combined.json = phase 1 (2 new + 5 updates) + 1 new (Mecum V529) + k10-281 photos + note/price updates (k10-138, 105, 224, 125, 249, 277).
+# Merge: no --remove, no --sold. Result: added k10-282, k10-283, k10-284; updated 12; removed 0; 175 active, 35 comps.
+# Publish: commit db2b24c, exit 3 -> Render trigger_deploy dep-dc7emfu8bjmc73fus2pg (workspace tea-db5i8dbbc2fs73906igg) -> publish.sh --wait LIVE (175 listings, updated 2026-12-01T08:41:33-07:00).
+
+## FB (browser report data used as-is; FB pages not fetched)
+# 1457213582668979 Lake Havasu 1980 GMC 3/4 ton $18,500 (454, 4-spd, 8in lift, 38s) = OUT OF SCOPE (3/4-ton, at the floor, 4x4 not stated). Not added; seen list.
+# 2718069358639529 Litchfield Park 1970 C10 LB $25,000 / 29624141773876694 Avondale 1977 C10 $18,999 = 2WD. Seen list.
+# 1082651044790899 1976 Blazer Chalet / 1637659120904449 1984 K5 / 3077819265893180 1985 Blazer = not pickups. Seen list.
+# Unlinked suggestions (1983 GMC Sierra $42,500 Litchfield Park; 1974 GMC 2500 Surprise = 3/4-ton seen Nov 30; 1972 K20 $189,900) not evaluated (no URLs).
+
+## eBay (WebFetch timed out x2 on 198833767540; curl 403)
+# 128222861721 1979 Bonanza $36,500 = k10-188 (already noted). 147701678959 = k10-170. 257872601263 = k10-98 (Gearhead 1967). 227630805683 = k10-271 $30,900 same.
+# 940112728655 = k10-262 same. 147662620454 = k10-191 same. 820411354064 = k10-278 same. 168877626284 = k10-99. 168877631525 = k10-87. 880112836399 = k10-13.
+# 307280953952 1985 K10 $55,000 = Davis 1985 K-10 (over budget, seen). 307280953935 = k10-249 cross-post (noted). 307300102868 = k10-125 cross-post (eBay says RWD; noted).
+# 147703276739 k10-277: card shows $28,500 BIN vs $25,000 Nov 30; unconfirmed, price kept, noted.
+# 198833767540 1979 K10 383 stroker EFI auto 4WD 5,994 mi $36,000 OBO = PROBABLE cross-post of k10-105/k10-138 (Exotic Car Trader, 383 stroker Holley EFI, ~6,000 mi). Unconfirmed; noted on both, not added.
+# 198769057057 1980 $23,750 = CDK33 one-ton (skipped Nov 30). 168883616700 1976 K-20 $45,000 = 3/4-ton. 128222485261 1978 K10 $16,500 = below range. 287764553648/307280953942/168894707635 = Blazers. All to seen list.
+
+## Hemmings classifieds
+# 2980985 1980 Denver $31,900 = phase-1 new k10-282 (WWV MHM4400). 2956895 1981 Grand Rapids $28,900 = k10-224 (noted). 2911721 = k10-68. 2961408 = k10-87.
+# 2945328 (1987 Concord = removed k10-36) / 2919302 (1984 Lithia = old k10-24?) stale cards (redirected Nov 29). Not added.
+# 2944069 k10-138: card $40,995 (was $41,499) -> price updated. Others match tracked prices (k10-220, 173, 229, 134, 135, 31, 30/223, 38, 99, 13, 98, 188). 2965561 1972 Runnemede = C20 VIN, $56k elsewhere (Nov 28), not added.
+# Hemmings auctions: no K-series.
+
+## Classic.com (no URLs): all in-range cards map to tracked trucks (k10-165, 68, 102, 103, 230, 188, 170, 31, 38, 98, 99, 30/223, 46). $9,270 Fort Wayne = artifact.
+## Cars & Bids: 0 live.
+
+## Mecum (curl with browser UA worked today -> photos)
+# 1181937 V529 1972 K10 (Fri Jan 15, VIN CKE142B150199, "rare 4-wheel drive truck") = NEW k10-284, 15 photos.
+# 1184853 L200 1983 K10 540 big-block (Sun Jan 10): 4x4 not stated (4in lift, 35s, "rebuilt axle assemblies" imply it). NOT ADDED, unconfirmed.
+# 1181996 J142 = k10-281: added 15 Mecum photos. 1185488 = k10-264, 1182668 = k10-151, 1187064 = k10-259, 1186141 = k10-273, 1180759 = k10-274.
+# 1184865 S223 1985 K10 KC (Sat Dec 5): seen; unchanged decision (4WD not stated, likely > $50k).
+
+## Seen list: +26 URLs (13 browser-pass, 6 Hemmings, 7 phase-1 incl. CC 2130896/2130153/2130675/2130300/2130396, Fourbie 1976-gmc-k1500, Hagerty b54881a7). 531 -> 557 lines. Pre-existing duplicate line (Mecum 1181996) left as-is.
