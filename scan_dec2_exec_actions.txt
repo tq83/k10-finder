@@ -1,0 +1,69 @@
+K10 ALERT SCAN, PHASE 1 (executor), Wed Dec 2 2026, ~8:19-8:50 AM Arizona time (MST)
+Batch: new_dec2_exec.json (1 new + 4 updates, 0 comps). NOT merged, NOT published, seen list NOT edited.
+Scratch/work files: dec2/ (BaT/CCD/CL/Fourbie/Hagerty/Davis pulls, CC photo probe, dryrun.txt).
+
+== DRY RUN (planned command below) ==
+added 1: k10-285
+updated 4: k10-272(price,notes), k10-06(price,notes), k10-30(price,notes), k10-165(notes)
+removed 2: k10-18 [removed (gone/sold elsewhere)], k10-252 [removed (gone/sold elsewhere)]
+now 174 active listings, 35 comps
+dry run: nothing written
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_dec2_exec.json \
+  --remove https://www.classiccardeals.com/Listing/429995/1987-Chevrolet-K10-Silverado.aspx https://www.fourbieexchange.com/listing/1984-chevrolet-k10-2
+ - k10-18 (CCD 1987 K10 Silverado, $29,900): the CCD page has redirected to inventory for 3 days, and its ClassicCars.com copy CC-2107633 now says "This vehicle has been sold". No price shown, so --remove, not --sold.
+ - k10-252 (Fourbie / Toy Shed Trucks 1984 K10, $29,500): the Fourbie URL now redirects to /listings, and toyshedtrucks.com/inventory shows only a 1993 Dodge. No price, so --remove.
+ - No --sold: no tracked auction ended. k10-272 ends tomorrow. BaT completed results (Chevy C/K 67-72 and 73-91, GMC C/K 73-91) show nothing new in scope since the Nov 29 '77 K10 at $28,500, which is already a comp.
+ - Use ONE --remove with both URLs. --remove is nargs='*', so a second --remove flag would replace the first one. This is the exact form used for the dry run.
+
+== SEEN-LIST URLS TO ADD (phase 2) ==
+https://classiccars.com/listings/view/2131472
+https://www.hagerty.com/marketplace/classified/1985-GMC-K1500/111175f9-b852-405b-ae51-f839b833d7b2
+https://www.hagerty.com/marketplace/auction/1979-Chevrolet-K20/10cc9cdd-cf9a-496f-adf3-eedb369f0237
+https://classiccars.com/listings/view/2127955
+https://classiccars.com/listings/view/2131296
+https://www.fourbieexchange.com/listing/1972-chevrolet-k10-1
+https://www.fourbieexchange.com/listing/1978-gmc-k1500
+https://www.fourbieexchange.com/listing/1976-chevrolet-k10-stepside-4x4
+
+== NEW ==
+k10-285 (planned id): 1985 GMC K1500 Sierra Classic, short bed 4x4, tan over tan vinyl bench. Newer GM crate 350, automatic. $33,995 ask from Pederson's Classics (dealer), Sioux Falls SD (43.5446,-96.7311), stock R510242, VIN 1GTEK14L1FJ510242 (K = 4WD).
+  Mileage: 30,252 shown, dealer says TMU (turned over); CC lists 130,252. Set to null.
+  URL https://classiccars.com/listings/view/2131472 (15 CC photos). Also on Hagerty as a classified at $33,900 (111175f9, listed about Dec 1).
+  Condition: dealer calls it rust free and well kept. A/C compressor replaced recently, lower paint redone last year, upper paint has several touch-ups. Restored rims, near-new tires, dual tanks, "most every gauge" works. Sold as-is, all sales final, no financing.
+  Red flags: unknown true miles, touched-up paint, and a northern truck, so check cab corners, rockers, bed and frame.
+  Fair-price take: PRICEY (fair about $22-27k). BaT comps: '85 GMC K1500 Sierra Classic 350 sold $17,000 (11/16) and $15,500 (11/4); '86 GMC K1500 Sierra Classic bid to $32,500 (9/22, not sold); '77 K10 $28,500 (11/29). Similar asks: k10-72 B&B '85 K1500 $31,950, k10-33 '85 K1500 $33,995.
+
+== RELISTS / CROSS-POSTS ==
+ - CC-2127955: Gateway Milwaukee 1987 Chevy V10 4x4, red/red, 350, 3-speed auto, 13,721 shown, $49,000, VIN 1GCEV14K3HF379478. Same VIN as k10-32, removed Nov 22 when CC-2115371 said sold. This newer CC ad is live at the same $49,000 (no price change). Not re-added. Phase 2 can re-add it. Take: pricey vs BaT '87 V10 Silverado $46,000 (11/27).
+ - Fourbie 1972 K10 (Gateway Philadelphia stock 2140-PHY, 10,332 TMU, 350/4-speed) is at $49,000. The same truck was $56,000 on carsforsale/Hypercars on Nov 28. It was not added then because its VIN CCE242J143718 decodes as a 2WD C20. Still not added.
+ - k10-67 Skyway 1978 GMC K1500 LS: the Fourbie copy is $46,997, same as tracked.
+ - k10-165 Streetside 1976 K10 stepside: Streetside shows $48,495, but the Fourbie copy still shows the old $50,495. Noted in the batch.
+ - CC-2131472 = Hagerty 111175f9 (the new GMC above, $33,995 vs $33,900).
+
+== PRICE / STATUS CHANGES ==
+ - k10-272 BaT 1973 K20, No Reserve: $27,250/13 bids -> $27,500/14 bids (alejandroromeromx). Ends Thu Dec 3 at 11:28 AM AZ.
+ - k10-06 GR 1981 K10 (CC-2093502): $28,900 -> $27,110.
+ - k10-30 GR 1985 K10 (CC-2113861): $26,110 -> $24,110.
+ - k10-18 and k10-252: gone (see removals above).
+
+== WATCH / NOT ADDED ==
+ - Hagerty auction, 1979 Chevrolet K20 Scottsdale 4x4, No Reserve, Magna UT. Bid $2,100 with 13 bids; ends Tue Dec 8 at 12:40 PM AZ. VIN CKL249J126285, 74,550 shown (TMU), 350 with Edelbrock 4bbl, 3-speed auto, older yellow repaint with graphics; wheels, tires, trans and exhaust replaced by the owner; clean UT title. Today's bid is far below range; likely hammer about $12-20k (Hagerty '79 K20 427 bid to $14,000 on 11/13; k10-137 B&B '73 K20 asks $25,950). Worth watching if Tarry wants a cheap 3/4-ton no-reserve truck.
+ - CC-2131296 1978 GMC "Custom", Premier Auction Group (Punta Gorda FL, Dec 3-5): VIN TCU = 2WD, 22in wheels. Out of scope.
+ - WWV 1978 Chevrolet "factory LF8 454 short bed" $34,900 (LCC2112): 2WD/4x4 not stated and no detail page fetchable. Likely a C10, unconfirmed.
+ - Over budget: CC-2130279 Earth MotorCars 1970 K10, now $86,675 (was $79,675); Vanguard 1985 K20 $99,900 and 1987 Silverado 4x4 $109,900; Fourbie 1987 V10 Grand Rapids $79,900; Davis 1977 K-20 $57,995, 1985 K10 $55,000, 1984 GMC $69,995.
+ - Under range: CCD 432789 1987 K20 4WD $13,900; CCD 427718 1979 GMC K1500 4WD $14,900; Hagerty 1984 K10 b54881a7 now shows $16,900; Fourbie 1977 K10 Trevor WI $13,995; CL ABQ 1967 Suburban K10 $16,500.
+ - Davis: same lineup. Coming soon with no price: 1987 V10 87C0736C (k10-142), 1986 GMC 86G3704, 1983 Stepside 83C1087T, 1978 K10 78C9442. davis4x4 agrees with the main site on 84C9792 $19,995, 84C9317 $38,500 and 86G6999 $39,995. davis4x4 shows no price for the 1985 K-10 ($55,000 on the main site) or the 1980 K-20 (k10-249). k10-249's window sticker still shows $29,500, but the truck is still not on the main square-body list.
+ - Barrett-Jackson 2027 Scottsdale (Jan 23-31): docket still "Coming soon".
+
+== CHECKED LIVE, NO CHANGE ==
+BaT: all 773 live lots; the only K-series pickup is k10-272 (others in scope are K5 Blazers and a '88 Jimmy). ClassicCars.com: K-10 / K-20 / GMC / Chevy "Pickup" date-sorted searches; opened 2131472, 2131296, 2127955, 2093502, 2113861, 2107633, 2121762, 2123874, 2082895, 2093271, 2098132; the rest match prices on the search pages. CCD: all 28 tracked load at their tracked prices (k10-18 still redirects); Chevy/GMC pages 1-3 have nothing new in scope. Craigslist: 28 areas x 11 queries ($15-55k), nothing new in scope (4 query pages came back short); all 8 tracked CL ads live and unchanged. Hagerty: K10/K20/K1500/K15/Sierra/Silverado/C10 pages; k10-176 live at $33,995; k10-177 $39,500. Fourbie: all 46 listing pages scanned; tracked live except k10-252. Bird (k10-126 $39,000, k10-121 $49,000), GR (k10-170 live $29,900; GR's 1985 K-10 = k10-30), Streetside (k10-165 $48,495, k10-68 $48,495), WWV list (k10-13 $22,900, k10-187 $26,900, k10-282 $31,900), B&B 8 tracked, DMG k10-28 $39,990, Rickie's k10-46 $19,995, Wild About Cars k10-268 $20,000, Sparky's k10-193 $29,900, Duc (same K10 lineup, no prices, nothing new), Down South (two K5s + seen 1987 GMC), Canyon State (site + classic.com page: no trucks), PC Classic (no square-body K), Vanguard (all over $99k), Fast Lane page 1 (pre-1965 only; k10-278 live per CC-2130738 $49,995).
+
+== UNCHECKED / BLOCKED ==
+ - Gateway Classic Cars (incl. Scottsdale): curl 403, WebFetch timed out twice. Gateway lots on CC were checked (Philadelphia 1985 K10 k10-99, St. Louis 1968 K10 k10-87, Milwaukee V10 CC-2127955).
+ - Unique Classic Cars: curl 403, WebFetch timed out.
+ - Volo: 403 on both curl and WebFetch.
+ - Fast Lane: only page 1 renders (to 1964); later pages not fetched.
+ - Hemmings, classic.com detail pages, carsforsale (k10-105/212/228): Cloudflare or captcha (not bypassed). Left to the browser pass with eBay, Facebook, Cars & Bids and Mecum.
+ - Hagerty classified 111175f9 detail page timed out; its price, city and listing status come from Hagerty search data.

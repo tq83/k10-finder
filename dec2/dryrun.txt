@@ -1,0 +1,5 @@
+added 1: k10-285
+updated 4: k10-272(price,notes), k10-06(price,notes), k10-30(price,notes), k10-165(notes)
+removed 2: k10-18 [removed (gone/sold elsewhere)], k10-252 [removed (gone/sold elsewhere)]
+now 174 active listings, 35 comps
+dry run: nothing written

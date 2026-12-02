@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:41:33-07:00",
+  "updated": "2026-12-02T08:36:45-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -93,7 +93,7 @@
       "trim": "4x4",
       "engine": "350 V8",
       "transmission": "Automatic",
-      "price": 28900,
+      "price": 27110,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": 67175,
@@ -123,7 +123,7 @@
         "dealer"
       ],
       "redFlags": "Sold as-is with no detail on rust. Ask for underside photos.",
-      "notes": "Dealer listing.",
+      "notes": "GR Auto Gallery (Kentwood MI), stock B6682 S, VIN 1GCEK14H2BF350140 (same truck as classic.com k10-224). Red over black leather, 350 with Edelbrock carb, auto, lift, Mickey Thompson tires. Dec 2: CC ask cut $28,900 -> $27,110.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-16T21:30:00-07:00"
     },
@@ -350,51 +350,6 @@
       "valueRating": "fair",
       "firstSeen": "2026-10-17T08:12:39-07:00",
       "id": "k10-17"
-    },
-    {
-      "year": 1987,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Silverado Stepside 4x4 (lifted)",
-      "engine": "350 TBI V8",
-      "transmission": "Automatic",
-      "price": 29900,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": 162000,
-      "mileageNote": "162,000 per listing (5-digit odometer, unverified)",
-      "location": "Arizona (city not listed)",
-      "state": "AZ",
-      "lat": 34.17,
-      "lng": -111.93,
-      "source": "Classic Car Deals",
-      "url": "https://www.classiccardeals.com/Listing/429995/1987-Chevrolet-K10-Silverado.aspx",
-      "imageUrl": "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/1202625710438509.jpg",
-      "imageUrls": [
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/1202625710438509.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/92026259124518911.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/12026259124518362.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/202026259124519727.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/162026259124519425.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/182026259124519567.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/22026259124518457.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/32026259124518519.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/42026259124518582.jpg",
-        "https://www.totalwebmanager.com/TWM/Images/1264/429995/Full/52026259124518645.jpg"
-      ],
-      "condition": [
-        "original paint (patina)",
-        "working A/C",
-        "lift",
-        "cowl hood",
-        "clean title",
-        "broker"
-      ],
-      "redFlags": "VIN shown is the stock # (AMS49089), so get the real VIN to confirm a factory K10 (V10 for '87). Patina paint, so check the cab corners, rockers and bed sides in person. The broker doesn't list the city.",
-      "notes": "Broker listing (Cadillac, MI dealer) for a truck in Arizona. Stepside bed and a mild lift per the photos. Loaded (power windows/locks, tilt, cruise, dual tanks), new A/C and alternator, and serviced by the same mechanic for 8 years. Nov 27: CCD raised the ask $24,495 -> $29,900 (page title). At $29.9k with 162k miles it is now pricey against BaT 1987 V10 Custom Deluxe 4-speed $10,000 (11/18) and 1987 GMC V1500 Sierra Classic $29,524 (8/12). Nov 30: the CCD listing page (429995) now redirects to CCD's inventory page, but the same truck is still live on ClassicCars.com as https://classiccars.com/listings/view/2107633 at $29,900. Could be sold or just pulled from CCD's site; recheck next run. Dec 1: CCD page still redirects to inventory (2nd day); the ClassicCars.com K-10 search still shows the '1987 K10 Silverado 1500, 162,000 miles' card at $29,900.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-10-17T13:19:32-07:00",
-      "id": "k10-18"
     },
     {
       "year": 1984,
@@ -656,7 +611,7 @@
       "trim": "Custom Deluxe Short Bed 4x4",
       "engine": "350 V8",
       "transmission": "Automatic",
-      "price": 26110,
+      "price": 24110,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": 74386,
@@ -692,7 +647,7 @@
         "dealer"
       ],
       "redFlags": "Michigan truck: check the cab corners, rockers and frame for rust. Sold as-is; 3.5% fee if paying by card.",
-      "notes": "GR Auto Gallery. White over burgundy cloth bench, 6.5 ft bed. VIN 1GCEK14H1FS195464. ClassicCars.com ask went from $25,900 to $26,110 on Oct 25. GR Auto Gallery's own site still shows $25,900.",
+      "notes": "GR Auto Gallery. White over burgundy cloth bench, 6.5 ft bed. VIN 1GCEK14H1FS195464. ClassicCars.com ask went from $25,900 to $26,110 on Oct 25. GR Auto Gallery's own site still shows $25,900. Dec 2: CC ask cut $26,110 -> $24,110. GR's own inventory list shows no price.",
       "valueRating": "fair",
       "firstSeen": "2026-10-17T18:21:04-07:00",
       "id": "k10-30"
@@ -4449,7 +4404,7 @@
         "32x11.50x15 tires"
       ],
       "redFlags": "Mileage unknown (3,915 shown). 700R4 swap (not original). Full repaint and new bed panels, so check for filler and rust under the paint. Tires showing light aging. Still priced near the top of the market for a driver-grade stepside.",
-      "notes": "Nov 28: Streetside cut the ask $50,495 -> $48,495 (price includes doc fee). Listing now has a full write-up: 350 with center-bolt heads, MSD ignition, Proform 4bbl, long-tube headers, Flowmaster, 700R4, Dana 44 / 12-bolt, power steering, front discs, A/C, cloth bench, 32x11.50 tires, free 1-month/250-mile warranty. Same truck as Hemmings k10-220 (check that ask in the browser run). Nov 15: $49,995 -> $50,495.",
+      "notes": "Nov 28: Streetside cut the ask $50,495 -> $48,495 (price includes doc fee). Listing now has a full write-up: 350 with center-bolt heads, MSD ignition, Proform 4bbl, long-tube headers, Flowmaster, 700R4, Dana 44 / 12-bolt, power steering, front discs, A/C, cloth bench, 32x11.50 tires, free 1-month/250-mile warranty. Same truck as Hemmings k10-220 (check that ask in the browser run). Nov 15: $49,995 -> $50,495. Dec 2: Streetside still $48,495. The Fourbie cross-post (fourbieexchange.com/listing/1976-chevrolet-k10-stepside-4x4) still shows the old $50,495.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-30T08:31:19-07:00",
       "id": "k10-165"
@@ -6532,60 +6487,6 @@
       "id": "k10-250"
     },
     {
-      "year": 1984,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Silverado 4x4, 4in lift (brown/tan two-tone)",
-      "engine": "305ci V8",
-      "transmission": "Automatic, 4x4",
-      "price": 29500,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": 125103,
-      "mileageNote": "125,103 listed as original miles (dealer claim; 5-digit odometer)",
-      "location": "Osage City, KS (Toy Shed Trucks)",
-      "state": "KS",
-      "lat": 38.6339,
-      "lng": -95.8258,
-      "source": "Fourbie Exchange (Toy Shed Trucks, dealer)",
-      "url": "https://www.fourbieexchange.com/listing/1984-chevrolet-k10-2",
-      "imageUrl": "https://www.fourbieexchange.com/storage/uploads/8825/8MSq6TtKV7sOPPSv4ltgsyD6vPcmsg8eNSAXOkp8.jpg",
-      "imageUrls": [
-        "https://www.fourbieexchange.com/storage/uploads/8825/8MSq6TtKV7sOPPSv4ltgsyD6vPcmsg8eNSAXOkp8.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/GiZaM7I52JcitVpCbNF0h54J0ywJZroWZaieTfvv.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/cj31Ra00P5Esc0lPWxis96Qn0K2mSjTslgf1Cs9N.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/gnGvUrd4kqMVyQEz39jLYkapErkaIZVTPmd7sVe4.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/dvh6MKpQRWPABcGi8OcYK6zqTB1E1vbZMWPoz9sW.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/pFCJUeo9J826OoZer5q0k1hbpGN3IjAJH3IEvIKV.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/0bFsP6zwm97Ux5K4Id0OiMhglHzRGWCId3Uw1Md2.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/Lfx4A6T4CDeeym5H8BiplIopCCEe8tMJ99y1a8UA.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/8WsW9viUGqGYWx9ysNlH5BtkHu1WknoGpF5RAx6T.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/Op5EFv1osYRxNykn8Bw6JCn68gOelLSCX0HYmyeE.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/XuanoxBA6FzoQvwaVB834dd5z9jk0g0QjvaPtx5y.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/d4C1KVqk0lfRKr2Hsu37xEFVaTbqxx2k5lB3sEVD.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/PgtPHr6btLLuwBfgXOegKh2UbkQuKvfy6hJREUpW.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/hO5Nae0m23tETfPx4hEUJn95oDm73jh9a9DGOFeM.jpg",
-        "https://www.fourbieexchange.com/storage/uploads/8825/6GpzooSS97fcczfdYHq9W4gYNsks4NvrOONjplzd.jpg"
-      ],
-      "condition": [
-        "Silverado trim",
-        "rust-free (dealer claim)",
-        "cold A/C",
-        "power windows/locks",
-        "original radio and quartz clock work",
-        "dual tanks",
-        "new 4in lift, springs, shocks, stabilizer",
-        "new aluminum wheels, 315/75R16 M/T tires",
-        "clean title"
-      ],
-      "redFlags": "Dealer ad, VIN only on request, so ask for it and check the mileage claim. Fourbie notes additional fees may apply. The lift and 35in-class tires are fresh, so check the steering and driveline angles.",
-      "notes": "Toy Shed Trucks (toyshedtrucks.com, 785-230-1849), listed on Fourbie. 46 photos; brown and tan two-tone, and it appears to be a long bed in the photos. The ad says it runs and drives great, with working A/C, heat, power windows and locks. About 13 hours' drive from Phoenix. Comps: BaT 1984 K10 Silverado sold for $29,500 (Oct 2). Fair at the ask if it is as rust-free as claimed; a long bed with a 305 gives some room to negotiate.",
-      "valueRating": "fair",
-      "firstSeen": "2026-11-15T08:36:07-07:00",
-      "city": "Osage City",
-      "id": "k10-252"
-    },
-    {
       "year": 1977,
       "make": "Chevrolet",
       "model": "K20",
@@ -7231,7 +7132,7 @@
         "No rust disclosure; inspect cab corners, rockers, floors",
         "Deposit terms inconsistent ($250 vs $500 non-refundable), $499 doc fee, firm price"
       ],
-      "notes": "VIN 1GCEK14H0EF342980. BIN $30,900, no offers. Comps: BaT 1984 K10 Silverado $29,500 (10/2/26); C&B 1984 K10 $20,750.",
+      "notes": "VIN 1GCEK14H0EF342980. BIN $30,900, no offers. Comps: BaT 1984 K10 Silverado $29,500 (10/2/26); C&B 1984 K10 $20,750. Update Dec 2: relisted on eBay as item 227642052820 (https://www.ebay.com/itm/227642052820), same $30,900 BIN, 108,315 mi; no price change.",
       "valueRating": "pricey",
       "firstSeen": "2026-11-25T08:42:03-07:00",
       "id": "k10-271"
@@ -7243,7 +7144,7 @@
       "trim": "4x4 Fleetside (3/4-ton), refurbished, lifted (No Reserve)",
       "engine": "350 V8, rebuilt 2025 (.030 over), Edelbrock 4-barrel",
       "transmission": "3-speed automatic, dual-range transfer case",
-      "price": 27250,
+      "price": 27500,
       "priceType": "bid",
       "auctionEnd": "2026-12-03T11:28:00-07:00",
       "mileage": null,
@@ -7285,7 +7186,7 @@
         "Kansas title branded 'Antique' (vehicle class, not salvage)"
       ],
       "redFlags": "3/4-ton K20, not a K10 (heavier ride, 8-lug). Repaint, replaced hood and bedsides: check cab corners, rockers, floors and frame for rust/filler. True mileage unknown. Gooseneck hitch means it did work-truck duty. Same truck ran on BaT in July 2026 (lot 252,690) and was bid to $39,500 without selling; now relisted with No Reserve. Base interior (heater, lap belts, no A/C mentioned).",
-      "notes": "BaT lot #277,511, dealer seller BDAS, chassis CKY243J117957. Nov 28 AM: still $23,500 (11 bids, high bidder Samerar1). No Reserve. Ends Thu Dec 3 at 11:28 AM Arizona time (10:28 AM PT), extends on late bids. Earlier BaT run: https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-6/ bid to $39,500 on 7/16/26, reserve not met. K20 comps (BaT): 1978 K20 Scottsdale 383 $24,000 (10/30/26), 1986 K20 Silverado ZZ4 $21,750 (11/3/26), 1985 K20 Scottsdale $17,155 (11/5/26), 1975 K20 454 Fall Guy tribute $57,500 (11/5/26). Fair hammer for a refreshed 3/4-ton driver is about $22k-30k; fair at today's bid, pricey above ~$32k. Nov 30 AM: bid $27,000 (12 bids, high bidder 2wheeladvr), up from $23,500/11 bids. Dec 1 AM: bid $27,250 (13 bids, high bidder Samerar1 again). Still No Reserve; ends Thu Dec 3 at 11:28 AM Arizona time.",
+      "notes": "BaT lot #277,511, dealer seller BDAS, chassis CKY243J117957. Nov 28 AM: still $23,500 (11 bids, high bidder Samerar1). No Reserve. Ends Thu Dec 3 at 11:28 AM Arizona time (10:28 AM PT), extends on late bids. Earlier BaT run: https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-6/ bid to $39,500 on 7/16/26, reserve not met. K20 comps (BaT): 1978 K20 Scottsdale 383 $24,000 (10/30/26), 1986 K20 Silverado ZZ4 $21,750 (11/3/26), 1985 K20 Scottsdale $17,155 (11/5/26), 1975 K20 454 Fall Guy tribute $57,500 (11/5/26). Fair hammer for a refreshed 3/4-ton driver is about $22k-30k; fair at today's bid, pricey above ~$32k. Nov 30 AM: bid $27,000 (12 bids, high bidder 2wheeladvr), up from $23,500/11 bids. Dec 1 AM: bid $27,250 (13 bids, high bidder Samerar1 again). Still No Reserve; ends Thu Dec 3 at 11:28 AM Arizona time. Dec 2 ~8:20 AM AZ: bid $27,500 (14 bids, high bidder alejandroromeromx). Still No Reserve; ends Thu Dec 3 at 11:28 AM Arizona time.",
       "valueRating": "fair",
       "firstSeen": "2026-11-27T08:37:20-07:00",
       "id": "k10-272"
@@ -7768,6 +7669,111 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-01T08:41:33-07:00",
       "id": "k10-284"
+    },
+    {
+      "year": 1985,
+      "make": "GMC",
+      "model": "K1500",
+      "trim": "Sierra Classic short bed 4x4, tan over tan",
+      "engine": "350 V8 (newer GM crate engine per dealer); VIN engine code L (5.7L)",
+      "transmission": "Automatic",
+      "price": 33995,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Odometer shows 30,252; dealer says TMU (turned over), CC lists 130,252",
+      "location": "Sioux Falls, SD",
+      "state": "SD",
+      "lat": 43.5446,
+      "lng": -96.7311,
+      "source": "ClassicCars.com (Pederson's Classics, dealer, stock R510242)",
+      "url": "https://classiccars.com/listings/view/2131472",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/213/1472/62496154-1985-gmc-1500-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496154-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496142-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496143-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496144-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496145-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496146-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496147-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496148-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496149-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496150-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496151-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496152-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496153-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496155-1985-gmc-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/1472/62496156-1985-gmc-1500-std.jpg"
+      ],
+      "condition": [
+        "dealer",
+        "short bed",
+        "rust-free (dealer claim)",
+        "crate 350",
+        "A/C compressor replaced",
+        "lower paint redone 2025; upper has touch-ups",
+        "dual tanks",
+        "restored rally rims, near-new tires",
+        "vinyl bench"
+      ],
+      "redFlags": "Sold as-is, all sales final, no dealer financing. True mileage unknown (TMU). Upper paint has several touch-ups. 'Most every gauge' works, so expect a gauge or two not working. South Dakota truck: verify the rust-free claim on cab corners, rockers, bed floor and frame.",
+      "notes": "New Dec 2 (CC-2131472). VIN 1GTEK14L1FJ510242 (K = 4WD). Also posted on Hagerty Marketplace as a classified at $33,900 (https://www.hagerty.com/marketplace/classified/1985-GMC-K1500/111175f9-b852-405b-ae51-f839b833d7b2). Pederson also has k10-49 (1987 V10) and k10-176 (1970 K20). Comps: BaT 1985 GMC K1500 Sierra Classic 350 sold $17,000 (11/16/26) and $15,500 (11/4/26); BaT 1986 GMC K1500 Sierra Classic bid to $32,500 (9/22/26, not sold); BaT 1977 K10 sold $28,500 (11/29/26). Asks: k10-72 B&B 1985 GMC K1500 $31,950, k10-33 1985 GMC K1500 $33,995. Fair is about $22-27k for a driver-grade 130k-mile short bed. Pricey at $33,995.",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-02T08:36:45-07:00",
+      "id": "k10-285"
+    },
+    {
+      "year": 1987,
+      "make": "Chevrolet",
+      "model": "V10",
+      "trim": "Short Bed 4x4, red over burgundy-red",
+      "engine": "350 V8 (small block)",
+      "transmission": "3-speed automatic",
+      "price": 49000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "13,721 shown; not verified (Classic.com marked the earlier ad TMU)",
+      "location": "Caledonia, WI",
+      "state": "WI",
+      "lat": 42.8078,
+      "lng": -87.9242,
+      "source": "ClassicCars.com (Gateway Classic Cars of Milwaukee, dealer, stock 1883-MWK)",
+      "url": "https://classiccars.com/listings/view/2127955",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/212/7955/62358331-1987-chevrolet-pickup-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358331-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358313-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358319-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358325-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358332-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358359-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358366-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358372-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358398-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358404-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358410-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358433-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358444-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358450-1987-chevrolet-pickup-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/212/7955/62358480-1987-chevrolet-pickup-std.jpg"
+      ],
+      "condition": [
+        "Clean presentation per dealer",
+        "Red exterior, burgundy red interior",
+        "Chrome grille, bright bumpers, stainless trim",
+        "All-terrain tires, raised 4x4 stance"
+      ],
+      "redFlags": [
+        "Gateway description is general hype with few specifics",
+        "Mileage not verified (earlier ad flagged TMU)",
+        "Was marked sold Nov 22 on CC-2115371 and is now relisted: ask why the deal fell through"
+      ],
+      "notes": "Relist of k10-32 (same VIN 1GCEV14K3HF379478; old ad CC-2115371 said sold and was removed Nov 22). Same $49,000 ask, no price change. Comp: BaT 1987 V10 Silverado sold $46,000 (11/27).",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-02T08:36:45-07:00",
+      "id": "k10-286"
     }
   ],
   "comps": [
@@ -9314,6 +9320,28 @@
       "url": "https://bringatrailer.com/listing/1977-chevrolet-k10-pickup-20/",
       "reason": "sold $28500",
       "removedAt": "2026-11-30T08:42:58-07:00"
+    },
+    {
+      "id": "k10-18",
+      "year": 1987,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado Stepside 4x4 (lifted)",
+      "lastPrice": 29900,
+      "url": "https://www.classiccardeals.com/Listing/429995/1987-Chevrolet-K10-Silverado.aspx",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-02T08:36:45-07:00"
+    },
+    {
+      "id": "k10-252",
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado 4x4, 4in lift (brown/tan two-tone)",
+      "lastPrice": 29500,
+      "url": "https://www.fourbieexchange.com/listing/1984-chevrolet-k10-2",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-02T08:36:45-07:00"
     }
   ]
 }

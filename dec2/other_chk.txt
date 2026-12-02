@@ -1,0 +1,53 @@
+403 https://www.worldwidevintageautos.com/vehicles/22273/1981-chevrolet-k10 | 403 Forbidden | [] | set()
+200 https://dmgautoabq.com/vdp/23249222/Used-1981-GMC-CK-1500-Regular-Cab-4WD-for-sale-in-Albuquerque-NM-87123 | 1981 GMC C/K 1500 Regular Cab 4WD | ['$39,990', '$39,990'] | set()
+200 https://www.rickiesautollc.com/details/used-1983-chevrolet-ck-10-series/131311949 | 1983 Chevrolet C/K 10 Series For Sale in Portland, OR - RICKIES AUTO, LLC. | ['$19,995'] | set()
+403 https://www.streetsideclassics.com/vehicles/7888-dfw/1986-chevrolet-k10-4x4-tribute-show-truck | 403 Forbidden | [] | set()
+200 https://www.bnbautosales.com/inventory/used-1987-chevrolet-v10-shortbox-4x4-1gcev14k4hs178065-in-brookings-sd |  | ['$37,550', '$39,000', '$1,500', '$37,550', '$37,550', '$39,000'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1985-gmc-k1500-4x4-1gtek14h2fj504641-in-brookings-sd |  | ['$31,950', '$32,000', '$31,950', '$31,950', '$32,000', '$31,950'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1979-gmc-k1500-shortbox-4x4-tkl149j516709-in-brookings-sd |  | ['$31,600', '$34,500', '$2,950', '$31,600', '$31,600', '$34,500'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1978-chevrolet-k10-ckl148f385044-in-brookings-sd |  | ['$27,050', '$28,000', '$1,000', '$27,050', '$27,050', '$28,000'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1970-chevrolet-k10-ke140j140403-in-brookings-sd |  | ['$35,950', '$44,500', '$8,600', '$35,950', '$35,950', '$44,500'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1972-chevrolet-k10-cke142s107176-in-brookings-sd |  | ['$35,950', '$44,500', '$8,600', '$35,950', '$35,950', '$44,500'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1971-gmc-k15-shortbox-4x4-ke134z121881-in-brookings-sd |  | ['$47,550', '$49,500', '$2,000', '$47,550', '$47,550', '$49,500'] | {'sold'}
+403 https://www.carsforsale.com/vehicle/details/125259192 | Check The Box To Continue Shopping - Carsforsale.com | [] | set()
+200 https://www.birdimportstx.com/vehicle-details/used-1976-gmc-k15-truck-boerne-tx-id-63942549 | 1976 GMC K15 TRUCK Boerne TX 63942549 | ['$10,000', '$10,000', '$15,000', '$15,000', '$20,000', '$20,000'] | set()
+200 https://www.davisautosales.com/windowsticker/vehicle/1263841/1985_GMC_K-15_SQUAREBODY_4X4 | Buy A 1985 GMC C/K 1500 At Davis Auto Sales In VA! | ['$49,995', '$69,995', '$39,995', '$17,500', '$12,995', '$49,995'] | {'sold'}
+200 https://www.davisautosales.com/windowsticker/vehicle/1248565/1982_CHEVROLET_C/K_10 | Buy A 1982 CHEVROLET C/K 10 At Davis Auto Sales In VA! | ['$39,995', '$55,000', '$27,995', '$38,995', '$39,995'] | {'sold'}
+200 https://www.davisautosales.com/windowsticker/vehicle/1238494/1980_CHEVROLET_C/K_PICKUP_1500 | Buy A 1980 CHEVROLET C/K PICKUP 1500 At Davis Auto Sales In VA! | ['$47,995', '$29,500', '$9,995', '$74,995', '$97,500', '$47,995'] | {'sold'}
+200 https://www.birdimportstx.com/vehicle-details/used-1973-chevrolet-k10-truck-boerne-tx-id-62526795 | 1973 CHEVROLET K10 TRUCK Boerne TX 62526795 | ['$10,000', '$10,000', '$15,000', '$15,000', '$20,000', '$20,000'] | set()
+200 https://www.fourbieexchange.com/listing/1980-chevrolet-k10-custom-delxue | 1980 Chevrolet K10 Custom Delxue for sale in Trevor, WI - Fourbie Exchange - Fourbie Excha | ['$19,995', '$46,500', '$39,000', '$33,000', '$49,000'] | set()
+403 https://www.hemmings.com/classifieds/listing/1971-chevrolet-k10-wayne-mi-2956897 | Just a moment... | [] | set()
+403 https://www.hemmings.com/classifieds/listing/1967-chevrolet-reno-nv-2819170 | Just a moment... | [] | set()
+200 https://www.davisautosales.com/windowsticker/vehicle/1265261/1987_CHEVROLET_R10 | Buy A 1987 CHEVROLET R10 At Davis Auto Sales In VA! | ['$34,800', '$17,995', '$59,995', '$28,995', '$17,995', '$34,800'] | {'sold'}
+200 https://www.bnbautosales.com/inventory/used-1973-chevrolet-k20-cheyenne-4x4-cky243j150151-in-brookings-sd |  | ['$25,950', '$27,500', '$1,600', '$25,950', '$25,950', '$27,500'] | {'sold'}
+403 https://www.hemmings.com/classifieds/listing/1979-chevrolet-k10-fort-lauderdale-fl-2944069 | Just a moment... | [] | set()
+200 https://www.davisautosales.com/windowsticker/vehicle/1266299/1987_CHEVROLET_V10 | Buy A 1987 CHEVROLET V10 At Davis Auto Sales In VA! | ['$25,000', '$25,000', '$59,995', '$34,800', '$17,995', '$12,500'] | {'sold'}
+200 https://www.fourbieexchange.com/listing/1979-chevrolet-k10-scottsdale | 1979 Chevrolet K10 Scottsdale for sale in Cedartown, GA - Fourbie Exchange - Fourbie Excha | ['$39,000'] | set()
+200 https://www.fourbieexchange.com/listing/custom-1973-chevrolet-k10-4x4 | Custom 1973 Chevrolet K10 4×4 for sale in Kauai, HI - Fourbie Exchange - Fourbie Exchange | ['$33,000'] | set()
+200 https://www.fourbieexchange.com/listing/1972-chevrolet-k20-4x4 | 1972 Chevrolet K20 4x4 for sale in St. Petersburg, FL - Fourbie Exchange - Fourbie Exchang | ['$35,000'] | {'sold'}
+200 https://www.davisautosales.com/windowsticker/vehicle/1253826/1979_CHEVROLET_C/K_PICKUP_2500 | Buy A 1979 CHEVROLET C/K PICKUP 2500 At Davis Auto Sales In VA! | ['$100,000', '$49,995', '$100,000', '$97,500', '$85,000', '$18,995'] | {'sold'}
+403 https://www.streetsideclassics.com/vehicles/9501-atl/1976-chevrolet-k10-stepside-4x4 | 403 Forbidden | [] | set()
+200 https://www.fourbieexchange.com/listing/1978-gmc-k2500-high-sierra-camper-special | 1978 GMC K2500 High Sierra Camper Special for sale in Trevor, WI - Fourbie Exchange - Four | ['$19,995', '$24,995', '$27,900', '$26,500', '$62,500'] | set()
+403 https://www.grautogallery.com/vehicles/b6865-k/1977-chevrolet-k-10 | 403 Forbidden | [] | set()
+403 https://www.hemmings.com/classifieds/listing/1967-chevrolet-k10-north-east-pa-2976033 | Just a moment... | [] | set()
+200 https://www.hagerty.com/marketplace/classified/1970-Chevrolet-K20/0e78d508-6ca6-4eca-9c80-ac9eb173273d |  | [] | set()
+200 https://www.hagerty.com/marketplace/classified/1972-Chevrolet-K20/14ba6807-54a4-4ab0-9b5b-8936c4ee3073 |  | [] | set()
+200 https://www.fourbieexchange.com/listing/1979-gmc-k2500-sierra-grande | 1979 GMC K2500 Sierra Grande for sale in Trevor, WI - Fourbie Exchange - Fourbie Exchange | ['$17,995', '$24,995', '$29,398', '$89,999', '$62,500'] | set()
+403 https://www.worldwidevintageautos.com/vehicles/22406/1980-chevrolet-k20 | 403 Forbidden | [] | set()
+200 https://www.fourbieexchange.com/listing/1985-chevrolet-k10-Silverado | 1985 Chevrolet K10 Silverado for sale in Marianna, FL - Fourbie Exchange - Fourbie Exchang | ['$46,500'] | set()
+200 https://sparkysmachines.com/our-cars/1984-chevrolet-k10/ | 1984 Chevrolet K10 - Sparky&#039;s Machines | ['$29,900'] | set()
+403 https://www.carsforsale.com/vehicle/details/132569569 | Check The Box To Continue Shopping - Carsforsale.com | [] | set()
+200 https://www.fourbieexchange.com/listing/1976-chevrolet-k-series-1 | 1976 Chevrolet K10 Custom Deluxe for sale in El Paso, TX - Fourbie Exchange - Fourbie Exch | ['$19,900', '$19,900', '$39,000', '$33,000', '$49,000', '$46,500'] | set()
+403 https://www.hemmings.com/classifieds/listing/1976-chevrolet-k10-lithia-springs-ga-2977185 | Just a moment... | [] | set()
+403 https://www.classic.com/veh/1985-chevrolet-k10-customdeluxe-short-bed-pickup-1-nO7GXEn/ | Just a moment... | [] | set()
+403 https://www.classic.com/veh/1981-chevrolet-k10-short-bed-pickup-1gcek14h2bf350-pgwYVOp/ | Just a moment... | [] | set()
+403 https://www.classic.com/veh/1978-chevrolet-k10-scottsdale-short-bed-pickup-ckl-pP7v2XW/ | Just a moment... | [] | set()
+403 https://www.classic.com/veh/1973-gmc-k1500-sierra-grande-tky143f716312-nXOD574/ | Just a moment... | [] | set()
+403 https://www.classic.com/veh/1980-gmc-k1500-tkl14af715462-4y1QqD4/ | Just a moment... | [] | set()
+403 https://www.carsforsale.com/vehicle/details/128348906 | Check The Box To Continue Shopping - Carsforsale.com | [] | set()
+403 https://www.classic.com/veh/1968-chevrolet-ck-pickup-1500-k10-ke148j114367-nQ9GJvn/ | Just a moment... | [] | set()
+200 https://www.davisautosales.com/windowsticker/vehicle/1271812/1980_CHEVROLET_K-20 | Buy A 1980 CHEVROLET K-20 At Davis Auto Sales In VA! | ['$29,500', '$47,995', '$119,995', '$74,995', '$19,995', '$29,500'] | {'sold'}
+200 https://www.fourbieexchange.com/listings | 4x4s &amp; Pickup Trucks for Sale - Fourbie Exchange | ['$5,000', '$10,000', '$15,000', '$20,000', '$25,000', '$30,000'] | set()
+403 https://www.classic.com/veh/1977-gmc-k1500-sierra-grande-tkr147z522992-4VDYlvW/ | Just a moment... | [] | set()
+200 https://wildaboutcarsgarage.com/vehicles/12874095-1986-GMC-Pickup/ | 1986 GMC C/K 1500 Series K1500 Lifted CUSTOMIZED | ['$20,000'] | {'sold'}
+200 https://www.davisautosales.com/windowsticker/vehicle/1272967/1986_GMC_K1500_SQUAREBODY_4X4 | Buy A 1986 GMC K1500 SQUAREBODY 4X4 At Davis Auto Sales In VA! | ['$100,000', '$39,995', '$100,000', '$17,500', '$12,995', '$49,995'] | {'sold'}
