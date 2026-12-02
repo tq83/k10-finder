@@ -1,0 +1,8 @@
+K10 browser pass, Wed Dec 2 2026 (checked by Tarry's main agent; recorded in phase 2, ~8:40 AM MST)
+- eBay https://www.ebay.com/itm/227642052820 = relist of k10-271 / k10-60 (1984 K10, Statesville NC, $30,900 BIN, 108,315 mi). No price change. Not added; update note put on k10-271.
+- Facebook Marketplace, Cars & Bids, Hemmings, Mecum: nothing new in scope.
+- Classic.com: blocked (Cloudflare).
+Phase 2 merge: added k10-285 (CC-2131472 1985 GMC K1500, $33,995) and k10-286 (CC-2127955 1987 V10, Gateway Milwaukee, $49,000; relist of k10-32, same VIN 1GCEV14K3HF379478, pricey vs BaT '87 V10 Silverado $46,000 11/27).
+Removed k10-18 (CCD 429995) and k10-252 (Fourbie 1984-chevrolet-k10-2). Now 175 active, 35 comps.
+Publish: commit 9ac2a0d, publish.sh exit 3 -> Render trigger_deploy dep-dc83n57lot8c73fch4b0 -> publish.sh --wait exit 0 (live, 175 listings, updated 2026-12-02T08:36:45-07:00).
+CC-2127955 photos: curl got Cloudflare; main photo id from WebFetch, rest by probing photos.classiccars.com (dec2/ph2127955.txt, 88 found, 15 used).
