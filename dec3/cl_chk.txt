@@ -1,0 +1,8 @@
+200 https://www.craigslist.org/view/d/modesto-chevrolet-k-10-classic-square/x5qGSCM3cgFU7RuCSAPV6m | 1977 chevrolet k10 scottsdale for sale - Modesto, CA - craigslist | ['$24,999'] | set()
+200 https://www.craigslist.org/view/d/garden-city-1973-chevrolet-k20/wYfVYhmfAdJ3AUZWRkqbFy | 1973 Chevrolet for sale by owner - Garden City, ID - craigslist | ['$24,900', '$24900'] | set()
+200 https://www.craigslist.org/view/d/los-angeles-1977-chevy-k20/2apJa7He73yrXhnfvMN5P2 | 1977 chevy k20 for sale by owner - Los Angeles, CA - craigslist | ['$17,500'] | set()
+200 https://www.craigslist.org/view/d/los-angeles-1976-chevy-k20-camper/nm3b8NeAJYGmzYezZLujio | 1976 chevy K20 4x4 pickup for sale by owner - Los Angeles, CA - craigslist | ['$18,500'] | set()
+200 https://www.craigslist.org/view/d/reno-1967-chevrolet-chevy-k10-stepside/wM4PXYHa8RG3ufdalUKRcA | 1967 Chevrolet K10 Stepside for sale - Reno, NV - craigslist | ['$49,500', '$49,500'] | {'sold'}
+200 https://www.craigslist.org/view/d/hays-1976-gmc-sierra-k1500-4x4-short/rE9V8Vg8tL29bCQ7rBximK | 1976 gmc sierra 1500 for sale - Hays, KS - craigslist | ['$32,990', '$32990'] | {'sold'}
+200 https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/xgqk1erl8RGv1KZ8AoT0_Q | 1985 Chevrolet CK 10 Series K10 for sale - Houston, TX - craigslist | ['$39,995', '$39,995'] | set()
+200 https://www.craigslist.org/view/d/colorado-springs-1975-chevy-silverado/qDNW89snePPhL1hwjgLWDi | 1975 chevrolet silverado for sale by owner - Colorado Springs, CO - craigslist | ['$21,000', '$21000'] | set()
