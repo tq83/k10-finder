@@ -1,0 +1,13 @@
+K10 browser pass, Thu Dec 3 2026 (browser ~8:30 AM MST; dedupe/merge in phase 2, ~8:45 AM MST)
+- eBay 257883224065 (1967 K10, Gearhead Classics Sherman TX, $47,999 OBO, 62,385 mi) = k10-212 / k10-98, VIN KE147Z119192. Cross-post, no price change. Note on k10-212.
+- eBay 147710537337 (1971 K10, Classics & Beyond Wayne MI, $39,995 OBO, 97,158 mi) = relist of k10-191 (old item 147662620454), VIN CKE142S130147 (also k10-86 CC, k10-134 Hemmings). No price change. Note on k10-191.
+- eBay 227643394594 (1984 K10, AP Vintage Statesville NC, $30,900) = relist of k10-271, VIN 1GCEK14H0EF342980. No price change. Note on k10-271.
+- eBay 267859390646 (1970 K10, Thiel De Witt IA) = cross-post of k10-229 (CC-2125286 / Hemmings 2977864), VIN KE130S129449. BIN $39,997 same; auction $777, 0 bids, reserve not met, ends ~Dec 7 evening AZ. Note on k10-229.
+- eBay 840183452767 (1987 V10 Custom Deluxe, Portland OR, bid $530, EML odometer brand): below range, seen list only.
+- Hemmings 2978482 (1971 GMC K1500, Mesa AZ, $64,500 OBO): over cap, seen list only.
+- Hemmings GMC 2852665 / 2905825 = B&B k10-72 / k10-73 (seen list only). Other eBay/Hemmings/FB in-range finds were already tracked or seen (k10-188, k10-262, k10-249, k10-278, k10-282, k10-220, k10-173, k10-170, k10-266, k10-90, k10-269, k10-174, k10-15).
+- Classic.com search results: all tracked or seen. pP9OgN4 (1976 K10 Scottsdale, VIN CKL146F374920, $48,495) = Streetside Atlanta k10-165 / k10-220, confirmed by WebFetch; seen list only. nXxoYEn 1986 Fort Worth VIN 1GCEC... is a 2WD C10 (already seen).
+- eBay out of range, added to seen: 820422633621 ($115k), 940127465615 ($74,995), 168894358423 (C10).
+- No new trucks from the browser pass.
+Phase 2 merge: added phase-1 k10-287 (BaT '86 K10, bid $20,000, ends Dec 9 1:42 PM AZ), k10-288 (Davis '77 K20 $29,995), k10-289 (CCD '79 GMC K2500 $19,900). Updated k10-272 (BaT '73 K20, $34,000 / 19 bids at 8:41 AM, ends today 11:28 AM AZ, no --sold yet) and k10-182 ($16,995). Now 178 active, 35 comps. Seen list +24 URLs (590 lines).
+Publish: commit cdc17fd, publish.sh exit 3 -> Render trigger_deploy dep-dc8os9qjnfac73eh81ag -> publish.sh --wait exit 0 (live, 178 listings, updated 2026-12-03T08:41:19-07:00).
