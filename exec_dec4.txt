@@ -1,0 +1,90 @@
+K10 ALERT, PHASE 1 (web executor), Fri Dec 4 2026, about 8:20-8:50 AM Arizona time (MST)
+Batch: new_dec4_exec.json (1 new + 2 updates + 1 comp). Optional watch batch: new_dec4_watch.json (BaT '79 K10, No Reserve, bid below range).
+NOT merged, NOT published, seen list NOT edited. Scratch: dec4/
+
+== DRY RUN (run read-only; listings.json unchanged) ==
+python3 merge_listings.py --dry-run new_dec4_exec.json --remove <CL Boise> <BaT K20>
+added 1: k10-290 | updated 2: k10-111(price,notes), k10-287(notes) | removed 2: k10-207, k10-272 | now 177 active, 36 comps
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_dec4_exec.json \
+  --remove https://www.craigslist.org/view/d/garden-city-1973-chevrolet-k20/wYfVYhmfAdJ3AUZWRkqbFy \
+  --remove https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-7/
+# The BaT K20 sale ($49,000, sold 12/3) is already a batch comp with soldDate 2026-12-03, so it's a --remove, not --sold.
+# Alternative: drop the comp from the batch and use --sold https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-7/=49000 (but that date-stamps it 12/4).
+# Optional (if Tarry wants the No Reserve BaT '79 K10 tracked now): python3 merge_listings.py new_dec4_watch.json
+
+== --remove (confirmed gone) ==
+https://www.craigslist.org/view/d/garden-city-1973-chevrolet-k20/wYfVYhmfAdJ3AUZWRkqbFy   (k10-207, HTTP 410 "expired")
+https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-7/   (k10-272, sold $49,000 on 12/3; comp in batch)
+
+== --sold ==
+(none needed; see above.) If --sold is preferred instead: https://bringatrailer.com/listing/1973-chevrolet-k20-pickup-7/=49000
+
+== SEEN-LIST URLS TO ADD (phase 2) ==
+# new find
+https://classiccars.com/listings/view/2134143
+# opened, out of scope or out of range
+https://bringatrailer.com/listing/1978-chevrolet-k5-blazer-26/
+https://classiccars.com/listings/view/2133151
+https://www.davisautosales.com/windowsticker/vehicle/1270486/1984_CHEVROLET_C/K_20
+https://www.davisautosales.com/windowsticker/vehicle/1261234/1985_CHEVROLET_C/K_10
+https://www.davisautosales.com/windowsticker/vehicle/1262866/1984_GMC_C/K_1500
+https://www.davisautosales.com/windowsticker/vehicle/1265986/1979_CHEVROLET_K-3500
+https://www.davisautosales.com/windowsticker/vehicle/1250317/1977_CHEVROLET_SCOTTSDALE
+https://www.davisautosales.com/windowsticker/vehicle/1257076/1987_GMC_R1500
+https://www.davisautosales.com/windowsticker/vehicle/1273021/1984_CHEVROLET_C-30_SQUAREBODY_DUALLY
+https://www.davisautosales.com/windowsticker/vehicle/1218118/1989_CHEVROLET_SUBURBAN
+https://www.davisautosales.com/windowsticker/vehicle/1260833/1988_CHEVROLET_SUBURBAN
+https://www.davisautosales.com/windowsticker/vehicle/1247792/1987_CHEVROLET_V20_SUBURBAN
+https://www.davisautosales.com/windowsticker/vehicle/1263627/1981_CHEVROLET_SUBURBAN
+https://www.davisautosales.com/windowsticker/vehicle/1269301/1984_CHEVROLET_C/K_10_SUBURBAN
+https://www.classiccardeals.com/Listing/427718/1979-GMC-CK-1500-Series-4WD.aspx
+https://www.classiccardeals.com/Listing/432514/1968-Chevrolet-CK-10-4WD.aspx
+https://www.classiccardeals.com/Listing/432612/1975-GMC-Sierra-25-Wideside-4WD.aspx
+https://www.classiccardeals.com/Listing/432789/1987-Chevrolet-CK-20-LB-4WD.aspx
+https://www.classiccardeals.com/Listing/424711/1983-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/430674/1979-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/428506/1987-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/431706/1981-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/428164/1984-GMC-Sierra-Pickup.aspx
+https://www.hagerty.com/marketplace/auction/1968-Chevrolet-K20/66173ac5-24e0-4a20-aee5-4787333b2cac
+https://www.hagerty.com/marketplace/auction/1969-Chevrolet-K10/62635f5d-2ad8-4759-b039-c6f4186e2a13
+https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K10/014cf1e3-588d-41e8-9a13-b5ab83e0db7f
+https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K10/6fd2e36d-c0cf-4373-8044-9fbd68ccea48
+https://www.hagerty.com/marketplace/auction/1978-Chevrolet-K10/d4550c82-9367-45ce-a740-6c3fbc804949
+https://www.hagerty.com/marketplace/auction/1978-GMC-K1500/78483934-b451-4376-9686-04bac26ab591
+https://www.hagerty.com/marketplace/auction/1978-GMC-K1500/c3473b8a-60ed-470a-a80a-70fc0b144314
+https://www.hagerty.com/marketplace/auction/1979-Chevrolet-K20/9dbebbcb-2487-4796-abc5-09da41f476e2
+https://www.hagerty.com/marketplace/auction/1981-Chevrolet-K10/6bcd94a4-fcd5-40ea-9e1d-7195fb68c803
+https://www.hagerty.com/marketplace/auction/1984-Chevrolet-K10/7f04b728-7ceb-4f84-8524-d1affd86af26
+https://www.hagerty.com/marketplace/auction/1985-Chevrolet-K20-Pickup/721d7fd3-8408-4143-9ddd-77a0955908ba
+https://www.hagerty.com/marketplace/auction/1985-Chevrolet-K20/c43ee3cb-8dec-49e6-bc96-404b1113b059
+https://www.hagerty.com/marketplace/auction/1985-GMC-K1500/b55b2243-b527-4734-a213-b45f91ebe1e3
+# seen on search result pages only (not opened); title/snippet puts them out of scope
+https://classiccars.com/listings/view/2134210
+https://classiccars.com/listings/view/2133263
+https://classiccars.com/listings/view/2130103
+https://classiccars.com/listings/view/2123636
+https://classiccars.com/listings/view/2127820
+https://classiccars.com/listings/view/2125097
+https://classiccars.com/listings/view/2125998
+https://classiccars.com/listings/view/2125299
+https://www.craigslist.org/view/d/algodones-1967-chevrolet-suburban-k10/r5oyVoneSJse6YzNuADD5R
+https://www.craigslist.org/view/d/tucson-rare-1978-chevrolet-scottsdale/1sW6D6Chk11kvVT3froRh2
+# DO NOT add yet (watch): https://bringatrailer.com/listing/1979-chevrolet-k10-pickup-24/ (add if new_dec4_watch.json is merged)
+# DO NOT add: Davis 1273066 '78 K10 "coming soon", no price (watch for a price)
+
+== NEW (in range) ==
+k10-290 (planned): 1986 Chevrolet K10 short bed 4x4, metallic gray/black, 6in lift. $40,110 on ClassicCars.com CC-2134143; $39,900 on GR's own list. GR Auto Gallery, Indianapolis facility (Plainfield IN). VIN 2GCEK14H6G1198345. Built 355 / TH350. 66,605 on odometer (not actual). Pricey (fair ~$28-34k).
+
+== WATCH (bid below range) ==
+BaT 1979 K10 4x4 No Reserve, Peoria IL, bid $2,300 (3 bids), ends Thu Dec 10 at 1:20 PM AZ. Chassis CKL149F387136. new_dec4_watch.json.
+
+== TRACKED UPDATES ==
+k10-272 BaT '73 K20: SOLD $49,000 (40 bids, kmillertime421), ended Thu Dec 3 at 11:41 AM AZ (ran 13 min past the 11:28 scheduled end).
+k10-287 BaT '86 K10: still $20,000 (Grady48), ends Wed Dec 9 at 1:42 PM AZ.
+k10-111 CCD '77 K10 Silverado (AZ): $17,995 -> $19,900 (price RAISED).
+k10-207 CL Boise '73 K20: expired (410) -> remove.
+Hagerty '79 K20 Magna UT (seen, not tracked): $2,200 -> $2,800 (15 bids), No Reserve, ends Tue Dec 8 at 12:40 PM AZ.
+Davis: davis4x4 now shows the '79 K-10 79C7587C (156 mi) at $97,500 (over cap). Main site still has no listing for it. Prices match on both sites for 84C9792 $19,995, 84C9317 $38,500, 86G6999 $39,995, 77C7972 $29,995. davis4x4 shows no price for the 1980 K-20 (k10-249; window sticker $29,500, live) or for the 1985 K-10 (main site $55,000). Coming soon, call for price: 87C0736C V10 (k10-142), 86G3704, 83C1087T, 78C9442 (1978 K10 short bed, VIN CKL148F509442, 18,105 mi, original Cordova Brown paint).

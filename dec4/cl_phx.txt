@@ -1,0 +1,9 @@
+k-10 9050
+squarebody 11394
+v10+4x4 18964
+k5+pickup 9101
+k15 9041
+v10 36959
+square+body+4x4 9161
+chevy+4x4+pickup 564790
+gmc+4x4+sierra 586439

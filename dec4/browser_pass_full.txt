@@ -1,0 +1,58 @@
+Status: partial
+
+Blocker: site_error. Facebook's detail page would not load for one in-range truck, the 1982 K15 below. I checked all six sources. Nothing was edited or published, and I didn't contact sellers or sign in anywhere. The findings file is `/workspace/k10-dashboard/browser_dedupe_dec4.txt`. I opened every listing below except the Facebook K15 and the two other Facebook trucks listed at the end.
+
+**New listings (not in the seen list or listings.json)**
+1. **Streetside Classics Phoenix (dealer), 1978 GMC K-15 4x4 Sierra Grande "Z77"**
+   - URL: https://www.streetsideclassics.com/vehicles/5387-phx/1978-gmc-k-15-4x4-z77. It is also on Classic.com, dated Dec 3.
+   - Price: $45,495 asking, fixed price.
+   - Mileage: 2,761 (marked "Unknown"/TMU).
+   - Location: Phoenix/Mesa AZ. Stock 5387-PHX, VIN TKR1481548414.
+   - Condition notes: short bed, 350 V8, 700R4 4-speed auto, 4x4. Dark bright blue metallic over blue cloth, 15" rally wheels, Mickey Thompson tires, upgraded gauges, new interior. Power steering, tilt wheel, power front discs, 10-bolt front, 12-bolt rear (3.07).
+   - The dealer lists it as a "New Arrival" with "details coming soon." It is not a relist of a tracked truck.
+2. **Facebook Marketplace, 1978 GMC Sierra short bed stepside squarebody**
+   - URL: https://www.facebook.com/marketplace/item/1730603928713024/
+   - Price: $35,000, seller will take reasonable offers.
+   - Mileage: 98,000.
+   - Location: Tucson AZ, listed about 2 days ago by Ray Lopez.
+   - Condition notes: automatic, orange, 2 owners, clean title, paid off, no significant damage. It is a California truck with no rust. New bed panels and wood kit, hood, fenders and door, and a new TMI interior. Vintage Air, Kicker audio, 22" wheels, 350 crate motor (under 50 miles), Flowmaster exhaust, flip kit with C-notch, repainted in July.
+   - 4x4 is not stated in the listing. The title says only "GMC Sierra", so check that before treating it as a K-series.
+   - It is not a relist of a tracked truck.
+   - Photo URLs (720px fbcdn links; these are signed and will expire):
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/931605408_1503105065350068_9078190856702590038_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=uno2H5fK1GoQ7kNvwG9JAUN&_nc_oc=AdogvFXeByHAhiC2tRPPVqDLrLgGOwydPgcxxW4_weehCkUfBm-TIR_bYFZd65T_TKw&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQX2Vl1WoacBJZfohGUWs6VswwGLPsE10k6d2hGyt0HhLA&oe=6B18BD64
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/925299249_1835665987642829_3786306272227592_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=PAxFKWpnQEQQ7kNvwFz9Ezn&_nc_oc=AdqwiLyETg2iQsE43JRprAobhDv5LpCRnviMcXsvYQoh4FtygtMco3bjfEDElMUb68w&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQXrg1Ytvkri-VUmq7_0C3rfNt1vNCYHz7J0cEUdnYnNTw&oe=6B18B082
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/937046946_2181090932792956_8011391458056624845_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=9AXSIIFAJN0Q7kNvwHFeaRp&_nc_oc=AdrHwvkpGTlmlWhdHOPMC79Sfg9WzC7vZHNEoyuj87SloN18qRNrfSYWnWj4nxIPONI&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQVR3iUEnBQAqjjMR-SmB0gFD8lE8K7EXMn9yMQp5aFkVg&oe=6B18C4A9
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/942328897_1886898282810012_6328889624466091450_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=6GTgf4JD_hcQ7kNvwFoSkXe&_nc_oc=AdrbXHPQBGTRSSSLF_09ASxNHVtcBjnpQJ6Lmo2R1J82RFgCkNPLUfqMUkGe1ZJOSJc&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQXkweIGZlRyxSn0UEoIUsXJMu-nfy0zxTdQDou_OoGU5Q&oe=6B189543
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/930146798_1138370782245682_8205208591127539395_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=NmuU8zSnHcMQ7kNvwGwWZ0F&_nc_oc=Ado_C9bIDtWqSwZEsck6w_MhPKTANq9yVC76z96VKFgEkHuALsTFYrcHGOp7Ss1q628&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQV9z10QaUWIHMp0DB6YMVWME_ucIVM8t3zIGD50iay-Cg&oe=6B189BA6
+     - https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/928941489_4807964139433738_7283232477022787479_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=HMrV6CvhcB8Q7kNvwGWGsK_&_nc_oc=AdrzUH3Gm_ZxJU4_IEiodZAnoOQEzqHxCnwvbvmxvnV1Q4NZqRCZSGEYqBiZ5NzQOWg&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=sRqkdMiEHq4zoZGFajoKAQ&_nc_ss=7b3a8&oh=00_AQX5Ukrwwcpu5_pwzHUDgfs5Oqt9Auk4IZbv4hBP35l9Kw&oe=6B18B2BF
+3. **Mecum Kissimmee 2027, Lot K112, 1983 Chevrolet K10 Silverado pickup**
+   - URL: https://www.mecum.com/lots/1185725/1983-chevrolet-k10-silverado-pickup/
+   - VIN: 2GCEK14H7D1166483.
+   - Price and auction time: no price or estimate is shown. It crosses the block Saturday Jan 9, 2027 (the page gives no time).
+   - Mileage: not shown.
+   - Location: Kissimmee FL.
+   - Condition notes: red over tan, V-8 automatic, 4-wheel drive, AC, Mickey Thompson valve covers, dual exhaust, bed rails, power windows and locks, rally wheels. 80 photos.
+   - It is not a relist of a tracked truck.
+
+**Relists of tracked trucks (no need to add):**
+- eBay 147713482652, a 1985 K10 in Grand Rapids, is now $23,900. It matches k10-223, which was $26,110, so the price dropped. VIN is the same.
+- eBay 147706122583, a 1981 K10 in Grand Rapids, is now $26,900. It looks like k10-224, which was $28,900, so the price dropped. Same city, mileage and color; this eBay listing shows no VIN, so the match isn't confirmed.
+- eBay 147711108899, a 1986 K10 at $39,900 in Walled Lake/Commerce Twp MI, is the same truck as Classic.com's 2GCEK14H6G1198345 ($40,110) and k10-31. The match is by location and price.
+- eBay 128232299531, 366858040299 and 267862463245 match tracked trucks by VIN. The 1977 Pittsburgh K10 and the 1985 Houston K10 are the same as k10-59 and k10-261.
+- eBay 287778146916 is the Streetside 1976 K10 already tracked as k10-165.
+
+**Per site**
+- **eBay Motors:** Newly listed searches (K10, GMC K1500, squarebody, auctions) turned up no other new in-range trucks. The only in-range live auction is the 1971 LS3 K10 stepside (287766421825), which is already in the seen list. Auction end times for it and the 1970 K10 (267859390646, bid $777) were not read.
+- **Hemmings:** 33 classifieds (30 Chevrolet K10 and 3 GMC K1500). All were tracked or seen except two over the cap ($150,950 and $169,900). Hemmings auctions had no matching trucks.
+- **Classic.com:** The Chevrolet K10 and GMC K1500 searches were checked. The only new in-range find is the Streetside Phoenix 1978 above. The other untracked ones were out of range ($9–14k or $59–190k).
+- **Cars & Bids:** 0 live K10 auctions; only past results.
+- **Mecum:** The other K10 lots (1185488, 1181996, 1181937, 1184853, 1187064, 1182668) are already seen or tracked. The K1500 search only showed 1990s trucks.
+- **Facebook Marketplace:** The signed-in session was already active and I didn't sign in. I searched k10, squarebody, chevy k10 and others. Most hits were 2WD C10s, under $20k, over the cap, or already tracked.
+
+**Couldn't confirm**
+Three Facebook listings would not load their detail pages; the searches only showed the titles below. They are unconfirmed and not reported as active:
+- 3065491263790689, a 1982 Chevrolet K15 Silverado in Wickenburg AZ at $21,500 ("just listed"). It is the most worth a manual look, since a K15 is 4x4.
+- 4008899442751509, a 1978 GMC C15 at $24,765 in Scottsdale.
+- 4637353513145530, a 1974 GMC 2500 at $21,234 in Surprise.
+
+No bot walls or captchas stopped me on any site. Facebook's detail pages were flaky, which is why those three are unconfirmed.

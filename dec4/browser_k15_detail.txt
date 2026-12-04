@@ -1,0 +1,39 @@
+Status: done
+
+The detail page loaded on the first try. I only read it and sent no messages.
+
+- **Title:** 1982 Chevrolet K15 Silverado (the seller wrote "1982 Chevrolet k15 Silverado").
+- **Price:** $21,500.
+- **Mileage:** 120,000 miles driven.
+- **Location:** Wickenburg, AZ. Facebook says the location is approximate.
+- **Listing age:** "Listed 20 hours ago".
+- **Vehicle details:**
+  - Automatic transmission.
+  - Red exterior and red interior.
+  - Gasoline.
+  - 2 owners.
+  - Paid off.
+  - Clean title.
+  - Facebook shows "no significant damage or problems".
+- **Seller's description:**
+  - 1982 Chevy Silverado, 4x4.
+  - Engine is a small block 400, with an automatic transmission.
+  - 120,000 miles.
+  - "Runs and drives amazing".
+  - "Original RPM tech" (the seller's wording, with no explanation).
+  - Dual tanks.
+  - "Trucks in excellent condition".
+  - Clean title.
+  - $21,500.
+- **Rust and mods:** The description never mentions rust or modifications. The "See more" expansion didn't return any extra text, so it may be the full description.
+- **Seller type:** A private individual named "Northern Miller", who joined Facebook in 2026. That makes it a brand-new account, which is worth a scam check. It isn't a dealer.
+
+Photo URLs (fbcdn). The first is a video thumbnail and the other six are photos. They are signed links that will expire.
+1. https://scontent-phx1-1.xx.fbcdn.net/v/t15.5256-10/906117028_991300613698853_169150078274329364_n.jpg?stp=dst-jpg_tt6&cstp=mx720x1280&ctp=s960x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=d4195b&_nc_ohc=wOiOWWoPrSQQ7kNvwGzZLjR&_nc_oc=AdrGbMlNuoguoNVOpNl0Y2yvE12lYGon_dE4nJABWeNU6OZ1hZkXGwbLV5pcoab-0jI&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQVjA-mhBi7Es0XRr4D43plwKvF1p_zQtXUFKNruWj-PEQ&oe=6B18B6B2
+2. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/934671464_122132592915481941_7491761872994931912_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=jwgGtzKj8yYQ7kNvwFUqsp6&_nc_oc=AdoSkWlxk0B_0KtyAZgyb76Eo-U892oNAxMmFgxspPiihntydj9lAGS0tlULydceWMQ&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQXB0CFMWpli0RLrSYfQv5_aGca_lUS_gEABdq-ibXBeiw&oe=6B18C612
+3. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/925483277_122132590281481941_3782286581990274925_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=LXu8Vdv5GY0Q7kNvwEwUYOj&_nc_oc=AdpfVjytywcOEg9AR_VzeAtNSOgkN22XUCbFO1CzWG-H11_RvPd3nbcAZzLoLSXcR-A&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQW_dPdmJJSnpdM2JltehZNL8_3EMWp3rBK8B_dFgUvwBg&oe=6B18A694
+4. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/923948436_122132590239481941_6973879435605274379_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=t25c3N8u06UQ7kNvwHdHzd2&_nc_oc=AdopjzCG2QZsuu5LNcQWSgcpKd21gIvJPdz-VCTcNMwXAhebOv6y35dMAF-C_qpxbOY&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQUwpMxxByI8gHsudfb6lAMCNuXPCqINumj1wqvG-Fg04g&oe=6B18A7A9
+5. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/928255799_122132590245481941_4190362729627138930_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=XYbWueKkyQsQ7kNvwEjEe5Q&_nc_oc=AdqGqp-UFtX5N4I2RRDxoIRAbk8WBGkli_wsCxMoYTslH_-XKO7hlgkI7U3DNPHqIN0&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQXxUnZbg-hyjOXUNaGy6iJKgNS760mCXJF97FksdP6QOw&oe=6B189FBB
+6. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/925875129_122132590251481941_11675513812126771_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=g5yrb3d_Nq0Q7kNvwFUV8cM&_nc_oc=AdpWsZQ3lnzRAWV_el-EPMXRNvovgM-BcV44MyXLlMsz-VmZVOYOAobQ212NbX3sBPQ&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=iGBvwObKHqOcTMEQmpcvog&_nc_ss=7b3a8&oh=00_AQX3Jn64cus3XbUjgyxqlWa3AVVBtmmR7Vrb1VNKtclY5g&oe=6B18AB2D
+
+A seventh photo URL ending `..._n.jpg?...oh=00_AQVo7U9A...&oe=6B18C265` was also on the page. I left it out because of your limit of six.
