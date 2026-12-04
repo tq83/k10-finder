@@ -11,3 +11,21 @@ Hemmings classifieds: all Chevy K10 (30 lots) + GMC K1500 (3) already tracked/se
 Cars & Bids: search "k10" = 0 live auctions (4 past results only).
 Mecum Kissimmee 2027: K10 lots 1185488, 1181996, 1181937, 1184853, 1187064, 1182668 already seen; 1185725 NEW. K1500 search: only 1991/1992/1997/2001 GMC/Chevy (out of scope).
 FB (signed-in session, no sign-in by me): search k10/squarebody/etc. Others seen: 4469633756641975 tracked; other hits below $20k or 2WD/C10 or over cap. Not opened/unconfirmed (page would not load detail): 3065491263790689 (1982 Chevrolet K15 Silverado, Wickenburg AZ, $21,500, "just listed"), 4008899442751509 (1978 GMC C15 $24,765 Scottsdale), 4637353513145530 (1974 GMC 2500 $21,234 Surprise).
+
+== PHASE 2 (merge + seen list + publish), Fri Dec 4 2026 ~8:40-8:47 AM MST ==
+Batch: new_dec4_combined.json (exec batch + watch batch + browser finds + tracked updates).
+Merge: python3 merge_listings.py new_dec4_combined.json --remove <CL Garden City K20> <BaT '73 K20>
+ (note: --remove takes several URLs after ONE flag; repeating --remove keeps only the last.)
+Added: k10-290 '86 K10 gray GR (CC 2134143, $40,110, pricey); k10-291 BaT '79 K10 No Reserve (bid $2,300, ends Thu Dec 10 1:20 PM AZ);
+ k10-292 Streetside Phoenix '78 GMC K15 Sierra Grande Z77 ($45,495, Mesa AZ, pricey, 15 of 101 photos);
+ k10-293 FB '82 K10 "K15" Silverado Wickenburg AZ ($21,500, 120k, great; 5 photos saved locally, 1 fbcdn link already 403);
+ k10-294 Mecum Kissimmee lot K112 '83 K10 Silverado (price null, crosses Sat Jan 9 2027, 15 photos).
+Updated: k10-111 price $19,900; k10-287 notes; k10-31 notes (eBay 147711108899 $39,900 Walled Lake = k10-31 by Blue/White + 124 mi + Commerce Twp store; NOT k10-290);
+ k10-223 $26,110 -> $23,900 (eBay 147713482652, VIN match); k10-224 $28,900 -> $26,900 (eBay 147706122583, no VIN shown).
+Removed: k10-207 (CL expired), k10-272 (BaT '73 K20 sold $49,000 12/3; comp added).
+Result: 181 active, 36 comps.
+Streetside K15 check (web fetch): still "New Arrival! Details coming soon"; no rust/title text. New details: 31x10.50R15LT tires, power front disc/rear drum, no spare, receipts + owner's manual, heated seats/aux input listed in options, 101 photos.
+Not added (seen list only): FB 1730603928713024 '78 GMC Sierra stepside Tucson (lowered/flip kit, 4x4 not stated); FB 4008899442751509 '78 GMC C15 (2WD).
+Left OFF seen list for a recheck: FB 4637353513145530 '74 GMC 2500 Surprise $21,234 (could be a K25); Davis 1273066 '78 K10 (no price yet).
+Seen list: 61 URLs appended (deduped). Copy in .seen_tmp_dec4.txt.
+Publish: ./publish.sh exit 3 -> Render trigger_deploy dep-dc9e0b3rjlhs73c2h36g -> ./publish.sh --wait: LIVE (181 listings, updated 2026-12-04T08:43:14-07:00). Commit 0fa91e2.
