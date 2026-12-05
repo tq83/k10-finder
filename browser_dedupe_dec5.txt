@@ -1,0 +1,19 @@
+K10 browser pass Sat Dec 5 2026 ~8:30-9:10 AM MST. Read-only; no files other than this edited.
+NEW:
+- Facebook 4637353513145530 (https://www.facebook.com/marketplace/item/4637353513145530/): 1974 GMC 2500 regular cab long bed 4x4 (listing graphic says "2500 4x4", "restored since 1998, 2 owners, 358 Wiscosta racing engine, rebuilt trans, rust-free cab & extended bed, lift kit, 33"-35" tires"), Surprise AZ, $21,234, "driven 580 miles", automatic, blue, listed 5 days ago. 3/4-ton K25-type; photo URLs not captured reliably.
+- Mecum Kissimmee 2027 lot R496 (Thu Jan 14): 1986 GMC Sierra K1500 Custom Pickup, VIN 1GTEK14H9GF730762, crate ZZ502 508hp, TH400, lifted, 37" BFG, black/buckskin, body-off custom by Sparks Speed Shop IL; no price/estimate. https://www.mecum.com/lots/1183334/1986-gmc-sierra-k1500-custom-pickup/
+- Hemmings 1979 K10 Silverado 4x4 350/auto, Louisburg NC https://www.hemmings.com/listing/1979-chevrolet-k10-louisburg-nc-974838 (title only; price/details did not render, unverified)
+UNSEEN BUT STALE / OUT OF SCOPE FB: 1983 GMC Sierra 1500 4x4 red Yuma $22,000 (4518534741765924, 111,111 mi, 5.3 4L60, listed 25 wks ago); 1984 GMC K30 1-ton Peoria $45,000 (1733611534554544, 115k mi, 454, listed 18 wks ago); 1982 GMC C10 LS swap Fountain Hills $28,000 (1143456144723000; 2WD).
+KNOWN: FB 936549639389056 k10-242, 4469633756641975 k10-15, 1755903148835705 k10-266, 28772839099049421 k10-163, 3065491263790689 k10-293, 1991347678969909 k10-260; seen: 1730603928713024, 4008899442751509, 1457213582668979, 1608599254101876, 1082651044790899. eBay 128232299531, 257883224065, 227643394594, 287778146916, 147710537337, 307280953935 seen; eBay 257884921769 1975 GMC K15 $35,999 = k10-47 same price. Hemmings listing pages mostly seen; Bettendorf 1970 = k10-241; Boulder City NV 1978 K1500 auction tracked by location.
+UNCHECKED: Classic.com (model page URLs 404; search not filterable), Cars & Bids (squarebody/k10: 0 live auctions, only past results).
+
+== FOLLOW-UP PASS (Dec 5, read-only, ~8:50 AM) ==
+NEW QUALIFYING (1967-87 K10/K15/K1500 4x4, $20-50k): none found.
+Volo (volocars.com/auto-sales/vehicles, first page ~99 items): only 1972 K10 lifted frame-off $59k+ (/vehicles/19398/1972-chevrolet-k10, over budget); 1987 C10 LS pro-touring and 1969 C10s are 2WD/over budget. Nothing new in range.
+Fast Lane: no K10/K15/K1500 on trucks/4x4 search (only 1937/1939 pickups, 1952 Chevy 6400 4x4 $34,995 - out of year range).
+Unique Classic Cars (Mankato MN): list page loaded; no 1960-80s Chevy/GMC trucks on page 1.
+Canyon State Classics (/vehicles): no 1967-87 K-trucks (only 1995 Suburban 4x4 $27,900, out of range).
+Gateway Classic Cars: home loads, inventory/search pages wouldn't render in time - UNCHECKED (Scottsdale too).
+(a) Hemmings 1979 K10 Silverado 4x4 Louisburg NC (974838): asking $13,900 (1 offer, high $10,500), odometer 45,434, red/red, 350/auto, VIN CKL149J139845, seller A_sherron26; under $20k floor, so out of range.
+(b) k10-256 eBay 940073502357 (1983 K10 Randleman NC): $44,999 or Best Offer, Buy It Now/Make Offer shown, NO bid count displayed; listing says "Time left 2d 2h, Monday 10:58 AM" (Mon Dec 7, AZ); title clean; mileage field shows "38" (likely seller error).
+(c) Worldwide Vintage Autos '69 GMC K10: site pages returned no readable text; price not obtained.
