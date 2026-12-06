@@ -1,0 +1,78 @@
+K10 ALERT, PHASE 1 (web executor), Sun Dec 6 2026, about 8:25-9:15 AM Arizona time (MST)
+Batch: new_dec6_exec.json (2 relists + 2 tracked updates, 0 comps). NOT merged, NOT published, seen list NOT edited. Scratch: dec6/
+
+== DRY RUN (read-only; listings.json unchanged) ==
+python3 merge_listings.py --dry-run new_dec6_exec.json --remove <Streetside '86 K10 tribute> <Fourbie old '80 K10 slug>
+added 2: k10-298, k10-299
+updated 2: k10-295(price,notes), k10-234(price,notes)
+removed 2: k10-68 [removed (gone/sold elsewhere)], k10-130 [removed (gone/sold elsewhere)]
+now 180 active listings, 36 comps
+dry run: nothing written
+
+== PLANNED MERGE COMMAND (phase 2) ==
+# NOTE: one --remove flag followed by all URLs (repeating --remove keeps only the last).
+python3 merge_listings.py new_dec6_exec.json \
+  --remove https://www.streetsideclassics.com/vehicles/7888-dfw/1986-chevrolet-k10-4x4-tribute-show-truck \
+           https://www.fourbieexchange.com/listing/1980-chevrolet-k10-custom-delxue
+# (phase 2 may also want to fold in browser_dedupe_dec6.txt finds before publishing)
+
+== --remove (confirmed gone / replaced) ==
+k10-68  Streetside DFW '86 K10 4x4 tribute show truck ($48,495): detail page now HTTP 404 (WebFetch); curl is 403 for all Streetside.
+k10-130 Fourbie '80 K10 Custom Deluxe, old URL ".../1980-chevrolet-k10-custom-delxue" now redirects to the /listings index. The same truck is live under the corrected slug -> added as k10-298 (planned), so this is a URL swap, not a sale.
+
+== --sold ==
+(none) No tracked BaT/Hagerty auction ended since yesterday. BaT completed pages (last 6 days) show only the Dec 3 '73 K20 $49,000 (already a comp) plus 2WD/3/4-ton results (Dec 4 '82 C10 383 EFI $29,900 sold; Dec 2 '72 C20 454 bid to $21,555; Dec 1 '71 C10 $23,500; Dec 1 '90 K3500 crew $6,200) - not added as comps (out of scope).
+
+== RELISTS (in batch) ==
+k10-298 (planned) Fourbie 1987 Chevrolet V10 Silverado short bed 4x4, Skyway Classics, Bradenton FL, $48,997 = RELIST of k10-219 (eBay 267848219714 ended Nov 26, no sale). VIN 1GCEV14K1HS108846, stock SN2793. NO price change ($48,997). Also re-listed on eBay as 267855347884 ($48,997 OBO) and carsforsale 113057413. Pricey.
+k10-299 (planned) Fourbie 1980 Chevrolet K10 Custom Deluxe, Salem Autosports, Trevor WI, $19,995 = same truck as k10-130 (VIN CKL14A1137587, stock 137587) under a corrected URL. NO price change.
+
+== TRACKED UPDATES (in batch) ==
+k10-295 BaT '77 K10 Silverado: bid $15,000 -> $15,250, still ends Fri Dec 11 11:47 AM AZ.
+k10-234 CL Hays KS '76 GMC K1500 LS swap: price cut $32,990 -> $30,990 (2nd cut; was $34,990).
+
+== TRACKED, UNCHANGED & LIVE ==
+BaT k10-287 '86 K10 $20,000 (ends Wed Dec 9 1:42 PM AZ); k10-291 '79 K10 No Reserve $7,000 (ends Thu Dec 10 1:20 PM AZ).
+Streetside k10-292 PHX '78 GMC K-15 $45,495 (still "details coming soon"); k10-165 ATL '76 K10 Stepside $48,495.
+GR k10-170 '77 K-10 $29,900 (detail page live, though it's no longer on GR's list page). GR list: '86 K-10 $39,900 (k10-290/k10-31), '85 K-10 $23,900 (k10-30/k10-223), '81 K-10 $26,900 (k10-06/k10-224) - all tracked.
+Davis main list: k10-136 '87 R10 $34,800, k10-270 86G6999 $39,995, k10-288 77C7972 $29,995, 85G6298 $49,995, 82C2568 $39,995, 80C9569 $47,995, 79C3099C $49,995 - all match. k10-142 87C0736C '87 V10 still COMING SOON, no price (sticker page "$25,000" is "recently spent" on the build, not a price). 80C1952 (k10-249) still missing from the main list but still on davis4x4 (no price there); sticker timed out today. 78C9442 '78 K10, 83C1087T '83 K10 Stepside, 86G3704 '86 GMC still COMING SOON, no price. davis4x4 prices: 84C9792 $19,995, 86G6999 $39,995, 77C7972 $29,995, 79C7587C $97,500 - no conflicts with the main site.
+Bird k10-126 '73 K10 $39,000, k10-121 '76 K15 $49,000; Hagerty k10-176 '70 K20 $33,995, k10-177 '72 K20 $39,500; PC k10-296 $39,950; DMG k10-28 $39,990; Rickie's k10-46 $19,995; Wild About Cars k10-268 $20,000; all 28 CCD tracked at tracked prices (curl worked today); Sparky's k10-193, B&B pages, the other 3 tracked CL ads, and all other curl-able tracked pages load at tracked prices.
+WWV list: k10-13 '81 K10 $22,900, k10-187 '80 K20 $26,900, k10-282 '80 K10 LQ9 $31,900 (MHM4400) all still listed.
+ClassicCars.com search pages show tracked prices (k10-290/31 $40,110, k10-30 $24,110, k10-06 $27,110, k10-286 Gateway V10 $49,000, k10-185/240/241 K-20s).
+
+== CROSS-POSTS FOR PHASE 2 (match against browser_dedupe_dec6.txt eBay finds) ==
+Browser eBay 940143345226 '78 GMC K-15 Z77 $45,495 Mesa AZ = Streetside PHX k10-292 (same price, same 2,761 mi "unknown", stock 5387-PHX).
+Browser eBay 307313192971 '80 C/K1500 Stepside 4x4 lifted $47,995 Richmond VA = Davis 80C9569 (k10-125; 34,584 mi). k10-125 already notes an earlier eBay copy.
+Browser eBay 147714624849 '77 C/K10 350/4-spd $29,900 Grand Rapids 33,621 mi = GR k10-170 (VIN CKL147S114116, 4x4 per GR).
+Fourbie '86 K-10 $39,900 (GR, VIN 2GCEK14H6G1198345) = k10-290/k10-31; not added.
+
+== SEEN-LIST URLS TO ADD (phase 2) ==
+# new finds (relists)
+https://www.fourbieexchange.com/listing/1987-chevrolet-v-10
+https://www.fourbieexchange.com/listing/1980-chevrolet-k10-custom-deluxe
+https://www.ebay.com/itm/267855347884
+https://www.carsforsale.com/used-car-dealer/skyway-classics-bradenton-fl-d727241/inventory/details/113057413
+# opened, out of scope or out of range
+https://www.fourbieexchange.com/listing/1969-chevrolet-k20-4x4
+https://www.fourbieexchange.com/listing/1977-chevrolet-k10-scottsdale
+https://www.fourbieexchange.com/listing/1986-chevrolet-k10-1
+https://www.fourbieexchange.com/listing/1987-chevrolet-v10-4x4
+https://www.fourbieexchange.com/listing/1973-gmc-k1500
+https://www.fourbieexchange.com/listing/1986-chevrolet-k-10
+https://classiccars.com/listings/view/2115793
+https://www.craigslist.org/view/d/phoenix-chevrolet-silverado-4x4/5oH76z4bs7CPncwRDtMWT8
+# seen on list pages only (not opened); title puts them out of scope
+https://bringatrailer.com/listing/1976-chevrolet-k20-pickup-9/
+https://bringatrailer.com/listing/1984-chevrolet-k5-blazer-33/
+
+== SITES CHECKED, NOTHING NEW IN SCOPE ==
+BaT (1,146 live lots + Chevy C/K 67-72 & 73-91 + GMC C/K 67-72 & 73-91 model pages; new K-series lots are only a '76 K20 crew cab 3/4-ton and K5/CUCV Blazers), Hagerty (16 model pages; unseen links are C10s/Blazers/Jimmys/GMT400 only), ClassicCars.com (WebFetch: Chevy K-10, K-20, Pickup 73-87, GMC K1500, Sierra, Pickup - only new ID 2115793, a 2WD '78 GMC), Craigslist (28 areas x 11 queries, $15-55k; Orange County and Palm Springs returned empty pages for several queries even on retry), Classic Car Deals (GMC pages 1-3 by curl, Chevy pages 1-2 by WebFetch), Davis (both sites), Bird, GR (full list), PC Classic, Fourbie (all pages, 1,652 links; new since Dec 5 are only the two relists plus C10s/Fords), Down South (only the seen '87 GMC Sierra 4x4), Sparky's, Duc (same list as Dec 5; every K truck is marked Sold!), B&B (inventory page shows only modern units; tracked pages live), Worldwide Vintage (list), Streetside (tracked pages + first Chevy page), Vanguard (only the '69 GMC 1500 4x4 at $129,900, over cap), Volo (WebFetch works today: only K10 is V22456 at $59,998, over cap - the '72 K10 seen on Hemmings), Canyon State via classic.com (no trucks).
+Barrett-Jackson 2027 Scottsdale (Jan 23-31): docket still "Coming soon" - no lots to flag.
+
+== WATCH / NOT ADDED ==
+WWV list: "1981 Chevrolet - FRAME OFF RESTORED RARE 4X4 4 SPD, POWER DISC BRAKES, COLD AC, LOW MILES, AZ TRUCK" $17,900 (stock CTP5483); the model isn't shown and might be a Blazer. Under $20k. No detail URL (WWV 403s curl), so it's unverified.
+WWV list: "1982 Chevrolet RARE TRAILERING EDITION V8 4x4 90k MILES ... CONVERTIBLE" $22,900 (CTP5716) - "convertible" means a K5 Blazer, so it's out of scope.
+WWV '86 GMC LS swap short box $33,900 (LCC2055) - 4x4 still not confirmed. '69 GMC K10 3/4-ton lifted stepside (WWVA1976.JF) - still no price shown.
+
+== UNCHECKED / NEEDS BROWSER ==
+Unique Classic Cars (403 for curl and WebFetch), Fast Lane (curl 403; WebFetch returns only the first page, which stops at 1964, so their '83 K10 k10-278 and any new trucks weren't visible), Gateway Classic Cars incl. Scottsdale (WebFetch returns only an unfiltered partial feed; Gateway K-series are covered through ClassicCars.com search), Canyon State own site (403; classic.com dealer page used), Davis window stickers for k10-249 / k10-270 (timed out today; list pages used), ClassicCars.com detail pages (curl Cloudflare; search pages used), carsforsale.com, classic.com /veh pages, eBay items, Hemmings detail pages, Mecum, Facebook (browser pass).
