@@ -1,0 +1,5 @@
+added 2: k10-312, k10-313
+updated 5: k10-295(price,notes), k10-287(notes), k10-291(notes), k10-31(notes), k10-311(location,state,lat,lng,redFlags,notes)
+removed 1: k10-268 [removed (gone/sold elsewhere)]
+now 192 active listings, 40 comps
+dry run: nothing written

@@ -1,3 +1,6 @@
 pruning photos/k10-211 (listing no longer active)
 done: 0 listing(s) updated
 index.html updated: 191 listings, 40 comps
+Pushed 4dbbb3f.
+DEPLOY_NEEDED: pushed but Render hasn't deployed it. Call Render MCP trigger_deploy(serviceId="srv-db9fuhqjnfac73c5i370"), then run ./publish.sh --wait
+EXIT=3

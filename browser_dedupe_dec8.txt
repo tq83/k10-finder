@@ -1,0 +1,97 @@
+K10 browser pass, Tue Dec 8 2026 (read-only, no sign-in)
+STATUS: FB Marketplace checked (search cards only; detail pages not readable signed-out, so no mileage/age/description/photos); eBay checked; Hemmings checked; Classic.com checked (prices not read); Cars&Bids checked (no live); Davis checked; Barrett-Jackson searched, no results rendered; Mecum checked (lot day not read)
+
+FACEBOOK (https://www.facebook.com/marketplace/item/<id>/ ; price | title | location)
+936549639389056 $36,000 (was $42,500) 1985 Chevrolet silverado 1500 regular cab Short Bed, Fountain Hills AZ
+1461020469460750 $16,500 (was $18,000) 1987 Chevrolet Silverado K10 Stepside 4x4, Yuma AZ
+1188502120517891 $25,000 1987 Square Body 5.7 4x4 TBI, Williams AZ (Just listed)
+1364047092391967 $16,000 1982 Chevrolet classic, Phoenix AZ
+4469633756641975 $24,000 1977 Chevrolet k10 Custom, Prescott AZ
+1460058778925188 $39,999 1987 Chevrolet silverado K10, Tucson AZ
+4030945580546660 $15,000 1978 Chevrolet 2500 reg cab Long Bed, Globe AZ
+4601145220206502 $18,500 1986 Chevy Short Bed Square Body, Kingman AZ
+1755903148835705 $45,000 1980 Chevrolet k10, Yuma AZ
+1444230207603897 $16,000 1976 Silverado Squarebody shortbed, Wellton AZ
+2078216059715154 $15,000 1977 Chevrolet silverado 1500 reg cab LS, Nogales AZ
+1765905541772859 $20,000 1980 Chevrolet 1500 reg cab Short Bed, Lake Havasu City AZ
+26525492380482341 $18,000 1985 Chevrolet silverado 1500 Short Bed, Henderson NV
+28772839099049421 $20,000 (was $25,000) 1976 Chevrolet Shortbed Truck, Mesa AZ
+1131368196175774 $15,000 1978 GMC 1500 reg cab Long Bed, Apache Junction AZ
+1991347678969909 $42,500 (was $49,000) 1983 GMC sierra Pickup 2D 6 1/2 ft, Litchfield Park AZ
+(Also seen in "Today's picks", not opened: $74,000 1971 Chevrolet k-10, Buckeye AZ; $9,800 1986 Chevrolet 3/4 ton 4x4 Sedona AZ)
+4x4 not confirmed on most cards. Photo URLs: detail pages showed only thumbnails/unrelated, not captured.
+
+EBAY (https://www.ebay.com/itm/<n>)
+257884921769 1975 GMC K15 $35,999 or BO, 892 mi, seller gearheadclassics
+940143345226 1978 GMC K-15 4X4 Z77 $45,495 classified w/ BO, 2,761 mi, streetsideclassiccars (pickup 22mi from 85031)
+940147426161 1970 Chevrolet K20 FI conversion 4x4 $44,995 BIN, 29,577 mi, callawaycary
+307280953935 1980 Chevrolet K-20 Squarebody 4x4 $29,500 BIN, 25,852 mi, davistrucks
+307280953952 1985 Chevrolet K-10 Squarebody 4x4 $55,000 BIN, 130,220 mi, davistrucks
+307313192971 1980 Chevrolet C/K 1500 Squarebody Stepside 4x4 Lifted $47,995 or BO, 34,584 mi, davistrucks
+307280953942 1977 Blazer 4x4 $39,995 BIN (not pickup)
+307318653414 1989 Suburban lifted 4x4 $27,995 (not pickup)
+198854068260 1980 Chevrolet Other Pickups 4WD $23,750 or BO, 19,960 mi, timber-town
+128237467187 1993 GMT-400 1500 4x4 $19,900 (not square body)
+307280953947 1984 C-20 long foot RWD $25,000 (not 4x4)
+287764553648 1977 Blazer K5 $50,495
+All BIN/classified, no auctions seen; locations "United States" only. "k10 4x4" query itself returned no real results.
+
+HEMMINGS (https://www.hemmings.com/classifieds/listing/<slug>) price; location from slug
+1980-chevrolet-k10-denver-co-2980985 $31,900
+1976-chevrolet-k10-lithia-springs-ga-2977185 Stepside 4x4 $48,495
+1979-chevrolet-k10-morgantown-pa-2976738 Bonanza 4x4 $36,500
+1967-chevrolet-k10-north-east-pa-2976033 $44,032
+1977-chevrolet-k10-grand-rapids-mi-2975886 $30,110
+1985-chevrolet-k10-runnemede-nj-2974306 $26,000
+1986-chevrolet-k10-mankato-mn-2973426 4x4 $30,175
+1987-chevrolet-k10-morgantown-pa-2972117 Silverado 4x4 $60,000
+1981-chevrolet-k10-denver-co-2972096 $22,900
+1986-chevrolet-k10-commerce-twp-mi-2969818 $40,110
+1985-chevrolet-k10-grand-rapids-mi-2968719 $26,110
+1971-chevrolet-k10-concord-nc-2968336 4x4 $50,495
+1972-chevrolet-k10-runnemede-nj-2965561 $49,000
+1971-chevrolet-k10-wayne-mi-2956897 4X4 $39,995
+1981-chevrolet-k10-grand-rapids-mi-2956895 $28,900
+1987-chevrolet-k10-concord-nc-2945328 4x4 $29,995
+1984-chevrolet-k10-lithia-springs-ga-2919302 Scottsdale 4X4 $29,995
+1986-chevrolet-k10-fort-worth-tx-2911721 4x4 Tribute Show Truck $48,495
+1967-chevrolet-reno-nv-2819170 K10 $35,000
+1968-chevrolet-k10-o%27fallon-il-2961408 $49,000
+Over budget: 1972 Marietta GA $144,900; 1971 Bellevue WA $69,950; 1969 Mesa AZ LS3 restomod $190,495; 1972 Traverse City $169,900; 1970 Chatsworth CA $150,950; 1978 Fredericksburg TX $115,000
+Miles not read.
+
+CLASSIC.COM (https://www.classic.com/veh/<slug>/ ; prices/source not read; /m/chevrolet/ck/k10/ was 404, used /search?q=k10)
+1986-chevrolet-k10-long-bed-pickup-2gcek14hxg11899-nKyL8Dp Commerce Twp MI
+1986-chevrolet-k10-short-bed-pickup-1gcek14h6gf371-nQdNdv4 Brookings SD
+1986-chevrolet-k10-long-bed-pickup-2gcek14h6g11983-WqQV3bW Plainfield IN
+1985-chevrolet-k10-customdeluxe-short-bed-pickup-1-nO7GXEn Grand Rapids MI
+1981-chevrolet-k10-short-bed-pickup-1gcek14h2bf350-pgwYVOp Grand Rapids MI
+1977-chevrolet-k10-scottsdale-long-bed-pickup-ckl1-nXDJl1n Salem Lakes WI
+1984-chevrolet-k10-short-bed-pickup-1gcec14h5es120-p63D084 Fort Wayne IN
+1976-chevrolet-k10-scottsdale-short-bed-ckl146f374-pP9OgN4 Lithia Springs GA
+1978-chevrolet-k10-customdeluxe-step-side-pickup-c-pG1MdAn Morgantown PA
+1969-chevrolet-k10-step-side-pickup-ke141z646513-WbLByy4 Mesa AZ
+1970-chevrolet-k10-step-side-pickup-w-fender-mount-peBVy74 Brookings SD
+1972-chevrolet-k10-step-side-pickup-cke142s107176-n8VmJlp Brookings SD
+1972-chevrolet-k10-custom-long-bed-cke142j140084-4y1Qvg4 Lake County IL
+1972-chevrolet-k10-cheyennesuper-short-bed-pickup-pgllPP4 Traverse City MI
+1972-chevrolet-k10-short-bed-pickup-tke142z512227-WNEmEkn Marietta GA
+
+CARS & BIDS: no live auctions for k10 or squarebody. Recent ended K10s: 1985 K10 Silverado 4x4 (carsandbids.com/auctions/rNVLobWr) sold after $18,000; 1984 K10 4x4 (3yGn60pE) $20,750; 1984 K10 4x4 (KPa4PGVq) $19,250.
+
+DAVIS 4x4: https://www.davis4x4.com/vehicle-details/1986-chevrolet-k10-squarebody-4x4-truck-768a911948d2074595cf85783fb7ca7e
+ 1986 K10 Squarebody 4x4 long bed, red/red, stock 86C7419, 102,063 mi, 350 V8, auto, clear title, $43,995, former show truck, 32 photos
+ Photos: https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/{9983820f7a,1547b10ce5,d748f2d659,a9da1b89f0,7320121fab}_640.jpg
+ Also on page: 1986 GMC K1500 Squarebody 4x4 https://www.davis4x4.com/vehicle-details/1986-gmc-k1500-squarebody-4x4-truck-1ee88b7fab4b6c4a95378e29ed55cca4 (price not read)
+
+BARRETT-JACKSON 2027 Scottsdale (Jan 23-31): docket search for K10, K1500, K20, K15, "Silverado 4x4" rendered zero vehicle results (docket may not be populated or search didn't load). Unconfirmed.
+
+MECUM Kissimmee 2027 (https://www.mecum.com/lots/<id>/...) lot; day not read; prices n/a
+J280 /lots/1185488/1983-chevrolet-k10-pickup/ 502/510HP V-8 auto
+J142 /lots/1181996/1984-chevrolet-k10-custom-pickup/ JB Conversions custom
+F101 /lots/1181937/1972-chevrolet-k10-pickup/ 350 auto, Vintage Air
+L200 /lots/1184853/1983-chevrolet-k10-pickup/ 540 V-8
+K318 /lots/1187064/1970-chevrolet-k10-cst-pickup/ 350 auto
+K112 /lots/1185725/1983-chevrolet-k10-silverado-pickup/
+J127 /lots/1182668/1982-chevrolet-k10-silverado-pickup/ 9,825 mi
+(K1500 search not separately verified)

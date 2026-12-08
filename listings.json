@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:46:53-07:00",
+  "updated": "2026-12-08T08:36:12-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -697,7 +697,7 @@
         "dealer"
       ],
       "redFlags": "Modified (LS swap, digital dash). Ask for build records. 3.5% fee if paying by card.",
-      "notes": "PRICE CUT on GR Auto Gallery's own site: $39,900 -> $34,900 (Dec 7; https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10). The ClassicCars.com copy still shows $40,110. Stock BW4575, VIN 2GCEK14HXG1189924, 5.3L LS swap/700R4, frame-off, 4in lift, 124 mi shown.",
+      "notes": "PRICE CUT on GR Auto Gallery's own site: $39,900 -> $34,900 (Dec 7; https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10). Dec 8: GR site still $34,900; the ClassicCars.com copy now also cut, $40,110 -> $35,110. Stock BW4575, VIN 2GCEK14HXG1189924, frame-off, 5.3 LS swap, 700R4, 4in lift, Metro Detroit.",
       "valueRating": "fair",
       "firstSeen": "2026-10-17T18:21:04-07:00",
       "id": "k10-31"
@@ -6598,46 +6598,6 @@
       "id": "k10-267"
     },
     {
-      "year": 1986,
-      "make": "GMC",
-      "model": "K1500",
-      "trim": "High Sierra Wideside long bed 4x4, custom/lifted",
-      "engine": "5.0L (305ci) V8 4bbl (RPO LE9)",
-      "transmission": "Dealer says automatic; SPID shows MM4 4-speed manual and BuyTheCar mentions a B&M shifter, so verify",
-      "price": 20000,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "47,390 shown; TMU per BuyTheCar",
-      "location": "Seattle, WA",
-      "state": "WA",
-      "lat": 47.6062,
-      "lng": -122.3321,
-      "source": "Dealer (Wild About Cars Garage)",
-      "url": "https://wildaboutcarsgarage.com/vehicles/12874095-1986-GMC-Pickup/",
-      "imageUrl": "https://cdn-thumbor.autodealersdigital.com/unsafe/fit-in/1200x630/filters:upscale():max_bytes(500000):quality(100):fill(blur):sharpen(0.7,0.5,true):format(jpg)/104822/12874095/728631795279987.jpg",
-      "imageUrls": [
-        "https://cdn-thumbor.autodealersdigital.com/unsafe/fit-in/1200x630/filters:upscale():max_bytes(500000):quality(100):fill(blur):sharpen(0.7,0.5,true):format(jpg)/104822/12874095/728631795279987.jpg",
-        "https://assets.buythecar.com/uploads/auction_item/e4/9f/e49f37dbe766f3453e1d315ccccf8bc6d0f4467b.jpg/thumb_69753_auction_item_medium.jpg"
-      ],
-      "condition": [
-        "clean WA title",
-        "8ft Wideside long bed, 117.5in wheelbase",
-        "lifted, multi-shock setup",
-        "LT315/75R16 tires",
-        "custom paint and graphics",
-        "rollbar with KC lights, dual pop-up sunroofs",
-        "Gov-Lok, 3.08 gears, aux tank",
-        "surface rust in various spots",
-        "no A/C"
-      ],
-      "redFlags": "Relist: it went unsold on BuyTheCar on Nov 19 with only a $4,000 high bid (8 bids, reserve not met), so the market said far less than $20k. Surface rust in various spots; inspect the frame, cab corners and floors. A bidder asked about valve-train noise. The transmission doesn't match: the dealer says auto, the SPID says MM4 4-speed manual. Long bed, 305, no A/C, 1980s-style custom look. Mileage TMU.",
-      "notes": "Stock 721047, VIN 1GTEK14H6GF721047. BuyTheCar lot https://buythecar.com/listing/1986-gmc-1500-3503 ended Nov 19, 2026 2:00 PM AZ (1:00 PM PST) at a $4,000 high bid, reserve not met. Relisted by the dealer at $20,000 (on classic.com Nov 23). Comps: BaT 1985 GMC K1500 $17,000 (11/16/26); BaT 1986 GMC K1500 $32,500 (8/31/26, much nicer truck). Fair is about $10-15k given rust, custom work and the $4k no-sale.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-11-24T08:28:26-07:00",
-      "id": "k10-268"
-    },
-    {
       "year": 1971,
       "make": "Chevrolet",
       "model": "K10",
@@ -7406,7 +7366,7 @@
         "build records"
       ],
       "redFlags": "Has a reserve (not No Reserve). Heavily modified big-lift show/street build on 40s, not an original truck. 5.0 V8 is a retrofit and true mileage is unknown (Carfax rollover and inconsistency notes). Passenger door refinished per the dealer. 20in wheels + 40in tires are hard on steering and axles; budget for a careful inspection.",
-      "notes": "Bid rose $20,000 -> $25,000 (Dec 7 AM check). Ends Wed Dec 9 1:42 PM AZ.",
+      "notes": "Dec 8 AM check: bid still $25,000 (3 bids, 509 watchers). Ends Wed Dec 9 1:42 PM AZ.",
       "valueRating": "fair",
       "firstSeen": "2026-12-03T08:41:19-07:00",
       "id": "k10-287"
@@ -7611,7 +7571,7 @@
         "IL title in seller's name"
       ],
       "redFlags": "Early bid far below range (will rise). Repainted; refurbished by a previous owner, seller has owned it only since 2026. Mileage unknown (TMU). Aftermarket carb. Check rust in cab corners, rockers, floors and bed in the underside photos.",
-      "notes": "BaT lot #278,460, seller cdwilf01, chassis CKL149F387136 (K = 4WD). Dec 4 ~8:20 AM AZ: bid $2,300 (3 bids, LONESOMEBUCK), 348 watchers. Ends Thu Dec 10 at 1:20 PM AZ (12:20 PM PT). Likely hammer about $15-25k; BaT '77 K10 sold $28,500 (11/29). Dec 5 ~8:30 AM AZ: bid $7,000 (5 bids), 565 watchers; end unchanged (Thu Dec 10, 1:20 PM AZ).",
+      "notes": "BaT lot #278,460, chassis CKL149F387136 (K = 4WD). Dec 8 AM check: bid still $7,000 (5 bids), 699 watchers. Ends Thu Dec 10 at 1:20 PM AZ. Likely hammer about $15-25k; BaT '77 K10 sold $28,500 (11/29).",
       "valueRating": "great",
       "firstSeen": "2026-12-04T08:43:14-07:00",
       "id": "k10-291"
@@ -7765,7 +7725,7 @@
       "trim": "Silverado 4x4 Fleetside, red over red cloth (BaT, dealer consignment, reserve)",
       "engine": "400ci V8, Edelbrock carburetor and intake",
       "transmission": "3-speed automatic, dual-range transfer case, locking rear differential",
-      "price": 16000,
+      "price": 17000,
       "priceType": "bid",
       "auctionEnd": "2026-12-11T11:47:00-07:00",
       "mileage": null,
@@ -7805,7 +7765,7 @@
         "title says C10"
       ],
       "redFlags": "Washington title lists it as a 1977 C10 (2WD) and carries an antique brand, so a title correction may be needed even though chassis CKR147Z158609 is a K (4WD). Repainted. Stereo powers on but makes no sound. Mileage not verified. Listing doesn't discuss rust; check cab corners, rockers, floors and bed in the underside photos. Has a reserve (not No Reserve). Current bid isn't final.",
-      "notes": "Bid rose $15,250 -> $16,000 (Dec 7 AM check). Ends Fri Dec 11 11:47 AM AZ.",
+      "notes": "Bid rose $16,000 -> $17,000 (Dec 8 AM check, 12 bids, 749 watchers). Ends Fri Dec 11 11:47 AM AZ.",
       "valueRating": "fair",
       "firstSeen": "2026-12-05T08:41:14-07:00",
       "id": "k10-295"
@@ -8437,10 +8397,10 @@
       "auctionEnd": null,
       "mileage": 46023,
       "mileageNote": "46,023 shown; not confirmed as actual miles",
-      "location": "Location not confirmed (eBay seller vacarguys2)",
-      "state": "",
-      "lat": null,
-      "lng": null,
+      "location": "Henrico, VA",
+      "state": "VA",
+      "lat": 37.5407,
+      "lng": -77.436,
       "source": "eBay Motors (seller vacarguys2)",
       "url": "https://www.ebay.com/itm/880178172017",
       "imageUrl": "https://i.ebayimg.com/images/g/GLAAAeSwpm5q64US/s-l1600.webp",
@@ -8453,11 +8413,146 @@
         "clean title",
         "automatic"
       ],
-      "redFlags": "Auction: starting bid $39,990, 0 bids; Buy It Now $49,990. About 4 days left as of Mon Dec 7 morning (~Fri Dec 11), exact end time, location and 4x4 hardware not confirmed (eBay page wouldn't load for the web check; details from browser pass). Crate motor = not original engine.",
-      "notes": "Comps: BaT Aug 2026 '86 GMC K1500 Sierra Classic sold $32,500; BaT Nov 2026 '85 K1500 Sierra Classic (no reserve) $17,000; BJ 2026 '86 GMC K1500 frame-off sold $66,000. Opening bid is already at the high end for an unproven restoration; BIN $49,990 is pricey.",
+      "redFlags": "VIN 1GTCC14H4FF705156 decodes as a C1500 (5th character C = 2WD conventional; a factory 4x4 reads 1GTEK14.../1GTDK14...), yet the listing says 4x4 / Four Wheel Drive: likely a 4x4 conversion or wrong VIN, so verify the frame VIN, title and front axle/transfer case. Crate motor = not original engine. Auction: starting bid $39,990, 0 bids; Buy It Now $49,990; $500 deposit. AutoCheck shows 46 records (not reviewed). Seller feedback includes one buyer complaint about an undisclosed misfire on another vehicle.",
+      "notes": "Dec 8 web check: eBay page loads; located Henrico, VA (dealer vacarguys2, Top Rated Plus). Still $39,990 opening bid, 0 bids, BIN $49,990, 46,023 mi shown, blue/black, automatic. End time not shown in the web copy (about Fri Dec 11 per the Dec 7 browser pass). Comps: BaT '86 GMC K1500 Sierra Classic $32,500 (8/31); BaT '85 K1500 Sierra Classic $17,000 (11/16). With a C-VIN this is pricey.",
       "valueRating": "pricey",
       "firstSeen": "2026-12-07T08:46:53-07:00",
       "id": "k10-311"
+    },
+    {
+      "year": 1971,
+      "make": "Chevrolet",
+      "model": "K10 (titled/badged C10)",
+      "trim": "Modified pickup 4x4, green, 6in Skyjacker lift (BaT, dealer consignment, No Reserve)",
+      "engine": "350ci V8, Edelbrock 4-bbl, aluminum intake, MSD distributor, headers, Flowmaster dual exhaust",
+      "transmission": "3-speed Turbo Hydramatic automatic, dual-range transfer case",
+      "price": 9500,
+      "priceType": "bid",
+      "auctionEnd": "2026-12-14T12:23:00-07:00",
+      "mileage": null,
+      "mileageNote": "Total mileage unknown (TMU); Intellitronix gauge cluster installed for the sale",
+      "location": "Gulfport, MS",
+      "state": "MS",
+      "lat": 30.3674,
+      "lng": -89.0928,
+      "source": "Bring a Trailer (dealer, BaT Local Partner, No Reserve)",
+      "url": "https://bringatrailer.com/listing/1971-chevrolet-k10-pickup-29/",
+      "imageUrl": "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_1_of_120-scaled-ac3378d38009bc17afe5fb2a3e5349b7.jpg",
+      "imageUrls": [
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_1_of_120-scaled-ac3378d38009bc17afe5fb2a3e5349b7.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_2_of_120-scaled-ca4a0736139c7aed54f2aff06b46b449.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_3_of_120-scaled-15df444325da2854850aca84dba6a5ca.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_4_of_120-scaled-ddfffc31c847ac333775b6adcafe5536.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_5_of_120-scaled-26c8244afe4d5bc4dd4b0b70a88f0542.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_6_of_120-scaled-5e94e19bb11bf0269e72d6e622684ce1.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_7_of_120-scaled-1bed433a9bbe6ebb2682409aa49cc121.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_8_of_120-scaled-f8412a00de773615402ab5f2fbc7aaf1.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_9_of_120-scaled-1b3e06c179e8f13b0a0191d5bb186618.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_10_of_120-scaled-ef5d9c7b0ae6c80b79ac3282e3c43b06.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_11_of_120-scaled-e61757f9f1a4256d7b19eb53106b0526.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_12_of_120-scaled-4b53bee5c75694012616bb114bfe6c8e.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_13_of_120-scaled-8056db45b86179985e4deee6f097bf9f.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_14_of_120-scaled-cdb0d9d6246d7ac7ea76e650c9f44e74.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/11/79_cj7_15_of_120-scaled-b2fe3ff6ddd9c1d7e31d4a09e3e15744.jpg"
+      ],
+      "condition": [
+        "No Reserve",
+        "repainted green",
+        "6in Skyjacker lift, Bilstein shocks",
+        "35x12.5 Dick Cepek tires on 15in polished alloys",
+        "A/C, power steering, front power disc brakes",
+        "build receipts",
+        "clean California title",
+        "modified"
+      ],
+      "redFlags": "Title VIN is 'SD13747C06', not a GM-format 1971 VIN (should read like KE14..../CE14....), so it looks like a state-assigned or non-original VIN; BaT calls it a 'modified C10' with C/10 badging, so it may be a 2WD-to-4x4 conversion. Get the frame/door VIN and title history before bidding. TMU. Listing doesn't detail rust; check the underside photos. $425 dealer doc fee. Current bid isn't final. The grille/front clip in the photos looks like the 1969-70 style, not 1971-72 (commonly swapped, but another sign it isn't original).",
+      "notes": "BaT lot #278,911 (seller is a Mississippi dealer). Dec 8 ~8:30 AM AZ: bid $9,500 (5 bids), 604 watchers. Ends Mon Dec 14 at 12:23 PM AZ (11:23 AM PT). Comps: BaT '72 C10 4x4 conversion sold $19,500 (10/23); BaT '72 K10 454 4-spd $25,250 (11/6); BaT '70 K10 modified $45,750 (11/20). Expect roughly $15-22k given the VIN/conversion question.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-08T08:36:12-07:00",
+      "id": "k10-312"
+    },
+    {
+      "year": 1987,
+      "make": "GMC",
+      "model": "Sierra 1500 (V1500) 4x4",
+      "trim": "Long-bed Fleetside 4x4, red/white two-tone, ladder rack, private seller (collection sale)",
+      "engine": "350 V8",
+      "transmission": "Automatic",
+      "price": 11000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 150000,
+      "mileageNote": "150,000 per the listing's odometer field",
+      "location": "Tonopah, AZ",
+      "state": "AZ",
+      "lat": 33.4931,
+      "lng": -112.9363,
+      "source": "ClassicCars.com (private seller, OBO)",
+      "url": "https://classiccars.com/listings/view/2134845",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/213/4845/62573888-1987-gmc-sierra-1500-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573888-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573889-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573890-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573891-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573892-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573899-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573905-1987-gmc-sierra-1500-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/213/4845/62573916-1987-gmc-sierra-1500-std.jpg"
+      ],
+      "condition": [
+        "long-term Arizona truck",
+        "rust-free (seller)",
+        "accident-free, clean Carfax (seller)",
+        "A/C, power windows/locks, tilt",
+        "dual tanks",
+        "not running (ran when parked a few years ago)",
+        "ladder rack"
+      ],
+      "redFlags": "Not currently running: 'ran when parked a few years ago'. Viewing only by appointment in January 2027. Cash only, pickup in Tonopah. Posted by a friend of the owner (call/text only). No VIN posted, so 4x4 is per the description only. 150k miles. Long bed.",
+      "notes": "CC-2134845, $11,000 OBO, about 50 mi west of central Phoenix off I-10. Part of a collection sale (also a 1987 Jimmy and others). Under the $20k floor, but it's an AZ rust-free '87 4x4 for project money. Comps: BaT '87 V10 Custom Deluxe 4x4 No Reserve $10,000 (11/18); BaT '87 GMC V1500 Sierra Classic $29,524 (8/12). Fair-to-great for a runner-to-be if it fires up; budget for fuel system, brakes and tires after sitting.",
+      "valueRating": "great",
+      "firstSeen": "2026-12-08T08:36:12-07:00",
+      "id": "k10-313"
+    },
+    {
+      "year": 1986,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Squarebody long bed 4x4, stock, red on red (ex-show truck)",
+      "engine": "350 V8",
+      "transmission": "Automatic",
+      "price": 43995,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 102063,
+      "mileageNote": "102,063 shown (dealer doesn't say actual)",
+      "location": "North Chesterfield, VA",
+      "state": "VA",
+      "lat": 37.3771,
+      "lng": -77.5047,
+      "source": "Davis Auto Sales (dealer)",
+      "url": "https://www.davis4x4.com/vehicle-details/1986-chevrolet-k10-squarebody-4x4-truck-768a911948d2074595cf85783fb7ca7e",
+      "imageUrl": "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/9983820f7a_640.jpg",
+      "imageUrls": [
+        "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/9983820f7a_640.jpg",
+        "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/1547b10ce5_640.jpg",
+        "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/d748f2d659_640.jpg",
+        "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/a9da1b89f0_640.jpg",
+        "https://automanager.blob.core.windows.net/wmphotos/010796/768a911948d2074595cf85783fb7ca7e/7320121fab_640.jpg"
+      ],
+      "condition": [
+        "former show truck, gloss-finished inner fenders, hood-underside mirrors",
+        "currently completely stock, Rally wheels",
+        "dealer: two-owner truck, solid underneath, clean chassis",
+        "red paint with full chrome/stainless trim, nice red vinyl interior",
+        "cold A/C, clear title, sold as-is"
+      ],
+      "redFlags": "No VIN or SPID/RPO photo in the listing text; confirm it's a true K10 (VIN 5th char K) and check cab corners, rockers and bed floor under the show paint. Mileage not stated as actual. Price is at the top of the stock-driver market.",
+      "notes": "Davis stock 86C7419; same $43,995 on davis4x4.com and davisautosales.com. First seen on davis4x4 list Dec 7; detail page found Dec 8.",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-08T08:36:12-07:00",
+      "id": "k10-314"
     }
   ],
   "comps": [
@@ -10175,6 +10270,17 @@
       "url": "https://www.craigslist.org/view/d/reno-1967-chevrolet-chevy-k10-stepside/wM4PXYHa8RG3ufdalUKRcA",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-07T08:46:53-07:00"
+    },
+    {
+      "id": "k10-268",
+      "year": 1986,
+      "make": "GMC",
+      "model": "K1500",
+      "trim": "High Sierra Wideside long bed 4x4, custom/lifted",
+      "lastPrice": 20000,
+      "url": "https://wildaboutcarsgarage.com/vehicles/12874095-1986-GMC-Pickup/",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-08T08:36:12-07:00"
     }
   ]
 }
