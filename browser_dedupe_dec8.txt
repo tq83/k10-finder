@@ -95,3 +95,5 @@ K318 /lots/1187064/1970-chevrolet-k10-cst-pickup/ 350 auto
 K112 /lots/1185725/1983-chevrolet-k10-silverado-pickup/
 J127 /lots/1182668/1982-chevrolet-k10-silverado-pickup/ 9,825 mi
 (K1500 search not separately verified)
+
+PHASE 2 NOTE: FB 1188502120517891 ('87 Square Body 5.7 4x4 TBI, Williams AZ, $25,000, just listed) seen only on a search card; detail page wouldn't load signed out. NOT added to seen list. Next run: open and confirm.

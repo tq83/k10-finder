@@ -1,0 +1,115 @@
+K10 ALERT, PHASE 1 (web executor), Wed Dec 9 2026, about 8:21-8:33 AM Arizona time (MST, box clock)
+Batch: new_dec9_exec.json (4 new + 5 tracked updates, 0 comps). NOT merged, NOT published, seen list NOT edited. Scratch: dec9/ (seen-list additions in dec9/seen_add.txt)
+
+== DRY RUN (read-only; listings.json unchanged) ==
+python3 merge_listings.py new_dec9_exec.json --dry-run --remove https://www.ebay.com/itm/940073502357 https://www.davisautosales.com/windowsticker/vehicle/1263841/1985_GMC_K-15_SQUAREBODY_4X4
+added 4: k10-315, k10-316, k10-317, k10-318
+updated 5: k10-287(notes), k10-291(price,notes), k10-295(notes), k10-312(price,notes), k10-226(price,notes)
+removed 2: k10-256 [removed (gone/sold elsewhere)], k10-123 [removed (gone/sold elsewhere)]
+now 195 active listings, 40 comps
+dry run: nothing written
+
+== PLANNED MERGE COMMAND (phase 2) ==
+# NOTE: one --remove flag followed by all URLs (repeating --remove keeps only the last).
+python3 merge_listings.py new_dec9_exec.json \
+  --remove https://www.ebay.com/itm/940073502357 \
+           https://www.davisautosales.com/windowsticker/vehicle/1263841/1985_GMC_K-15_SQUAREBODY_4X4
+# The BaT '86 K10 (k10-287) ends TODAY at 1:42 PM AZ. If phase 2 runs after ~3:45 PM, merge auto-moves it to removed as
+# "auction ended"; to keep it as a comp, add --sold https://bringatrailer.com/listing/1986-chevrolet-k10-pickup-33/=<hammer> (only if it actually sold).
+
+== --remove ==
+k10-256 eBay '83 K10 Dreamsicle ($44,999 OBO, Randleman NC): the eBay page loaded today and says "This listing ended on Mon, Dec 7" (10:58 AM AZ), still showing $44,999. There's no sign of a sale or a relist, so it's not a comp. A search on the VIN (1GCEK14H5DS159502) found only an old North Main Auto Sales (Kershaw SC) listing at $11,900 / 97,614 mi, which looks like this truck before the restoration.
+k10-123 Davis '85 GMC K-15 (85G6298, $49,995): it's gone from the davisautosales square-body list and isn't on davis4x4. Its window-sticker URL now loads the general inventory page instead of the truck. A live sticker (k10-124, 82C2568) still renders normally, so treat this one as sold or pulled.
+
+== --sold ==
+(none yet) No tracked auction has ended. k10-287 ends TODAY Wed Dec 9 1:42 PM AZ: get the result in phase 2 or the evening run.
+
+== NEW FINDS (in batch) ==
+1) k10-315 1969 GMC K10 short-box Stepside 4x4, red, lifted on 40s, 3/4-ton axles (Worldwide Vintage Autos, Denver)
+   - 350 V8 / automatic, PS/PB, front discs
+   - $25,900 asking (eBay classified, no bidding; listed Dec 7). WWV's own list has carried it as WWVA1976.JF "Call For Price" since ~Dec 3; this is the first posted price.
+   - Mileage: eBay field says 5,849. That's a 5-digit odometer on a 1969 truck, so mileage is unknown (set to null).
+   - Denver, CO
+   - https://www.ebay.com/itm/920229173542
+   - Condition: "a few paint chips and imperfections" (listing summary). Short-box stepside, alloy wheels, clean title. The eBay page has no description text beyond the headline.
+   - RED FLAGS: the VIN is listed as "OR95143". That isn't a GM-format '69 VIN, so it's probably state-assigned, and you can't confirm it left the factory as a K10. The 3/4-ton axles also point to a swap or conversion. On a big lift with 40s, check steering and driveline wear.
+   - Fair price take: comps are WWV's own '69 K10 stepside AZ truck ask $24,900 (sold, CTP3331), WWV '69 K10 350/4-spd ask $25,900 (sold, MHM856), BaT '72 K10 454/4-spd $25,250 (11/6), and BaT '72 C10 4x4 conversion $19,500 (10/23). It's fair money if the title is clean, and the VIN gives you room to offer low $20s. valueRating fair.
+2) k10-316 1985 Chevrolet K10 Custom Deluxe long bed 4x4, silver/blue two-tone, lifted (Barrett-Jackson Scottsdale 2027, No Reserve, newly docketed). ARIZONA (WestWorld)
+   - "Small-block V8" / automatic. The VIN 1GCEK14H5FJ161341 has engine code H, a factory 305.
+   - No price: auction lot (Jan 23-31, 2027; day and lot number not posted). Add the buyer's premium.
+   - Mileage: not stated (classic.com says TMU)
+   - https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305985
+   - Condition per BJ: all original sheet metal, original engine-bay paint, lifted, chrome American Racing wheels, new mud-terrains, new exhaust, reupholstered bench, bed liner.
+   - Red flags: a thin description with no mileage, rust or A/C details. It's a 305, not a 350.
+   - Fair price take: BJ 2026 lot 147.1 '85 K10 350/T400 6in lift sold $35,200; BJ Jan 2025 '87 K10 Silverado TBI lifted $42,900. Expect about $25-38k plus premium. This is the most original of today's BJ adds, and it's local, so you can inspect it at WestWorld. valueRating fair.
+3) k10-317 1985 Chevrolet K10 Custom short bed 4x4, Ruby Red repaint, 20in wheels / 35s (Barrett-Jackson Scottsdale 2027, No Reserve, newly docketed). ARIZONA (WestWorld)
+   - BJ says 350ci V8 / 3-speed automatic, but VIN 1GCEK14H7FF358756 has engine code H (305), so the engine is likely a replacement
+   - No price: auction lot (Jan 23-31, 2027)
+   - Mileage: not stated (TMU)
+   - https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305608
+   - Condition: new custom paint, black 20s, custom seat, matching door panels, maroon carpet.
+   - RED FLAGS: AutoCheck shows accidents reported 10/18/1998 and 08/06/2001. Thin description with no lift spec or rust info.
+   - Fair price take: comps are BJ 2026 '85 K10 lifted $35,200 and BJ 2026 '83 K10 5.3 LS $33,000. The accident history should hold it to about $22-32k. valueRating fair.
+4) k10-318 1984 Chevrolet K20 Silverado Camper Special 4x4 (3/4-ton, Sequoia pkg), two-tone Light Blue/Midnight Blue (BaT, private, reserve). Added as a strong 3/4-ton.
+   - 6.2L diesel V8 / 3-speed automatic, dual-range transfer case
+   - Current bid $18,500 (4 bids, 369 watchers). Ends Tue Dec 15 at 2:03 PM AZ (1:03 PM PT).
+   - Mileage: the odometer shows 58k, but Carfax flags a possible rollover (2014), so total mileage is unknown
+   - Fox Island, WA (Montana title in owner's name; sold on behalf of the seller's parents)
+   - https://bringatrailer.com/listing/1984-chevrolet-k20-pickup-12/
+   - Condition: refurbished before 2023, repainted in the factory two-tone about 4 years ago, interior refreshed, lift with Rough Country shocks, Warn hubs, dual tanks, A/C, cruise, power windows/locks, 17in alloys. Engine, trans and t-case fluids changed.
+   - Red flags: it's a 3/4-ton diesel, so it's slow, and injection pump and glow plug costs add up. Reserve. TMU.
+   - Fair price take: the same truck (VIN 1GCGK24J6EJ144953) sold at BJ Scottsdale in Jan 2023 (~$39k) and on BaT 3/28/2023 for $37,250. Today's market is softer, so expect about $22-30k. Under about $25k would be a good buy. valueRating fair.
+
+== RELISTS / CROSS-POSTS ==
+k10-226 '73 GMC K15 Sierra Grande (Drive The Coast, Santa Rosa Beach FL, VIN TKY143F716312): the Hagerty copy changed its slug from "Sierra-2500" to "Sierra-1500" (same listing id). It now shows LISTED at $32,000, down from $34,000. CLASSIC.COM has shown "Pending Sale" since Nov 29, so it may already be spoken for. Batch updates the price to $32,000 with a note.
+k10-315 ('69 GMC) is the WWV "Call For Price" truck first noted Dec 3 (WWVA1976.JF), now priced. It's a new URL, not previously tracked.
+
+== TRACKED UPDATES (in batch) ==
+k10-287 BaT '86 K10 (Austin Speed Shop build, 5.0/auto, 8in+4in lift, 40s, reserve): bid still $25,000 (3 bids, 538 watchers). ENDS TODAY Wed Dec 9 1:42 PM AZ.
+k10-291 BaT '79 K10: bid $7,000 -> $7,500 (6 bids, 735 watchers). Ends Thu Dec 10 1:20 PM AZ.
+k10-295 BaT '77 K10 Silverado: bid unchanged at $17,000 (12 bids, 789 watchers). Ends Fri Dec 11 11:47 AM AZ.
+k10-312 BaT '71 "K10" modified (No Reserve): bid $9,500 -> $13,500 (11 bids, 724 watchers). Ends Mon Dec 14 12:23 PM AZ.
+k10-226: price $34,000 -> $32,000 (see relists).
+
+== TRACKED, UNCHANGED & LIVE ==
+Curl check of 137 tracked non-FB/auction URLs: 64 loaded (the other 73 are ClassicCars.com/eBay/classic.com/Hemmings, which return 403 to curl). Every page that loaded shows the tracked price. That covers all 28 CCD pages, B&B (k10-72 $31,950, k10-73 $31,600, k10-81 $27,050, k10-102/103 $35,950, k10-104 $47,550, k10-137 $25,950), Bird (k10-126 $39,000, k10-121 $49,000), Fourbie (k10-143 $39,000, k10-144 $33,000, k10-145 $35,000, k10-167 $19,995, k10-182 $16,995, k10-189 $46,500, k10-218 $19,900, k10-298 $48,997, k10-299 $19,995), Sparky's k10-193 $29,900, DMG k10-28 $39,990, Rickie's k10-46 $19,995, and CL k10-234 $30,990, k10-261 $39,995, k10-276 $21,000. PC Classic k10-296 '87 GMC K10 $39,950 is still PENDING. (The word "sold" on CCD/B&B pages is site boilerplate.)
+ClassicCars.com K-10 list (WebFetch): k10-290 $40,110, k10-31 $35,110 (GR's own site $34,900), k10-30 $24,110, k10-06 $27,110, k10-05 $29,999 OBO, k10-283 $35,000 OBO, k10-38 $30,175, k10-282 $31,900, k10-229 $39,997. All unchanged.
+GR: k10-170 '77 K-10 (B6865 K) is $29,900 and its detail page is live. Hagerty: k10-176 '70 K20 $33,995 (Pederson's, live) and k10-177 '72 K20 $39,500 (LISTED).
+Davis (WebFetch; curl gets a bot wall): 86G6999 $39,995, 77C7972 $29,995, 82C2568 $39,995, 80C9569 $47,995, 79C3099C $49,995, 87C0988T $34,800 "4x4 COMING SOON", and 86C7419 $43,995 (k10-314). davis4x4 and davisautosales show the SAME price for every overlapping stock # (85G5814, 86C7419, 86G6999, 77C7972, 84C9792). Coming soon with no price: 86G3704 '86 GMC 4x4, 83C1087T '83 K10 stepside, 78C9442 '78 K10. 80C1952 (k10-249) is still on davis4x4 with no price. 87C0736C (k10-142) is still not on either list.
+
+== WATCH / NOT ADDED ==
+Davis 85G5814 '85 GMC K2500 Squarebody 4x4, blue, 5.7/auto, 10,171 mi (probably not actual on a 5-digit odometer), $29,995 on both sites. It's NEW today, but it's a 3/4-ton and I have no detail URL (the lists render without links, and a search only turned up a different, sold '85 K2500, 85G5014). Phase 2 / browser: open it from davis4x4.com/custom-11 if wanted.
+Davis over cap: 85C8859 '85 C/K 10 $55,000 (seen before), 84G9120C '84 GMC K1500 $69,995, 77C2630C '77 Scottsdale K-20 $57,995, 79C4598C '79 K-3500 $85,000, 79C7587C '79 K-10 $97,500. 84C4192 '84 C-20 "Long Foot" $25,000 is 2WD.
+Barrett-Jackson 2027 Scottsdale, other new K lots:
+  - 305982 '72 K10 Custom, 2026 frame-off, LS EFI (Holley Terminator X) / 4L60E / NP208, 4in lift, TMI interior, Midnight Blue/white. VIN "UTP08331" isn't a GM VIN (state-assigned). Likely over $50k: https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1972-chevrolet-k10-custom-pickup-305982
+  - classic.com shows "Lot 1085: 1979 Chevrolet K10 Custom" (VIN CKL149F445836, automatic, TMU) that isn't in seen/listings. I couldn't find a BJ vehicle URL (docket search is JS; classic.com search has no link). Phase 2 / browser: find it on the BJ docket.
+  - classic.com now shows lot numbers on several K10 lots (e.g., the '72 "Unruly" VIN CKE142Z130488 = Lot 2472), so run days are starting to be assigned. Phase 2 may want to add lot numbers to the tracked BJ entries.
+BaT '72 C20 427 4x4 conversion (bid $6,000, ends Tue Dec 15 11:40 AM AZ), '78 GMC K2500 Sierra Classic ($3,000, ends Fri Dec 11 2:07 PM AZ) and '76 K20 crew cab ($10,500, ends Sat Dec 12 11:38 AM AZ) were all seen before and aren't tracked.
+Streetside '72 K10 4x4 Custom DFW (8679-DFW) is $118,495, "coming soon" and over cap. Vanguard: only the '69 GMC 1500 4x4 at $129,900. Volo's only K10 (V22456, '72 Copper Poly) is marked Sold.
+WWV, other square-body trucks on the list are all seen: '81 K10 $22,900 (k10-13), '80 K20 $26,900 (k10-187), '80 LQ9 4x4 $31,900 (k10-282), '78 454 short bed $34,900 (LCC2112, not confirmed 4x4), '81 "frame-off 4x4 4-spd AZ truck" $17,900 (CTP5483, under range). '86 GMC LS swap $33,900 is still not confirmed 4x4.
+Down South: the known '87 GMC Sierra Classic 4x4 (VIN 1GTEV14K7HJ504429, seen-only, never tracked) is now marked PRICE: SOLD.
+CCD: six older GMC listings (418561, 419041, 419077, 422232, 422754, 423481) weren't in seen. All are RWD, no-4x4-mention, under $10k ('83 K1500 $6,995), or over cap (the '78 $102,500 restomod). None added.
+
+== SITES CHECKED, NOTHING NEW IN SCOPE ==
+BaT (1,151 live lots; the only new GM K-type lots are the '84 K20 above, a '72 K5 4-spd conversion, a K5-based buggy and a '78 C20 Suburban), Hagerty (16 model pages tried, 12 loaded, 125 links; the only unseen active K pickup is the k10-226 copy, the rest are 2WD/Blazers/Jimmys or ENDED), ClassicCars.com (K-10, K-20, GMC K1500 and GMC Sierra 1967-87, newest-first; the newest IDs, CC-2135722 '82 Sierra 3500 flatbed auction and CC-2135859 '79 C10, are out of scope), Craigslist (28 areas x 11 queries, $15-55k, plus a slow retry of 81 rate-limited searches; new pre-'88 GM hits are all 2WD: '86 C10 Tucson $16,500, '67 C10 454 Denver $23,495, '71 C-10 flatbed ABQ $15,950), Classic Car Deals (Chevrolet + GMC, 4 pages each, 163 listings), Fourbie (55 pages, 1,658 links; 7 new links; the pre-'88 GM ones are a 2WD '87 R20 and a case-changed slug of tracked k10-189, still $46,500), Down South, Sparky's (no trucks besides k10-193), Duc (all K trucks marked Sold!; new '87 R20 Suburban is out of scope), B&B (pages 1-7, 35 Chevy/GMC), Bird, PC Classic (only other truck is a 2WD C10, VIN C1445N119902, marked PENDING), GR (WebFetch list, partial: 95 cards), Davis (both sites), Worldwide Vintage (full list), Vanguard, Volo, Streetside (K10 filter page 1 + "coming soon"), Canyon State via classic.com (19 for sale, no trucks), Barrett-Jackson (via classic.com BJ 2027 page with a k10 query + BJ vehicle pages), Gateway (only through ClassicCars.com searches).
+
+== UNCHECKED / NEEDS BROWSER ==
+eBay k10-311 (item page timed out twice in WebFetch, curl 403; end time and status unknown, ~Fri Dec 11 per the Dec 7 pass), Unique Classic Cars (/inventory returns 404 in WebFetch, the homepage timed out, curl 403), Gateway incl. Scottsdale (the filtered list in WebFetch ignores the search; curl 403; covered only through ClassicCars.com), Fast Lane (WebFetch list shows only the first ~40 cars, all pre-1965 and no trucks; the rest of the list is unchecked), Barrett-Jackson docket search (JS; the '79 K10 Lot 1085 needs a URL), Davis 85G5814 detail URL and window stickers, classic.com /veh pages (curl 403), Hemmings and Mecum (not run this morning), Facebook (browser pass).
+
+== SEEN-LIST URLS TO ADD (phase 2) ==
+# new finds
+https://www.ebay.com/itm/920229173542
+https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305985
+https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305608
+https://bringatrailer.com/listing/1984-chevrolet-k20-pickup-12/
+# opened, over cap / watch
+https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1972-chevrolet-k10-custom-pickup-305982
+# alternate URL of tracked k10-226 (same truck)
+https://www.hagerty.com/marketplace/classified/1973-GMC-Sierra-1500/9965bb94-c64d-43c2-b38f-4cac149d6ca9
+# opened, out of scope
+https://www.classiccardeals.com/Listing/418561/1979-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/419041/1971-GMC-Sierra-2500-HD.aspx
+https://www.classiccardeals.com/Listing/419077/1985-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/422232/1983-GMC-CK-1500-Series-K1500-4WD.aspx
+https://www.classiccardeals.com/Listing/422754/1984-GMC-Sierra-Pickup.aspx
+https://www.classiccardeals.com/Listing/423481/1978-GMC-Sierra-Pickup.aspx

@@ -1,0 +1,490 @@
+NEW   mohave | 2019 GMC Sierra Elevation | $29,999 | https://www.craigslist.org/view/d/lake-havasu-city-2019-gmc-sierra/8EEVshPh3FX76D13x49foe
+KNOWN lasvegas | 1978 Chevrolet C/K 10 classic | $50,108 | https://www.craigslist.org/view/d/roseville-1978-chevrolet-k-10-classic/Kv_DRNHl8RGeraWEXRA9ZQ
+NEW   lasvegas | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/xyt5kLcgcxaG943gu7Yr89
+NEW   lasvegas | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/bmaDEV9LQoYWnuSbUMbTMm
+NEW   lasvegas | 2015 Ford E450 Super Duty Cutaway Cutaway Van 2D | $49,999 | https://www.craigslist.org/view/d/las-vegas-2015-ford-e450-super-duty/dhOPYBnt8RGKKPQ4xGC6qg
+NEW   lasvegas | 2013 FORD F550 XLT 20' 3 TON STUDIO GRIP BOX TRUCK 119K MILES LIFTGATE | $29,500 | https://www.craigslist.org/view/d/las-vegas-2013-ford-f550-xlt-20-ton/ghJQX6Hu3fQR4nD2L3vzk7
+NEW   lasvegas | 2019 FORD F550 XLT 20' 3 TON STUDIO GRIP BOX TRUCK 59K MILES LIFTGATE | $49,500 | https://www.craigslist.org/view/d/las-vegas-2019-ford-f550-xlt-20-ton/criE1RQJXewP1RUg7ELWF8
+NEW   lasvegas | 2018 FORD F550 XLT 20' 3 TON STUDIO GRIP BOX TRUCK 58K MILES LIFTGATE | $45,000 | https://www.craigslist.org/view/d/las-vegas-2018-ford-f550-xlt-20-ton/xrHwWFA79kYtDAZVrJEg1y
+NEW   lasvegas | 2021 Chevrolet Silverado 1500 Double Cab - Financing Available! | $19,494 | https://www.craigslist.org/view/d/las-vegas-2021-chevrolet-silverado-1500/jvnrOsnz8RG4APYlyj0HzQ
+NEW   lasvegas | 2021 Chevrolet Silverado 1500 Crew Cab - Financing Available! | $29,494 | https://www.craigslist.org/view/d/las-vegas-2021-chevrolet-silverado-1500/YkOsb7zy8RGxOMbNgUcVkQ
+NEW   lasvegas | Chevrolet Silverado 1500 Double Cab - BAD CREDIT BANKRUPTCY REPO SSI R | $27,498 | https://www.craigslist.org/view/d/las-vegas-chevrolet-silverado-1500/EHCdhtrx8RGdrL44JCS_aA
+NEW   lasvegas | Chevrolet Silverado 1500 Crew Cab - BAD CREDIT BANKRUPTCY REPO SSI RET | $25,494 | https://www.craigslist.org/view/d/las-vegas-chevrolet-silverado-1500-crew/NplbBKDx8RGuTtaD5UxYuA
+NEW   lasvegas | Chevrolet Silverado 2500 HD Crew Cab - BAD CREDIT BANKRUPTCY REPO SSI | $51,494 | https://www.craigslist.org/view/d/las-vegas-chevrolet-silverado-2500-hd/WJ2nDSrx8RGQc_FQYVdE6w
+NEW   lasvegas | 2024 Chevy colorado Trail Boss | $37,500 | https://www.craigslist.org/view/d/las-vegas-2024-chevy-colorado-trail-boss/c39Az8gTTADuN6W6NrB4Ft
+NEW   lasvegas | Chevrolet Silverado 2500 HD Crew Cab - BAD CREDIT BANKRUPTCY REPO SSI | $25,494 | https://www.craigslist.org/view/d/las-vegas-chevrolet-silverado-2500-hd/Ei57Qtjq8RGIMKgr8KV5hA
+NEW   lasvegas | 2025 *Chevrolet* *Silverado* *2500HD* *Custom* GAS 4X4 TRADE FINANCE | $50,402 | https://www.craigslist.org/view/d/bullhead-city-2025-chevrolet-silverado/zrq8D-zo8RGt98BIJAdcVg
+NEW   lasvegas | 2019 Chevrolet Silverado 1500 Crew Cab - Financing Available! | $25,494 | https://www.craigslist.org/view/d/las-vegas-2019-chevrolet-silverado-1500/ejB_foXo8RG1Ys6qLjSl6A
+NEW   lasvegas | 2020 Chevrolet Silverado 1500 Crew Cab - Financing Available! | $22,494 | https://www.craigslist.org/view/d/las-vegas-2020-chevrolet-silverado-1500/oOTODAXj8RGVm_48Mr2mLg
+NEW   lasvegas | 2021 Chevrolet Chevy Silverado 1500 Crew Cab RST Pickup 4D 5 3/4 ft | $28,499 | https://www.craigslist.org/view/d/las-vegas-2021-chevrolet-chevy/ulY3BiLi8RGTqZav6PF5Hw
+NEW   lasvegas | 2013 Chevrolet Silverado 1500 Crew Cab - Financing Available! | $19,498 | https://www.craigslist.org/view/d/las-vegas-2013-chevrolet-silverado-1500/rLP5pgHi8RGYHYoNUgXJrQ
+NEW   lasvegas | 2023 ISUZU NQR NPR HD CHEVROLET 4500 XD COE 14 FT MOVING BOX TRUCK | $35,000 | https://www.craigslist.org/view/d/las-vegas-2023-isuzu-nqr-npr-hd/k57h5zETdD3ndBANVuT3zi
+NEW   lasvegas | 2020 Nissan Pathfinder - Clean Title - Warranty Included | $16,400 | https://www.craigslist.org/view/d/las-vegas-2020-nissan-pathfinder-clean/PEOX8LPx8RGMy5Dvi01n0w
+NEW   lasvegas | 2019 Nissan Rogue Sport - Clean Title - Warranty Included | $17,400 | https://www.craigslist.org/view/d/las-vegas-2019-nissan-rogue-sport-clean/JOY3cR3w8RGfbbowVM2QcQ
+NEW   lasvegas | 2017 RAM 1500 CREW CAB LARAMIE PICKUP 4D 5 1/2 FT | $16,995 | https://www.craigslist.org/view/d/las-vegas-2017-ram-1500-crew-cab/7jVMy1vEoUu9s9VgHg2oLi
+NEW   lasvegas | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/ksvddbff8RGeYZxxpw3jDQ
+NEW   lasvegas | 2018 Chevrolet Silverado 2500 4x4 4WD LTZ DIESEL TRUCK  CHEVY SILVERADO 2500 DIE | $37,788 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/Ol5SHbbf8RGQufCkEjJriQ
+NEW   lasvegas | 2022 Chevrolet Chevy Silverado 1500 Double Cab Work Truck Pickup 4D 6 1/2 ft | $22,999 | https://www.craigslist.org/view/d/las-vegas-2022-chevrolet-chevy/hhtOFq7f8RGl_6s4PUfaTA
+NEW   lasvegas | 2016 Chevrolet Silverado 2500 4x4 4WD LIFTED DIESEL TRUCK  18 RIM CHEVY SILVERAD | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-chevrolet-silverado-x4/AEOJVJPf8RG2WfLHbV1Tuw
+NEW   lasvegas | 2018 Chevrolet Silverado 2500 4x4 4WD  TRUCK LOW MI BACK UP CAM CHEVY SILVERADO  | $29,299 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/ikk_Vozf8RGgZ5OW6g1M_A
+NEW   lasvegas | 2022 RAM 1500 CLASSIC CREW CAB SLT PICKUP 4D 5 1/2 FT | $15,498 | https://www.craigslist.org/view/d/las-vegas-2022-ram-1500-classic-crew/nMs5g6ppdS6cYTVfhToYQ3
+NEW   lasvegas | 2021 CHEVROLET SILVERADO 1500 CREW CAB CUSTOM PICKUP 4D 5 3/4 FT | $19,995 | https://www.craigslist.org/view/d/las-vegas-2021-chevrolet-silverado-1500/amHmH54o5ykpHzwXgMMS5r
+KNOWN albuquerque | 1985 CHEVROLET CHEVY SILVERADO C/K 10 4X4 | $39,995 | https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/_IKjN8Dn8RGf_Ni9VEPkTg
+NEW   albuquerque | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/albuquerque-2002-ford-f250-4x4-v10-6spd/4FX9LHbv8RGVbsfdlm0Jag
+NEW   albuquerque | 2006 FORD F450 SUPER DUTY 6.8 V10 WALK IN UTILITY BED DUALLY 4X4 | $19,999 | https://www.craigslist.org/view/d/albuquerque-2006-ford-f450-super-duty/hwNrrzk4cbE2AaZ1yryBQW
+NEW   albuquerque | 2002 FORD F-250 F250 F 250 LARIAT 4X4 ZF6 MANUAL 6.8L V10 | $33,995 | https://www.craigslist.org/view/d/houston-2002-ford-250-f250-250-lariat/2uVdecTn8RGtxK9uPsxj2w
+NEW   albuquerque | 2000 FORD F-350 F 350 F350 LARIAT 4X4 MANUAL V10 | $35,995 | https://www.craigslist.org/view/d/houston-2000-ford-350-350-f350-lariat/Kpe2W8Tn8RGDG7sp6Ffo3w
+NEW   albuquerque | 2011 Ford F-550 Super Duty Flatbed Gas | $25,995 | https://www.craigslist.org/view/d/albuquerque-2011-ford-550-super-duty/nJa1Kg74VbH6WrKgcZ5ioz
+NEW   albuquerque | 2009 Ford F-550 Super Duty Flatbed Low Miles | $26,995 | https://www.craigslist.org/view/d/albuquerque-2009-ford-550-super-duty/8eiiJUAMZSbzoE2eutjbdB
+NEW   albuquerque | 2012 Ford F-550 XL, Flatbed Gas | $22,995 | https://www.craigslist.org/view/d/albuquerque-2012-ford-550-xl-flatbed-gas/oJUJmpX2q9a7b4VkW8ESnZ
+NEW   albuquerque | 2021 GMC SIERRA K1500 CREW CAB AT4 CARBON PRO DIESEL 4WD 60K MILES | $37,900 | https://www.craigslist.org/view/d/noble-2021-gmc-sierra-k1500-crew-cab/sE7uTaHKJJXbe6gniz3XF4
+NEW   albuquerque | 2016 Chevrolet Silverado 1500 LTZ | $27,900 | https://www.craigslist.org/view/d/albuquerque-2016-chevrolet-silverado/plK0F5Xu8RG3UqtxboOvzQ
+NEW   albuquerque | 2019 Chevrolet Chevy Silverado 1500 LTZ | $25,440 | https://www.craigslist.org/view/d/los-lunas-2019-chevrolet-chevy/lrX3bQ3z8RG2qLQItXk2kw
+NEW   albuquerque | 2015 CHEVROLET SILVERADO 3500HD 6.0 V8 REG CAB 4X4 UTILITY BED | $23,999 | https://www.craigslist.org/view/d/albuquerque-2015-chevrolet-silverado/rcv2Ynk4uvjVdtsXnJqpHe
+NEW   albuquerque | 2021 CHEVROLET CHEVY SILVERADO 1500 HIGH COUNTRY 4X4 ~ UNIQUE TRUCKS  | $40,995 | https://www.craigslist.org/view/d/scottsdale-2021-chevrolet-chevy/eIXkn9Xw8RGZnNsMZPeDNw
+NEW   albuquerque | 2024 CHEVROLET CHEVY SILVERADO 1500 TRAILBOSS LT 4X4 CREW ~ UNIQUE T  | $41,995 | https://www.craigslist.org/view/d/scottsdale-2024-chevrolet-chevy/ciX-S9Xw8RG9oMXEWekEIQ
+NEW   albuquerque | 2022 CHEVROLET COLORADO ZR2 4WD | $28,725 | https://www.craigslist.org/view/d/albuquerque-2022-chevrolet-colorado-zr2/62Q1GmYNLAGyDY84bhf33m
+NEW   albuquerque | 2019 Chevy 2500 X-Cab, 4X4 | $28,995 | https://www.craigslist.org/view/d/albuquerque-2019-chevy-2500-cab-4x4/t1PnxuiyDN5ntKG1L3GEkc
+NEW   albuquerque | 🚨 2019 Chevrolet Silverado 1500 LT Trail Boss 🚨 PIM0528 | $25,750 | https://www.craigslist.org/view/d/albuquerque-chevrolet-silverado-1500-lt/iipRCo4AnaARdcpwkNLk4V
+NEW   albuquerque | 🚨 2019 Chevrolet Silverado 2500HD 🚨PIM0327 | $28,997 | https://www.craigslist.org/view/d/albuquerque-chevrolet-silverado-2500hd/d4UjdPAJ3ofHZ7v1aKNknF
+NEW   albuquerque | 🚨  2020 Chevrolet Silverado 3500 Crew Cab Flatbed 4x4 Dies 🚨 PIM0485 | $41,997 | https://www.craigslist.org/view/d/albuquerque-chevrolet-silverado-3500/k2vdSNr2fNcQuu5qa1iYnS
+NEW   albuquerque | 2017 Chevrolet Colorado 4X4 2.8L Duramax Diesel 146K miles | $18,500 | https://www.craigslist.org/view/d/albuquerque-2017-chevrolet-colorado-4x4/emZCcGBZ2oh1kn1zTubWDo
+NEW   albuquerque | 2024 CHEVROLET SILVERADO 3500 HD 6.6 DURAMAX DIESEL FLAT BED DUALLY | $47,999 | https://www.craigslist.org/view/d/albuquerque-2024-chevrolet-silverado/28oHeKd5ajEm1EXxAk3v7i
+NEW   albuquerque | 2007 Chevy 3500 LBZ | $18,500 | https://www.craigslist.org/view/d/corrales-2007-chevy-3500-lbz/7WURww8UzcsXCVTQcSAqnj
+NEW   albuquerque | 2019 GMC SIERRA 2500HD DENALI CREW 4X4 LIFTED DURAMAX ~ UNIQUE TRUCK  | $45,995 | https://www.craigslist.org/view/d/scottsdale-2019-gmc-sierra-2500hd/XP0xWBzu8RG2BdyodDhQ5Q
+NEW   albuquerque | 2021 GMC SIERRA 2500HD DENALI CREW 4X4 LIFTED ~ UNIQUE TRUCKS  | $52,395 | https://www.craigslist.org/view/d/scottsdale-2021-gmc-sierra-2500hd/CApRQBvu8RGa5-3lvnbRqw
+NEW   albuquerque | 2023 FORD F-350 F350 F 350 SUPERDUTY XLT REGULAR CAB 4X4 ~ UNIQUE TR  | $48,795 | https://www.craigslist.org/view/d/scottsdale-2023-ford-350-f350-350/VmY54xfu8RGIu-UCKl6ulw
+NEW   albuquerque | 2025 FORD F-150 F150 F 150 XL SINGLE CAB 4X4 LIFTED ~ UNIQUE TRUCKS  | $54,995 | https://www.craigslist.org/view/d/scottsdale-2025-ford-150-f150-150-xl/QqcWRBbu8RGDZpssxC_2nQ
+NEW   albuquerque | 2025 FORD F-150 F150 F 150 SINGLECAB 4X4 XL ~ UNIQUE TRUCKS  | $53,995 | https://www.craigslist.org/view/d/scottsdale-2025-ford-150-f150-150/TNTXKBbu8RG4muVriuTy_w
+NEW   albuquerque | 2019 DODGE RAM 2500 LIMITED CREW 4X4 LIFTED ~ UNIQUE TRUCKS  | $50,995 | https://www.craigslist.org/view/d/scottsdale-2019-dodge-ram-2500-limited/omPOARbu8RGGea1rLG3RZg
+NEW   albuquerque | 2021 DODGE RAM 2500 TRADESMAN 4X4 LIFTED ~ UNIQUE TRUCKS  | $40,995 | https://www.craigslist.org/view/d/scottsdale-2021-dodge-ram-2500/oDknBxbu8RGGv5fQjd8V3Q
+NEW   albuquerque | 2024 CHEVROLET CHEVY SILVERADO 2500HD CUSTOM 6.6L LIFTED ~ UNIQUE TR  | $49,995 | https://www.craigslist.org/view/d/scottsdale-2024-chevrolet-chevy/-EMMyxTu8RG_0uHroXk1Zw
+NEW   albuquerque | 2018 CHEVROLET CHEVY SILVERADO 1500 LT Z71 LIFTED ~ UNIQUE TRUCKS  | $31,995 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-chevy/otsgYhPu8RG7HOQJIFa67Q
+NEW   albuquerque | 2017 CHEVROLET CHEVY SILVERADO 2500HD LTZ CREW 4X4 ~ UNIQUE TRUCKS  | $47,995 | https://www.craigslist.org/view/d/scottsdale-2017-chevrolet-chevy/1LORNxPu8RG_0uHroXk1Zw
+NEW   albuquerque | 2018 DODGE RAM 2500 LARAMIE CREW 4X4 LIFTED ~ UNIQUE TRUCKS  | $48,995 | https://www.craigslist.org/view/d/scottsdale-2018-dodge-ram-2500-laramie/7tUaCxHu8RGbMqEZyAhaDw
+NEW   albuquerque | 2020 CHEVROLET CHEVY SILVERADO 1500 CUSTOM TRAILBOSS 4X4 ~ UNIQUE TR  | $32,995 | https://www.craigslist.org/view/d/scottsdale-2020-chevrolet-chevy/nmqg_xDu8RG6r_9oj-jJjQ
+NEW   albuquerque | 2020 DODGE RAM 2500 LARAMIE CREW 4X4 LIFTED ~ UNIQUE TRUCKS  | $49,995 | https://www.craigslist.org/view/d/scottsdale-2020-dodge-ram-2500-laramie/Ah1F9BDu8RGa5-3lvnbRqw
+NEW   albuquerque | 2023 CHEVROLET COLORADO ZR2 4WD | $31,996 | https://www.craigslist.org/view/d/albuquerque-2023-chevrolet-colorado-zr2/4voku7e7SESaDSCN1WX9EJ
+NEW   albuquerque | 1971 Chevrolet C-10 CST  flatbed  | $15,950 | https://www.craigslist.org/view/d/albuquerque-1971-chevrolet-10-cst/WK33etns8RGfQ-fhn_UPOQ
+NEW   albuquerque | 2006 Chevrolet Chevy SILVERADO 2500HD LT3 4X4 6.6L LBZ DURAMAX DIESEL | $39,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/aMZb6MDn8RGN0IIDXfSjyA
+NEW   albuquerque | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT3 4X4 6.6L DURAMAX DIESEL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/2rBBsMDn8RGAitXlGyOVLQ
+NEW   albuquerque | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT 4X4 6.6L DURAMAX DIESEL | $43,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/8O9uq8Dn8RGmqMnH5my6Fw
+NEW   albuquerque | 2005 CHEVROLET CHEVY AVALANCHE 2500 LT3 4X4 LIMITED EDITION V8 | $42,995 | https://www.craigslist.org/view/d/houston-2005-chevrolet-chevy-avalanche/4PX8i8Dn8RGTZriCRnn2ew
+NEW   albuquerque | 2004 CHEVROLET CHEVY SILVERADO 2500HD LT4 4X4 6.6L LLY DURAMAX DIESEL | $32,995 | https://www.craigslist.org/view/d/houston-2004-chevrolet-chevy-silverado/TJt4VMDn8RG5uYgsVIi4Zg
+NEW   albuquerque | 2006 CHEVROLET CHEVY 3500 LT3 4X4 6.6L LBZ DURAMAX DIESEL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-3500-lt3/sLG7PMDn8RGvTqQp7P1vDA
+NEW   albuquerque | 2006 CHEVROLET CHEVY SILVERADO 3500HD LT3 4X4 LBZ DURAMAX DIESEL  DUAL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/ABt9dsDn8RGjU-GqwTvYZw
+NEW   albuquerque | 2004 CHEVROLET CHEVY SILVERADO 2500HD LT3 4X4 LBZ DURAMAX DIESEL | $36,995 | https://www.craigslist.org/view/d/houston-2004-chevrolet-chevy-silverado/vLH7_7_n8RGJaYI1whX1TQ
+NEW   albuquerque | 2007 CHEVROLET CHEVY SILVERADO 2500HD LT 4X4 LBZ DURAMAX DIESEL | $38,995 | https://www.craigslist.org/view/d/houston-2007-chevrolet-chevy-silverado/SiLOH8Dn8RGd2Nxp0RUzJA
+NEW   albuquerque | RAM 2500 Tradesman Edition 4X4 8ft. bed 6.4L Hemi CARFAX | $16,900 | https://www.craigslist.org/view/d/albuquerque-ram-2500-tradesman-edition/czkDE237qiusADkuui5SQe
+NEW   albuquerque | 2023 JEEP GLADIATOR RUBICON 4X4 LIFTED ~ UNIQUE TRUCKS  | $40,995 | https://www.craigslist.org/view/d/scottsdale-2023-jeep-gladiator-rubicon/EGxXEJHn8RGN_Yq6Lb8-qw
+NEW   albuquerque | 2021 Chevy Colorado, Xcab, 4WD | $18,995 | https://www.craigslist.org/view/d/albuquerque-2021-chevy-colorado-xcab-4wd/wdcy3fGnTYu8s9cxj3A7a2
+NEW   albuquerque | 2019 Chevy Silverado Trail Boss 4x4, 47k | $28,500 | https://www.craigslist.org/view/d/albuquerque-2019-chevy-silverado-trail/bVAhxLLgxNvFj5VGcEfdpx
+NEW   albuquerque | 2004 Chevrolet Silverado 2500HD Duramax Diesel | $18,495 | https://www.craigslist.org/view/d/albuquerque-2004-chevrolet-silverado/fUW87cBdEHaRXndc6y7Tnv
+NEW   albuquerque | 2025 GMC SIERRA 1500 DENALI 4X4 CREW ~ UNIQUE TRUCKS  | $53,995 | https://www.craigslist.org/view/d/scottsdale-2025-gmc-sierra-1500-denali/JO1cRqrk8RGNT5wpY3Samw
+NEW   albuquerque | 2019 FORD F-350 F350 F 350 SUPERDUTY LARIAT CREW 4X4 ~ UNIQUE TRUCKS  | $45,995 | https://www.craigslist.org/view/d/scottsdale-2019-ford-350-f350-350/xlYMNqrk8RG82qCNCEHOTg
+NEW   albuquerque | 2022 DODGE RAM 2500 LARAMIE CREW 4X4 ~ UNIQUE TRUCKS  | $51,995 | https://www.craigslist.org/view/d/scottsdale-2022-dodge-ram-2500-laramie/CtaYtqfk8RG_64-s56EaSw
+NEW   albuquerque | 2024 TOYOTA TUNDRA PLATINUM CREWMAX 4X4 ~ UNIQUE TRUCKS  | $51,395 | https://www.craigslist.org/view/d/scottsdale-2024-toyota-tundra-platinum/2tzBiqbk8RGs38BLz_vnDA
+NEW   albuquerque | 2021 TOYOTA TUNDRA TRD PRO CREWMAX 4X4 5.7 LITER V8 ~ UNIQUE TRUCKS  | $54,395 | https://www.craigslist.org/view/d/scottsdale-2021-toyota-tundra-trd-pro/EhfmuKXk8RG8RcmEAa6KCA
+NEW   albuquerque | 2018 DODGE RAM 3500 LARAMIE CREW 4X4 DRW ~ UNIQUE TRUCKS  | $49,795 | https://www.craigslist.org/view/d/scottsdale-2018-dodge-ram-3500-laramie/cK71JqHk8RGIAOrhJGEyOw
+NEW   albuquerque | 2011 Chevrolet Silverado 2500 LT    | $24,950 | https://www.craigslist.org/view/d/albuquerque-2011-chevrolet-silverado/_ofTqA7i8RGy_6HZpB4QRw
+NEW   albuquerque | 2011 Chevrolet Silverado 3500hd Duramax crew 4x4 LTZ LOW MILES!! | $24,950 | https://www.craigslist.org/view/d/albuquerque-2011-chevrolet-silverado/9nkUqkSsfLAasqdYEbmszQ
+NEW   albuquerque | 2021 Chevrolet Chevy Silverado 1500 LT | $30,440 | https://www.craigslist.org/view/d/los-lunas-2021-chevrolet-chevy/_j0MNTHg8RG9MbMjm5ypqA
+NEW   albuquerque | 2011 RAM 2500 6.7L 0-RUST G56 6-SPEED 88K 4X4 2012 2010 2009 2013 2014 | $49,997 | https://www.craigslist.org/view/d/albuquerque-2011-ram-0-rust-g56-speed/oBMdSXbv8RGr4eMYLwCrhA
+KNOWN albuquerque | 🚨 1977 Chevrolet C-10 🚨 PIM0362A | $35,000 | https://www.craigslist.org/view/d/albuquerque-chevrolet-10-pim0362a/jsvVpmn3Zq7T1FNWn7cbup
+NEW   albuquerque | 2016 Chevrolet Silverado 3500 4x4 4WD LTZ LONG BED DIESEL TRUCK  CHEVY SILVERADO | $36,299 | https://www.craigslist.org/view/d/scottsdale-2016-chevrolet-silverado-x4/6GwJjrjf8RGe9pVH8EjEog
+NEW   albuquerque | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/vJjS5Kzf8RGGptkhr8lIiA
+NEW   albuquerque | 2018 Chevrolet Silverado 2500 4x4 4WD LTZ DIESEL TRUCK  CHEVY SILVERADO 2500 DIE | $37,788 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/8sQEFqbf8RG7hoPe7x2KXw
+NEW   albuquerque | 2018 Chevrolet Silverado 2500 4x4 4WD  TRUCK LOW MI BACK UP CAM CHEVY SILVERADO  | $29,299 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/OF1JW6Lf8RGoh_EBRo_8fg
+NEW   albuquerque | 2016 Chevrolet Silverado 2500 4x4 4WD LIFTED DIESEL TRUCK  18 RIM CHEVY SILVERAD | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-chevrolet-silverado-x4/5vZs_pPf8RG26_kyFzdx9A
+NEW   albuquerque | 2025 GMC CANYON ELEVATION CREW ~ UNIQUE TRUCKS  | $33,495 | https://www.craigslist.org/view/d/scottsdale-2025-gmc-canyon-elevation/RsrSAhru8RG_0uHroXk1Zw
+NEW   albuquerque | 2026 CHEVROLET CHEVY SILVERADO 1500 RST CREW ~ UNIQUE TRUCKS  | $40,995 | https://www.craigslist.org/view/d/scottsdale-2026-chevrolet-chevy/Ps0pBRHu8RGs4MtdwN3dvA
+NEW   albuquerque | 2019 Chevrolet Silverado 1500 RST | $35,900 | https://www.craigslist.org/view/d/albuquerque-2019-chevrolet-silverado/REAvrLTt8RGEQMTIGbyW5g
+NEW   albuquerque | 2015 FORD F-250 F250 F 250 SUPERDUTY LARIAT EXT. CAB 4X4 ~ UNIQUE TR  | $39,995 | https://www.craigslist.org/view/d/scottsdale-2015-ford-250-f250-250/qgycqWje8RGeZOt6jCRRUQ
+NEW   albuquerque | 2020 FORD F-350 F350 F 350 SUPERDUTY LARIAT 4X4 LIFTED ~ UNIQUE TRUC  | $51,495 | https://www.craigslist.org/view/d/scottsdale-2020-ford-350-f350-350/2g0yk2fe8RGpwuLz02BfxA
+NEW   albuquerque | 2020 FORD F-250 F250 F 250 SUPERDUTY LARIAT TREMOR 4X4 CREW ~ UNIQUE  | $53,995 | https://www.craigslist.org/view/d/scottsdale-2020-ford-250-f250-250/_n-_82Xe8RGw7fVhhgE2Qg
+NEW   albuquerque | 2023 DODGE RAM 2500 BIG HORN CREW 4X4 DIESEL ~ UNIQUE TRUCKS  | $46,995 | https://www.craigslist.org/view/d/scottsdale-2023-dodge-ram-2500-big-horn/tNfIJGTe8RGvtNqPbnJWog
+NEW   albuquerque | 2022 Chevy Silverado 2500HD | $33,000 | https://www.craigslist.org/view/d/albuquerque-2022-chevy-silverado-2500hd/k88qMwTZubB1iNMxCguLzf
+NEW   albuquerque | 2015 ESCALADE 4WD PREMIUM | $19,850 | https://www.craigslist.org/view/d/albuquerque-2015-escalade-4wd-premium/tz8xA1h5QRmZgBXWVDL2M8
+NEW   albuquerque | 2018 Chevrolet Colorado ZR2 | $25,900 | https://www.craigslist.org/view/d/albuquerque-2018-chevrolet-colorado-zr2/WAMshn3q8RGD-4-zlboVzg
+NEW   albuquerque | $263/mo - 2019 Mercedes-Benz GLC 300 AMG Sport Pkg WE FINANCE ALL CRED | $16,995 | https://www.craigslist.org/view/d/scottsdale-263-mo-mercedes-benz-glc-300/hpAKFg_p8RGzzL1f6FSkkw
+NEW   albuquerque | $255/mo - 2020 Acura ILX w/Technology/A-SPEC Pkg WE FINANCE ALL CREDIT | $17,455 | https://www.craigslist.org/view/d/scottsdale-255-mo-acura-ilx-technology/mjHGW_7o8RGCCOY4psz5pw
+NEW   albuquerque | - 2017 Lexus RC Turbo F Sport  WE FINANCE ALL CREDIT! DRIVE TODAY! | $17,495 | https://www.craigslist.org/view/d/scottsdale-lexus-rc-turbo-sport-we/DqGYk-3o8RG9arfxDQkt9Q
+NEW   albuquerque | $365/mo - 2018 Land Rover Range Rover HSE WE FINANCE ALL CREDIT! DRIVE | $19,995 | https://www.craigslist.org/view/d/scottsdale-365-mo-land-rover-range/flNa6UXo8RGpLfUBMMLGDg
+NEW   albuquerque | $350/mo - 2019 BMW X4 X 4 X-4 M40i M 40 i M-40-i W/ Red Interior WE FI | $21,495 | https://www.craigslist.org/view/d/scottsdale-350-mo-bmw-x4-4-4-m40i-40-m/6up5LDXo8RG1v4vxbJ8MaA
+NEW   albuquerque | 2017 Chevrolet Chevy Suburban LT | $22,440 | https://www.craigslist.org/view/d/los-lunas-2017-chevrolet-chevy-suburban/FpnJAg3o8RGwe-0NUcpVVA
+NEW   albuquerque | 2005 CHEVROLET CHEVY SILVERADO 2500 HD LT3 6.6L LLY DURAMAX | $25,995 | https://www.craigslist.org/view/d/houston-2005-chevrolet-chevy-silverado/xtEQz8Dn8RG9NunUw6SDpQ
+NEW   albuquerque | 2007 CHEVROLET CHEVY SILVERADO 3500 LT3 6.6L LBZ DURAMAX DIESEL | $49,995 | https://www.craigslist.org/view/d/houston-2007-chevrolet-chevy-silverado/WAkty8Dn8RG-MeMBh5jV5Q
+NEW   albuquerque | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT3 DURAMAX DIESEL SHORT BED | $41,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/pPbBk8Dn8RG4duPsYd8oDA
+NEW   albuquerque | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT LBZ DURAMAX DIESEL 1-OWNER CA | $37,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/djRdcMDn8RGElN2LdAAxdw
+NEW   albuquerque | 2021 CHEVROLET TAHOE RST DURAMAX DIESEL | $37,995 | https://www.craigslist.org/view/d/houston-2021-chevrolet-tahoe-rst/xpaGWMDn8RGZJraPxiIiqg
+NEW   albuquerque | $365/mo - 2017 MERCEDES BENZ METRIS EXECUTIVE VAN LIMO EXPLORER CONVER | $23,495 | https://www.craigslist.org/view/d/scottsdale-365-mo-mercedes-benz-metris/vuaFhY3n8RGwofT1rW_eHQ
+NEW   albuquerque | 2018 LAND ROVER RANGE ROVER SV AUTOBIOGRAPHY $182K MSRP ~ RED LEATHER! | $38,495 | https://www.craigslist.org/view/d/scottsdale-2018-land-rover-range-rover/ZFhtv3zn8RGb4c5T0ysxjQ
+NEW   albuquerque | 2012 Chevrolet Silverado 1500 LT | $16,900 | https://www.craigslist.org/view/d/albuquerque-2012-chevrolet-silverado/KJSx_GTn8RGzJelHlsIQtw
+NEW   albuquerque | $277/mo - 2016 BMW 340i 340 i 340-i  WE FINANCE ALL CREDIT! DRIVE TODA | $18,995 | https://www.craigslist.org/view/d/scottsdale-277-mo-bmw-340i-340-340-we/0HllPVvn8RGmycN3Gtvscw
+NEW   albuquerque | $321/mo - 2017 Mercedes-Benz C 300 AMG pkg WE FINANCE ALL CREDIT! DRIV | $19,995 | https://www.craigslist.org/view/d/scottsdale-321-mo-mercedes-benz-300-amg/BoFHL_vl8RGAFuso0wd-Gg
+NEW   albuquerque | $584/mo - 2013 BMW M5 M 5 M-5 ~ 6 SPEED WE FINANCE ALL CREDIT! DRIVE T | $38,495 | https://www.craigslist.org/view/d/scottsdale-584-mo-bmw-m5-5-5-speed-we/QAnZihDl8RGhR7rJf3Kp3Q
+NEW   albuquerque | $328/mo - 2015 Jaguar FTYPE F TYPE F-TYPE V6 WE FINANCE ALL CREDIT! DR | $19,995 | https://www.craigslist.org/view/d/scottsdale-328-mo-jaguar-ftype-type/rpy112jk8RG404LcmLS97A
+NEW   albuquerque | $270/mo - 2016 Lexus IS 200t 200 t 200-t F Sport WE FINANCE ALL CREDIT | $18,475 | https://www.craigslist.org/view/d/scottsdale-270-mo-lexus-is-200t-200-200/6JUCGFjk8RGA7_hBcBqE9w
+NEW   albuquerque | 2024 Chevrolet Silverado 1500 Crew Cab RST | $19,500 | https://www.craigslist.org/view/d/saint-paul-2024-chevrolet-silverado/YpmpnRfk8RGpiqZ1b2YOTw
+NEW   albuquerque | $365/mo - 2016 Mercedes-Benz SL 400  WE FINANCE ALL CREDIT! DRIVE TODA | $22,495 | https://www.craigslist.org/view/d/scottsdale-365-mo-mercedes-benz-sl-400/soL7qJ_j8RG4P_Qny0CDdA
+NEW   albuquerque | $270/mo - 2019 BMW 330i 330 i 330-i  WE FINANCE ALL CREDIT! DRIVE TODA | $16,995 | https://www.craigslist.org/view/d/scottsdale-270-mo-bmw-330i-330-330-we/Now-7o7j8RGideB4DcK_QA
+NEW   albuquerque | $350/mo - 2017 Tesla Model S 75 WE FINANCE ALL CREDIT! DRIVE TODAY! | $19,995 | https://www.craigslist.org/view/d/scottsdale-350-mo-tesla-model-75-we/Sl4vRn7j8RGzT7yaKm-j8g
+NEW   albuquerque | $438/mo - 2003 Volkswagen EuroVan MV WESTFALIA EDITION WE FINANCE ALL | $29,975 | https://www.craigslist.org/view/d/scottsdale-438-mo-volkswagen-eurovan-mv/avoXbG3j8RGsbdJEe0jijw
+NEW   albuquerque | $292/mo - 2019 Audi SQ5 SQ 5 SQ-5 Prestige ~ 1 Owner WE FINANCE ALL CR | $18,495 | https://www.craigslist.org/view/d/scottsdale-292-mo-audi-sq5-sq-sq/OFNth9bi8RGz47xUTh35Fg
+NEW   albuquerque | $270/mo - 2021 Alfa Romeo Giulia Sprint WE FINANCE ALL CREDIT! DRIVE T | $16,995 | https://www.craigslist.org/view/d/scottsdale-270-mo-alfa-romeo-giulia/qql9xMXi8RG8H4fjx81UXQ
+NEW   albuquerque | $380/mo - 2019 Land Rover Range Rover LWB WE FINANCE ALL CREDIT! DRIVE | $26,495 | https://www.craigslist.org/view/d/scottsdale-380-mo-land-rover-range/tuNZF7Xi8RGe0KJk2co1kg
+NEW   albuquerque | $263/mo - 2019 Alfa Romeo Stelvio Sport WE FINANCE ALL CREDIT! DRIVE T | $16,495 | https://www.craigslist.org/view/d/scottsdale-263-mo-alfa-romeo-stelvio/7jjOXg3i8RGMMLPMpdKSUQ
+NEW   albuquerque | $292/mo - 2021 Jeep Grand Cherokee L Limited WE FINANCE ALL CREDIT! DR | $18,495 | https://www.craigslist.org/view/d/scottsdale-292-mo-jeep-grand-cherokee/JjUpmvzh8RGfzYy_h_2T9w
+NEW   albuquerque | $321/mo - 2022 Chevrolet Traverse Premier 1 OWNER WE FINANCE ALL CREDI | $19,995 | https://www.craigslist.org/view/d/scottsdale-321-mo-chevrolet-traverse/Jj3e2evh8RGI7od2OQ8Rlw
+NEW   albuquerque | $876/mo - 2012 Porsche 911 991 Carrera S WE FINANCE ALL CREDIT! DRIVE | $48,495 | https://www.craigslist.org/view/d/scottsdale-876-mo-porsche-carrera-we/IsFJCdvh8RGK15p6dlF_hg
+NEW   albuquerque | $818/mo - 2021 BMW M4 M 4 M-4 Competition WE FINANCE ALL CREDIT! DRIVE | $53,495 | https://www.craigslist.org/view/d/scottsdale-818-mo-bmw-m4-4-4/ArTFTXvg8RGK8K0xfQtpHA
+NEW   albuquerque | $270/mo - 2008 Lexus LS 600h 600 h 600-h L  WE FINANCE ALL CREDIT! DRI | $17,955 | https://www.craigslist.org/view/d/scottsdale-270-mo-lexus-ls-600h-600-600/YFJnZmrg8RGNduL5CBflRQ
+NEW   albuquerque | $350/mo - 2016 BMW 740i 740 i 740-i  WE FINANCE ALL CREDIT! DRIVE TODA | $19,995 | https://www.craigslist.org/view/d/scottsdale-350-mo-bmw-740i-740-740-we/0L3Cmlng8RGE_PdUNBqKRg
+NEW   santafe | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/santa-fe-2002-ford-f250-4x4-v10-6spd/pEdaJXrv8RGZC_RScd0BTg
+NEW   santafe | 2018 Chevrolet Silverado 2500 4x4 4WD LTZ DIESEL TRUCK  CHEVY SILVERADO 2500 DIE | $37,788 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/TBZGG7nf8RGEv5NPPPczcw
+NEW   santafe | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/mn7cP7bf8RGC0dCLwiYnXA
+NEW   santafe | 2018 Chevrolet Silverado 2500 4x4 4WD  TRUCK LOW MI BACK UP CAM CHEVY SILVERADO  | $29,299 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/cNLV7Z7f8RGswIzp4f07Rg
+NEW   santafe | 2016 Chevrolet Silverado 2500 4x4 4WD LIFTED DIESEL TRUCK  18 RIM CHEVY SILVERAD | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-chevrolet-silverado-x4/MPxIn5Df8RGlCoAsm9cTMg
+NEW   santafe | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/santa-fe-2007-gmc-sierra-2500hd-duramax/mN8wVUjp8RG4rKplpxtTsA
+NEW   santafe | 2013 GMC Sierra 2500 Denali Duramax | $42,000 | https://www.craigslist.org/view/d/espanola-2013-gmc-sierra-2500-denali/hQ2z94qkeLFaPxodo9gPzE
+NEW   santafe | 2016 GMC Sierra 2500 4x4 4WD SLT  TRUCK 1 OWNER 6.0L GMC SIERRA 2500  GMC Truck | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-gmc-sierra-x4-4wd-slt/POZ0Eqvf8RGjf7hx0LIzPQ
+NEW   santafe | 2019 GMC Sierra 3500 4x4 4WD Denali DUALLY DIESEL TRUCK  GMC SIERRA 3500  Truck | $43,988 | https://www.craigslist.org/view/d/scottsdale-2019-gmc-sierra-x4-4wd/QpPVTqHf8RGjQf0HTZ2CcA
+NEW   lascruces | 2018 Ford F150 SuperCrew Cab F-150 Truck XLT Pickup 4D 5 1/2 ft Pickup | $26,495 | https://www.craigslist.org/view/d/tucson-2018-ford-f150-supercrew-cab-150/Fic2JwXl8RG22IcPrXX0XA
+NEW   lascruces | 2015 Ford F150 SuperCrew Cab F-150 Truck XLT Pickup 4D 5 1/2 ft Pickup | $18,075 | https://www.craigslist.org/view/d/tucson-2015-ford-f150-supercrew-cab-150/EAh1NgTl8RG_64-s56EaSw
+NEW   lascruces | 2023 Ram 2500 Crew Cab 4x4 4WD Truck Dodge Big Horn Pickup 4D 6 1/3 ft Pickup | $36,470 | https://www.craigslist.org/view/d/tucson-2023-ram-2500-crew-cab-4x4-4wd/GBLc0v3k8RG44Z0WkI2svg
+NEW   lascruces | 2017 Chevrolet Silverado 1500 Crew Cab Chevy Truck LT Pickup 4D 5 3/4 ft Pickup | $24,000 | https://www.craigslist.org/view/d/tucson-2017-chevrolet-silverado-1500/-JuIcfjk8RGo3Ktitf1Qeg
+NEW   lascruces | 2022 GMC SIERRA 2500HD AT4 4X4 DURAMAX NAV ROOF 360 CAMS 37" TOYOS! | $49,991 | https://www.craigslist.org/view/d/georgetown-2022-gmc-sierra-2500hd-at4/fiYXkubCH8xfkcdDqYWunz
+NEW   lascruces | 2018 GMC SIERRA 2500HD DENALI 4X4 6.0L V8 LEATHER SUNROOF BED COVER! | $29,995 | https://www.craigslist.org/view/d/georgetown-2018-gmc-sierra-2500hd/iQoUCmQ2dkLawyLe9UyL7X
+NEW   lascruces | 2019 GMC Sierra 3500 4x4 4WD Denali DUALLY DIESEL TRUCK  GMC SIERRA 3500  Truck | $43,988 | https://www.craigslist.org/view/d/scottsdale-2019-gmc-sierra-x4-4wd/ZFfjxp7f8RGmjJuJm6CldA
+NEW   lascruces | 2016 GMC Sierra 2500 4x4 4WD SLT  TRUCK 1 OWNER 6.0L GMC SIERRA 2500  GMC Truck | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-gmc-sierra-x4-4wd-slt/hPkXNJrf8RGEGL5vtkywFQ
+NEW   lascruces | 2017 Toyota 4Runner 4x4 4WD 4 Runner SR5 Sport Utility 4D SUV | $29,740 | https://www.craigslist.org/view/d/tucson-2017-toyota-4runner-4x4-4wd/DnUuCgfl8RGXM9gGc5Miig
+NEW   lascruces | 2019 Tesla Model 3 Electric Standard Range Plus Sedan 4D Sedan | $22,470 | https://www.craigslist.org/view/d/tucson-2019-tesla-model-electric/hMCiPgbl8RG_64-s56EaSw
+NEW   lascruces | 2019 Kia Optima  SX Sedan 4D Sedan | $21,770 | https://www.craigslist.org/view/d/tucson-2019-kia-optima-sx-sedan-4d-sedan/hDVJDQPl8RGPj4kfqmNnaw
+NEW   lascruces | 2019 Jeep Wrangler 4x4 4WD Sport S Sport Utility 2D SUV | $21,840 | https://www.craigslist.org/view/d/tucson-2019-jeep-wrangler-4x4-4wd-sport/Mrnr7gHl8RGRQO3IujNH9A
+NEW   lascruces | 2019 Dodge Challenger  GT Coupe 2D Coupe | $25,489 | https://www.craigslist.org/view/d/tucson-2019-dodge-challenger-gt-coupe/okVTxP_k8RG44Z0WkI2svg
+NEW   lascruces | 2019 Ford Explorer 4x4 4WD Sport SUV 4D SUV | $18,270 | https://www.craigslist.org/view/d/tucson-2019-ford-explorer-4x4-4wd-sport/sL61tfzk8RGBAP6AY9nY7A
+NEW   lascruces | 2019 Honda Civic  LX Sedan 4D Sedan | $21,470 | https://www.craigslist.org/view/d/tucson-2019-honda-civic-lx-sedan-4d/TIIDkfvk8RG44Z0WkI2svg
+NEW   lascruces | 2021 Nissan Altima  2.5 SV Sedan 4D Sedan | $16,970 | https://www.craigslist.org/view/d/tucson-2021-nissan-altima-25-sv-sedan/rEJLk_rk8RGhm_OBBvvB0g
+NEW   lascruces | 2020 Ford Fusion  SE Sedan 4D Sedan | $16,970 | https://www.craigslist.org/view/d/tucson-2020-ford-fusion-se-sedan-4d/9AsumPfk8RGx3ef4Z7tsmA
+NEW   farmington | 2018 Chevrolet Silverado 2500 4x4 4WD LTZ DIESEL TRUCK  CHEVY SILVERADO 2500 DIE | $37,788 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/6mP4A7Xf8RGsj6A_gFGHLQ
+NEW   farmington | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/xNShoaXf8RG_ltC9x6UllQ
+NEW   farmington | 2018 Chevrolet Silverado 2500 4x4 4WD  TRUCK LOW MI BACK UP CAM CHEVY SILVERADO  | $29,299 | https://www.craigslist.org/view/d/scottsdale-2018-chevrolet-silverado-x4/VlHQ86Lf8RGmcf3XXlabHA
+NEW   farmington | 2016 Chevrolet Silverado 2500 4x4 4WD LIFTED DIESEL TRUCK  18 RIM CHEVY SILVERAD | $31,299 | https://www.craigslist.org/view/d/scottsdale-2016-chevrolet-silverado-x4/Pr_nMpLf8RGBwf8TAuWe5A
+NEW   elpaso | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/el-paso-2002-ford-f250-4x4-v10-6spd/rCwQ0Hfv8RG8x8h-pjsh-w
+NEW   elpaso | 2023 Ram 2500 Crew Cab 4x4 4WD Truck Dodge Big Horn Pickup 4D 6 1/3 ft Pickup | $36,470 | https://www.craigslist.org/view/d/tucson-2023-ram-2500-crew-cab-4x4-4wd/jG27AQfl8RG2xt8mY5fD5g
+NEW   elpaso | 2015 Ford F150 SuperCrew Cab F-150 Truck XLT Pickup 4D 5 1/2 ft Pickup | $18,075 | https://www.craigslist.org/view/d/tucson-2015-ford-f150-supercrew-cab-150/ZkvxxADl8RG44Z0WkI2svg
+NEW   elpaso | 2018 Ford F150 SuperCrew Cab F-150 Truck XLT Pickup 4D 5 1/2 ft Pickup | $26,495 | https://www.craigslist.org/view/d/tucson-2018-ford-f150-supercrew-cab-150/vAZw4f7k8RGrpdeXMVnlIA
+NEW   elpaso | 2017 Chevrolet Silverado 1500 Crew Cab Chevy Truck LT Pickup 4D 5 3/4 ft Pickup | $24,000 | https://www.craigslist.org/view/d/tucson-2017-chevrolet-silverado-1500/oLXUjPfk8RG5LKbTuQ9nFA
+NEW   elpaso | 2021 Chevrolet Silverado 2500HD High Country | $17,300 | https://www.craigslist.org/view/d/el-paso-2021-chevrolet-silverado-2500hd/wtdgtrtcdG29u5ay4KrVMT
+NEW   elpaso | 2020 CHEVROLET SILVERADO TRAIL BOSS 4x4 | $20,900 | https://www.craigslist.org/view/d/el-paso-2020-chevrolet-silverado-trail/13MnaQQ9Uo9Krf5obM8Vrj
+NEW   elpaso | 2023 CHEVROLET SILVERADO K1500 CUSTOM | $23,900 | https://www.craigslist.org/view/d/el-paso-2023-chevrolet-silverado-k1500/dF1PnEr1zxRrixWKSqwS4n
+NEW   elpaso | 1999 DODGE RAM 2500 4X4 5.9L 0-RUST 91K  SERVICED 1998 2000 2001 2002 | $36,997 | https://www.craigslist.org/view/d/el-paso-1999-dodge-ram-x4-59l-rust-91k/5Jv3Z3zn8RGzfMu1RjoRPA
+NEW   elpaso | 2024 Chevrolet Silverado 1500 Crew Cab RST | $19,500 | https://www.craigslist.org/view/d/saint-paul-2024-chevrolet-silverado/_HiSFnTj8RG5F9dHdd3o4g
+NEW   elpaso | ⭐️2020 Chevrolet Silverado 2500 HD⭐️ | $18,895 | https://www.craigslist.org/view/d/el-paso-2020-chevrolet-silverado-2500-hd/pLiPEGu1Tqzebh561FP32x
+NEW   elpaso | ⭐️2023 Chevrolet Silverado 3500 Flat Bed⭐️ | $32,895 | https://www.craigslist.org/view/d/el-paso-2023-chevrolet-silverado-3500/wnsSkvfrjx6CnahMXsWh3F
+NEW   elpaso | ⭐️2020 Chevrolet Silverado 2500 HD⭐️ | $29,895 | https://www.craigslist.org/view/d/el-paso-2020-chevrolet-silverado-2500-hd/miwvwqgCh5wWZHiUeAUkRY
+NEW   elpaso | 1998 Ford F-150 Reg Cab NASCAR Edition 50th Roush,Clean CARFAX & TITLE | $17,995 | https://www.craigslist.org/view/d/fort-bliss-1998-ford-150-reg-cab-nascar/qjuzX2SWXeXHLL5wU16zpo
+NEW   elpaso | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/el-paso-2007-gmc-sierra-2500hd-duramax/4Fmxdjnp8RGwgeNbkFiMJQ
+NEW   elpaso | 2018 GMC SIERRA 2500 HEAVY DUTY | $23,995 | https://www.craigslist.org/view/d/el-paso-2018-gmc-sierra-2500-heavy-duty/2OeQySfo8RGn54A0Y4t7CA
+NEW   elpaso | 2019 GMC SIERRA 1500 | $21,500 | https://www.craigslist.org/view/d/el-paso-2019-gmc-sierra-1500/lpk_vyfo8RGn54A0Y4t7CA
+NEW   elpaso | 2020 Toyota RAV4 XLE Premium, Clean CARFAX Clean TITLE !! | $18,795 | https://www.craigslist.org/view/d/fort-bliss-2020-toyota-rav4-xle-premium/bhMqZtRUpfmFpJNvfweV9w
+NEW   elpaso | 2019 Tesla Model 3 Electric Standard Range Plus Sedan 4D Sedan | $22,470 | https://www.craigslist.org/view/d/tucson-2019-tesla-model-electric/kpHVNgbl8RGM09P1aRVJUA
+NEW   elpaso | 2017 Toyota 4Runner 4x4 4WD 4 Runner SR5 Sport Utility 4D SUV | $29,740 | https://www.craigslist.org/view/d/tucson-2017-toyota-4runner-4x4-4wd/QpwRLgTl8RGBuNGwczRVfA
+NEW   elpaso | 2019 Ford Explorer 4x4 4WD Sport SUV 4D SUV | $18,270 | https://www.craigslist.org/view/d/tucson-2019-ford-explorer-4x4-4wd-sport/NnjkBAPl8RGvLsCt2_6bBg
+NEW   elpaso | 2019 Dodge Challenger  GT Coupe 2D Coupe | $25,489 | https://www.craigslist.org/view/d/tucson-2019-dodge-challenger-gt-coupe/pv545AHl8RG_64-s56EaSw
+NEW   elpaso | 2019 Jeep Wrangler 4x4 4WD Sport S Sport Utility 2D SUV | $21,840 | https://www.craigslist.org/view/d/tucson-2019-jeep-wrangler-4x4-4wd-sport/2KPjyf3k8RGqXOYH8iWVXg
+NEW   elpaso | 2019 Kia Optima  SX Sedan 4D Sedan | $21,770 | https://www.craigslist.org/view/d/tucson-2019-kia-optima-sx-sedan-4d-sedan/ggdTrfzk8RG2yMT8cY1edg
+NEW   elpaso | 2021 Nissan Altima  2.5 SV Sedan 4D Sedan | $16,970 | https://www.craigslist.org/view/d/tucson-2021-nissan-altima-25-sv-sedan/SJVgivrk8RGrj_6AKo1_mQ
+NEW   elpaso | 2020 Ford Fusion  SE Sedan 4D Sedan | $16,970 | https://www.craigslist.org/view/d/tucson-2020-ford-fusion-se-sedan-4d/qE4VfPnk8RGNXqcvH-Cnig
+NEW   elpaso | 2019 Honda Civic  LX Sedan 4D Sedan | $21,470 | https://www.craigslist.org/view/d/tucson-2019-honda-civic-lx-sedan-4d/ztEGYPjk8RGPAZa0NEYyCQ
+NEW   sandiego | 14k Miles / 2022 Chevy / High Country 4x4 / Crew / Short Bed / Duramax | $49,000 | https://www.craigslist.org/view/d/san-diego-14k-miles-2022-chevy-high/g5KeNuMWs4XnV1eyTLmGhg
+KNOWN sandiego | 1968 Chevrolet c20 | $20,000 | https://www.craigslist.org/view/d/vista-1968-chevrolet-c20/3Jjb8tSu42odjszP3YR1RT
+NEW   sandiego | 1975 c10 short bed | $20,000 | https://www.craigslist.org/view/d/vista-1975-c10-short-bed/ctJhZjGfWwwJsYQZbBoMgE
+NEW   sandiego | 1986 Chevrolet C10 Shortbed Squarebody | $16,500 | https://www.craigslist.org/view/d/tucson-1986-chevrolet-c10-shortbed/coxhcF18VY2gAejQwkgoXF
+NEW   sandiego | 2018 FORD F150 SUPERCREW XLT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $20,975 | https://www.craigslist.org/view/d/carlsbad-2018-ford-f150-supercrew-xlt/nRiB8U2mJjhViomRovGQnM
+NEW   sandiego | 2019 CHEVROLET COLORADO > CALL NOW! (909)>587>21>24 EZ FINANCE!! | $16,975 | https://www.craigslist.org/view/d/carlsbad-2019-chevrolet-colorado-call/7onb5D6ZuYAzXZqagScH4U
+NEW   sandiego | 2021 FORD F250 XL >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $26,975 | https://www.craigslist.org/view/d/carlsbad-2021-ford-f250-xl-call-now-ez/rz6yHcqbFcWksF1JrwnTMd
+NEW   sandiego | 2021 RAM 1500 SLT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $20,975 | https://www.craigslist.org/view/d/carlsbad-2021-ram-1500-slt-call-now-ez/rtmn1xiX6tzjKeckZqu9K9
+NEW   sandiego | 2022 GMC SIERRA 1500 >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $20,975 | https://www.craigslist.org/view/d/carlsbad-2022-gmc-sierra-call-now-ez/6jbHuRfa9yJm8HdzQCUCRH
+NEW   sandiego | 2020 FORD F250 XL 4x4 >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $25,975 | https://www.craigslist.org/view/d/carlsbad-2020-ford-f250-xl-4x4-call-now/sPS6rvqtqGj8arJ9MB5c8t
+NEW   sandiego | 2016 CHEVROLET COLORADO > CALL NOW! (909)>587>21>24 EZ FINANCE!! | $15,975 | https://www.craigslist.org/view/d/carlsbad-2016-chevrolet-colorado-call/htVUJBPJ1tTvtbSdYNNAXh
+NEW   sandiego | 2023 Chevrolet Chevy Silverado 2500HD LT - GOOD/BAD/NO CREDIT OK! | $40,999 | https://www.craigslist.org/view/d/escondido-2023-chevrolet-chevy/LJNsBnPz8RGPgN2RVvsyDw
+NEW   sandiego | 2014 CHEVY SILVERADO 1500 LT 4x4 | $16,999 | https://www.craigslist.org/view/d/santee-2014-chevy-silverado-1500-lt-4x4/ofWJQEx22R3Sh57cJWLdAa
+NEW   sandiego | 2023 Chevrolet Chevy Colorado 4WD LT - GOOD/BAD/NO CREDIT OK! | $33,999 | https://www.craigslist.org/view/d/escondido-2023-chevrolet-chevy-colorado/hqqbHYDy8RGQPfmaIM9ZJA
+NEW   sandiego | 2020 Chevrolet Silverado 2500HD White *Priced to Go!* | $35,410 | https://www.craigslist.org/view/d/national-city-2020-chevrolet-silverado/8Bs_nz7y8RG6pZly-SfMAg
+NEW   sandiego | 2021 Chevrolet Silverado 1500 Silver FOR SALE - GREAT PRICE!! | $37,410 | https://www.craigslist.org/view/d/national-city-2021-chevrolet-silverado/AnwkYT7y8RGwpLEZTooW9g
+NEW   sandiego | 2024 Chevrolet Silverado 1500 Blue FANTASTIC DEAL! | $39,910 | https://www.craigslist.org/view/d/national-city-2024-chevrolet-silverado/6n2gtXXx8RGpe_mgKc-5pw
+NEW   sandiego | 2018 CHEVROLET COLORADO CREW CAB 4WD | $17,995 | https://www.craigslist.org/view/d/national-city-2018-chevrolet-colorado/pBLfQxsa83kRkojjSYxbcu
+NEW   sandiego | 🔥 2026 CHEVROLET SILVERADO 1500 Z71 DURAMAX DIESEL 4X4 🔥 | $48,800 | https://www.craigslist.org/view/d/san-diego-chevrolet-silverado-1500-z71/66MF3Dcau1FNoCeg1g62m9
+NEW   sandiego | 2018 Chevrolet Chevy Colorado 4WD Z71 - GOOD/BAD/NO CREDIT OK! | $22,999 | https://www.craigslist.org/view/d/escondido-2018-chevrolet-chevy-colorado/_Lm2ME3v8RGyJ4mn1bErgA
+NEW   sandiego | 2013 Chevrolet Silverado 2500HD | $20,000 | https://www.craigslist.org/view/d/san-diego-2013-chevrolet-silverado/7bh2aXE8z3gvB8x1jJoxr4
+NEW   sandiego | 2022 Chevrolet Silverado 1500 Gray Must See - WOW!!! | $33,910 | https://www.craigslist.org/view/d/national-city-2022-chevrolet-silverado/1NcweFDu8RGDZpssxC_2nQ
+NEW   sandiego | 2016 GMC Canyon Z71 4X4 | $16,750 | https://www.craigslist.org/view/d/san-diego-2016-gmc-canyon-z71-4x4/g9Cj3CaTUJYAA6V24px68z
+NEW   sandiego | 2014 Chevrolet Silverado 1500 Z71 LT 4WD V8 5.3L | $22,995 | https://www.craigslist.org/view/d/bloomington-2014-chevrolet-silverado/wb2bDkBY9eDXyKun2cr5aK
+NEW   sandiego | 2020 Chevrolet Silverado Z71 | $28,000 | https://www.craigslist.org/view/d/chula-vista-2020-chevrolet-silverado-z71/caPM8haqCLfq6z1yomqiWE
+NEW   sandiego | 2021 Chevrolet Silverado DUALLY 3500HD LT Truck Diesel 4x4 4WD Chevy | $48,710 | https://www.craigslist.org/view/d/covina-2021-chevrolet-silverado-dually/YslVZpnq8RGqN_QPSQl5Cg
+NEW   sandiego | 2020 Chevrolet Silverado 1500 4x4 4WD Chevy LT Trail Boss Truck | $34,261 | https://www.craigslist.org/view/d/covina-2020-chevrolet-silverado-x4-4wd/LsnNu5bq8RGlKd8L_DOCIQ
+NEW   sandiego | 2018 Chevrolet Silverado 2500 LT    | $19,995 | https://www.craigslist.org/view/d/la-mesa-2018-chevrolet-silverado-2500/BHh4kezp8RGt5rz6ek5jnA
+NEW   sandiego | 2002 Chevrolet Silverado 2500HD LT    | $17,995 | https://www.craigslist.org/view/d/la-mesa-2002-chevrolet-silverado-2500hd/RBBfKOzp8RGHOqnXE7vwUw
+NEW   sandiego | 2017 Chevy Silverado 2500HD | $38,000 | https://www.craigslist.org/view/d/alpine-2017-chevy-silverado-2500hd/oEac29jePrA8EAZivgZAqp
+NEW   sandiego | 2019 Chevrolet 2500 Utility 4x4 6.0L Flex fuel, Air compressor, tool  | $32,995 | https://www.craigslist.org/view/d/garden-grove-2019-chevrolet-2500/WCeuVQzm8RGG6vLSUZQABg
+NEW   sandiego | 2016 Chevy Colorado Z71 4x4 Long Bed + Go Fast Camper | $22,500 | https://www.craigslist.org/view/d/santee-2016-chevy-colorado-z71-4x4-long/7Z99kjB1PE1Xcq9BPDcVRk
+NEW   sandiego | 2022 Chevrolet Silverado 1500 White Big Savings.GREAT PRICE!! | $35,910 | https://www.craigslist.org/view/d/national-city-2022-chevrolet-silverado/AvyoUxnk8RG3V_9NkK9bNA
+NEW   sandiego | 2022 Chevrolet Silverado 1500 Blue Great Price! *CALL US* | $33,910 | https://www.craigslist.org/view/d/national-city-2022-chevrolet-silverado/aNG1KlDj8RG1GL-jrLe5TQ
+NEW   sandiego | 2023 Chevrolet Silverado 1500 White ON SPECIAL! | $36,910 | https://www.craigslist.org/view/d/national-city-2023-chevrolet-silverado/ABYOC4fi8RGhA-xbq49WTw
+NEW   sandiego | 2024 Chevrolet Silverado 1500 Black Call Today! | $38,910 | https://www.craigslist.org/view/d/national-city-2024-chevrolet-silverado/sMp2_Ibi8RGG8sitajg38Q
+NEW   sandiego | 🔥 2026 Mazda 3 Preferred 🔥 | $17,900 | https://www.craigslist.org/view/d/ramona-mazda-preferred/2iibRVQYPH9micp9gHJ5Cu
+NEW   sandiego | 2025 Mazda CX 50 PREFFERED | $20,900 | https://www.craigslist.org/view/d/ramona-2025-mazda-cx-50-preffered/iECqVhrJtJ7mBzxNnLEHo9
+NEW   sandiego | 2026 HONDA HR-V EX-L | $21,900 | https://www.craigslist.org/view/d/ramona-2026-honda-hr-ex/9XDnuDXPXVDGC7vu2JQ7nx
+NEW   sandiego | 2025 Lexus NX 350 Premium | $34,900 | https://www.craigslist.org/view/d/ramona-2025-lexus-nx-350-premium/uQvpBYkmZjByd8h6KDot7w
+NEW   sandiego | 2023 Chevrolet Colorado Gray ON SPECIAL - Great deal! | $34,910 | https://www.craigslist.org/view/d/national-city-2023-chevrolet-colorado/nvY5rvTg8RGfDuEZBxABcw
+NEW   sandiego | 2023 Chevrolet Silverado 1500 crew cab Ltz pickup 4d 5 3/4 ft | $35,662 | https://www.craigslist.org/view/d/chula-vista-2023-chevrolet-silverado/eqWqBIDg8RG_a-vZBOMRnw
+NEW   sandiego | 2021 Chevrolet Silverado 1500 crew cab Lt trail boss pickup 4d 5 3/4 f | $36,862 | https://www.craigslist.org/view/d/chula-vista-2021-chevrolet-silverado/gBEx0H_g8RGNpezTvOmihg
+NEW   sandiego | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/u5ZVDbwd11Xa9Jnxb4VxMK
+NEW   sandiego | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/1LBz1g4f6SwdFnRx3Zu7yz
+NEW   sandiego | 2022 CHEVROLET COLORADO WORK TRUCK. SK# 265969. | $22,800 | https://www.craigslist.org/view/d/riverside-2022-chevrolet-colorado-work/52ZKSywNt5xjBQQRELeQdF
+NEW   sandiego | 2022 CHEVROLET SILVERADO 1500. SK# 542532. | $18,800 | https://www.craigslist.org/view/d/riverside-2022-chevrolet-silverado-1500/osXxoCCqemCatFrdVKrtJy
+NEW   sandiego | 2021 CHEVROLET SILVERADO 1500 CUSTOM. SK# 380240. | $22,800 | https://www.craigslist.org/view/d/riverside-2021-chevrolet-silverado-1500/9MSdEMjS4hBWP9dDFZ8Ahf
+NEW   sandiego | 2022 Ford Ranger XL 4x4SuperCrew 4 x 4 SuperCrew 4-x-4-SuperCrew 51 ft | $18,995 | https://www.craigslist.org/view/d/escondido-2022-ford-ranger-xl/jOjCPIvu8RGur9EmQOGGGA
+NEW   sandiego | 2024 Chevrolet Silverado 1500 Red BIG SAVINGS! | $38,410 | https://www.craigslist.org/view/d/national-city-2024-chevrolet-silverado/RHVpV2Lf8RGqjtXkXFDb2w
+NEW   sandiego | 2016 Chevrolet Silverado 1500 Crew Cab - Financing Available! | $22,999 | https://www.craigslist.org/view/d/imperial-beach-2016-chevrolet-silverado/evYZpgbf8RGR1LRveqNYMw
+NEW   sandiego | 2023 Chevrolet Colorado Black FOR SALE - GREAT PRICE!! | $35,710 | https://www.craigslist.org/view/d/national-city-2023-chevrolet-colorado/bg3PYpne8RGwDNcXBpnqdg
+NEW   sandiego | 2022 Chevrolet Silverado 1500 Beige Great Deal**AVAILABLE** | $46,910 | https://www.craigslist.org/view/d/national-city-2022-chevrolet-silverado/FGS1Kpne8RGcjvZmaP2d_g
+NEW   sandiego | 2024 Kia  EV6 WIND 300+ mile range on 40 dollar charge! | $17,900 | https://www.craigslist.org/view/d/ramona-2024-kia-ev6-wind-300-mile-range/gMEARhm6YeMGRNr5UK2Vx6
+NEW   sandiego | 2024 Chevrolet Silverado 1500 Crew Cab RST | $19,500 | https://www.craigslist.org/view/d/saint-paul-2024-chevrolet-silverado/piRQw-Hi8RGW0pUP3MiJPQ
+NEW   sandiego | 2006 GMC Sierra 3500 Dually 4x4 – LBZ – Allison 6-Speed – 74K Miles | $45,000 | https://www.craigslist.org/view/d/escondido-2006-gmc-sierra-3500-dually/5zhC88oEeMsbueK8enEa21
+NEW   sandiego | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/san-diego-2007-gmc-sierra-2500hd/JK6N1EPp8RG2r_JYFMj68Q
+NEW   sandiego | 2012 GMC Denali 3500 Diesel Z71 | $22,900 | https://www.craigslist.org/view/d/alpine-2012-gmc-denali-3500-diesel-z71/sVxR4t726RiNBn5bQYxVHt
+NEW   sandiego | 2026 GMC Sierra 1500 White ***BEST DEAL ONLINE*** | $39,910 | https://www.craigslist.org/view/d/national-city-2026-gmc-sierra-1500/dGusvnXx8RGUNbTT7_GhBw
+NEW   sandiego | GMC Sierra 1500Denali | $24,800 | https://www.craigslist.org/view/d/san-diego-gmc-sierra-1500denali/hKRqWw2PtobyBANfVA2ePD
+NEW   sandiego | 2014 GMC Sierra (Classic) 1500 Crew Cab · Z71 4x4. Salvage | $15,500 | https://www.craigslist.org/view/d/lemon-grove-2014-gmc-sierra-classic/cvgDzBLcEP46JHryPmmesj
+NEW   sandiego | 2016 GMC Sierra Crew Cab $WD 3500 | $40,500 | https://www.craigslist.org/view/d/san-diego-2016-gmc-sierra-crew-cab-wd/bbS9fR4EScfnDrcEGVsgUJ
+NEW   sandiego | 2022 Lexus NX350  BEAUTIFUL | $29,900 | https://www.craigslist.org/view/d/ramona-2022-lexus-nx350-beautiful/vUWe8Apqebw9XNSt3axCZM
+NEW   sandiego | 2024 Honda CR-V Hybrid  SPORT | $23,900 | https://www.craigslist.org/view/d/ramona-2024-honda-cr-hybrid-sport/ddCdiro17dTmkmT3GnTnyu
+NEW   sandiego | 2017 GMC YUKON XL SLE. SK# 361214. | $21,500 | https://www.craigslist.org/view/d/riverside-2017-gmc-yukon-xl-sle-sk/1RZ6c4PML8yAiX8MqHAw4c
+NEW   sandiego | 2021 Subaru WRX STI Limited – Pearl White | 50K Miles | Recaro Package | $19,950 | https://www.craigslist.org/view/d/san-diego-2021-subaru-wrx-sti-limited/42BeNXDi6sDY43kBUBvpnF
+NEW   sandiego | 2021 Lexus RC 300 F sport  Beautiful | $27,900 | https://www.craigslist.org/view/d/ramona-2021-lexus-rc-300-sport-beautiful/deRjpc2TQm1bnu5AJj9jbf
+NEW   sandiego | 2019 CHEVROLET SUBURBAN LT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $19,975 | https://www.craigslist.org/view/d/carlsbad-2019-chevrolet-suburban-lt/kg7oFMJHYADng1hy4Z6ypT
+NEW   sandiego | 2011 GMC Sierra 2500 HD Crew Cab - Financing Available! | $28,995 | https://www.craigslist.org/view/d/bloomington-2011-gmc-sierra-2500-hd/eD4BhAve8RGao4ec3ZbEGg
+NEW   sandiego | 2025 GMC SIERRA 1500 SLT. SK# 309529. | $36,800 | https://www.craigslist.org/view/d/riverside-2025-gmc-sierra-1500-slt-sk/pWjK5UhNDBvdBkndMFUFD1
+NEW   sandiego | 2021 GMC SIERRA 1500 DENALI. DIESEL. 4WD. SK# 258889. | $27,500 | https://www.craigslist.org/view/d/riverside-2021-gmc-sierra-1500-denali/gnaD5hAh5XEnJ7TNjJBG6N
+NEW   sandiego | 1961 Ford Galaxie Sunliner Convertible | $19,950 | https://www.craigslist.org/view/d/el-cajon-1961-ford-galaxie-sunliner/1J5f2n9rfMFcqvNST39Yqi
+KNOWN inlandempire | 1973 Chevy C-20 pickup 3/4 ton | $25,000 | https://www.craigslist.org/view/d/colton-1973-chevy-20-pickup-4-ton/638e5mw62uBz8o6RPRkS2J
+NEW   inlandempire | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/8zSo9CeUMeTBX8cYqezb3w
+NEW   inlandempire | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/tXvKqbzUG6kbQArvry8z9h
+NEW   inlandempire | 2016 Chevrolet Colorado Crew Cab - $17,995 | $17,995 | https://www.craigslist.org/view/d/fontana-2016-chevrolet-colorado-crew/cDxxfkXz8RGr0L3Vcrl1lw
+NEW   inlandempire | 2020 chevrolet silverado | $15,000 | https://www.craigslist.org/view/d/murrieta-2020-chevrolet-silverado/x19s22B3Sk47CnTNWEq3EE
+NEW   inlandempire | 2014 Chevrolet Silverado LT Z71 4x4 Blue V8 | $22,995 | https://www.craigslist.org/view/d/bloomington-2014-chevrolet-silverado-lt/w7xvowzDqSi7CwS8M9ZoAb
+NEW   inlandempire | 2016 FORD F250 CREW CAB***4X4 LIFTED***  | $33,625 | https://www.craigslist.org/view/d/moreno-valley-2016-ford-f250-crew/gNWAW73q8RGlP5aAH8PgWA
+NEW   inlandempire | 2018 CHEVY 1500 LTZ ....4X4.....  | $24,425 | https://www.craigslist.org/view/d/moreno-valley-2018-chevy-1500-ltz-4x4/yjNH3rzq8RG4EYLSIDl8Qg
+NEW   inlandempire | 2020 Chevrolet Silverado 1500 RST BLACK WIDOW *6 INCH LIFT *  | $38,125 | https://www.craigslist.org/view/d/moreno-valley-2020-chevrolet-silverado/RCXl47zq8RGlP5aAH8PgWA
+NEW   inlandempire | 2016 Chevrolet Silverado 2500 LT* LIFTED* *Z71***  | $39,999 | https://www.craigslist.org/view/d/moreno-valley-2016-chevrolet-silverado/Nv6b6bzq8RGuZfz-xWQZ2Q
+NEW   inlandempire | 2019 Chevrolet 2500 Utility 4x4 6.0L Flex fuel, Air compressor, tool  | $32,995 | https://www.craigslist.org/view/d/garden-grove-2019-chevrolet-2500/PKEe5wvm8RGMP7kMJm67qw
+NEW   inlandempire | 2024 Chevrolet Chevy Silverado 1500 Custom 4x4 4dr Crew Cab 5.8 ft. SB | $27,972 | https://www.craigslist.org/view/d/rialto-2024-chevrolet-chevy-silverado/ouRyESTi8RGElKH9OcRFag
+NEW   inlandempire | 2023 ISUZU NQR NPR HD CHEVROLET 4500 XD COE 14 FT MOVING BOX TRUCK | $35,000 | https://www.craigslist.org/view/d/san-bernardino-2023-isuzu-nqr-npr-hd/282ihYazQUXpaURUug6Cep
+NEW   inlandempire | Silverado trail boss 1500 | $30,000 | https://www.craigslist.org/view/d/temecula-silverado-trail-boss-1500/2E2eerBg7nQowVzx3rjvCh
+NEW   inlandempire | 2022 CHEVROLET SILVERADO 1500. SK# 542532. | $18,800 | https://www.craigslist.org/view/d/riverside-2022-chevrolet-silverado-1500/biacUubW6Qoje52ihmpD1S
+NEW   inlandempire | 2021 CHEVROLET SILVERADO 1500 CUSTOM. SK# 380240. | $22,800 | https://www.craigslist.org/view/d/riverside-2021-chevrolet-silverado-1500/9vsxzW3FHL2wheUGwBZcXK
+NEW   inlandempire | 2022 CHEVROLET COLORADO WORK TRUCK. SK# 265969. | $22,800 | https://www.craigslist.org/view/d/riverside-2022-chevrolet-colorado-work/ccXUPkna8Cg5JGHuL4AjfK
+NEW   inlandempire | 2020 Chevrolet Chevy Silverado 1500 LT Trail Boss 4x4 4dr Crew Cab 6.6 ft. SB | $29,572 | https://www.craigslist.org/view/d/rialto-2020-chevrolet-chevy-silverado/QsEUObPf8RGR9a0OUZHXCQ
+NEW   inlandempire | 2022 Chevrolet Silverado 2500 Pickup Truck Crew Cab 4X4  | $29,995 | https://www.craigslist.org/view/d/la-puente-2022-chevrolet-silverado-2500/zkVHyPDe8RGcjvZmaP2d_g
+NEW   inlandempire | 2012 Chevrolet Silverado 1500 4WD Crew Cab 143.5 LT | $17,999 | https://www.craigslist.org/view/d/riverside-2012-chevrolet-silverado-wd/WEIsV5rq8RGIqe8jYrFfgA
+NEW   inlandempire | 💎 2018 JEEP WRANGLER SAHARA 4x4💎(2019 2020 2021 2022 2023 2024 2025) | $15,900 | https://www.craigslist.org/view/d/santa-fe-springs-jeep-wrangler-sahara/3QJsoVd3UfZiBVuv8aUCqx
+NEW   inlandempire | 2005 GMC Sierra 2500HD Diesel | $35,000 | https://www.craigslist.org/view/d/ontario-2005-gmc-sierra-2500hd-diesel/aiQ8tBWALdjUaht8Bx7C2M
+NEW   inlandempire | 2024 GMC Sierra 2500 HD Crew Cab - $37,995 | $37,995 | https://www.craigslist.org/view/d/fontana-2024-gmc-sierra-2500-hd-crew/aBi-VI_u8RGEvtfCIm4A3g
+NEW   inlandempire | 2012 GMC Sierra 2500 HD Crew Cab 4X4 Diesel With 90,000 Original Miles | $32,800 | https://www.craigslist.org/view/d/apple-valley-2012-gmc-sierra-2500-hd/jk6US1Jp65M1dZRmpudXSp
+NEW   inlandempire | 2017 GMC YUKON XL SLE. SK# 361214. | $21,500 | https://www.craigslist.org/view/d/riverside-2017-gmc-yukon-xl-sle-sk/osuZSYvqLD8ZLsxgCw6Thi
+NEW   inlandempire | 2021 GMC SIERRA 1500 DENALI. DIESEL. 4WD. SK# 258889. | $27,500 | https://www.craigslist.org/view/d/riverside-2021-gmc-sierra-1500-denali/3kfAZa9AC8Zf8ocKFMZRHe
+NEW   losangeles | 2023 Chevrolet Colorado 4x4 4WD Chevy  Crew Cab Trail Boss Skid Plate | $30,971 | https://www.craigslist.org/view/d/harbor-city-2023-chevrolet-colorado-4x4/_L1m5yTz8RGIaKPIER9aoQ
+NEW   losangeles | 2023 Chevrolet Silverado 1500 Crew Cab - Got Car | $34,997 | https://www.craigslist.org/view/d/van-nuys-2023-chevrolet-silverado-1500/UiIkUDby8RGTJrTYhY7MVQ
+NEW   losangeles | 2012 Ford F350 Turbo Diesel 4X4 Dually Cab & Chassis w/107K LOW MILES | $28,000 | https://www.craigslist.org/view/d/bakersfield-2012-ford-f350-turbo-diesel/7WdY1SC8ux2fKBax3tns9V
+NEW   losangeles | 2021 RAM 1500 SLT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $20,975 | https://www.craigslist.org/view/d/huntington-park-2021-ram-1500-slt-call/bx2oVHdJrjj7Xa6HDNM5ho
+NEW   losangeles | 2019 Chevrolet Silverado 3500HD 4x4 4WD Chevy  Crew Cab Work Truck Tru | $36,166 | https://www.craigslist.org/view/d/harbor-city-2019-chevrolet-silverado/toLYla7t8RGH-N_hQFxdJA
+NEW   losangeles | 2014 Chevy Silverado Z71 LT 4x4 Regular Cab V8 | $22,995 | https://www.craigslist.org/view/d/bloomington-2014-chevy-silverado-z71-lt/g9zGvXNJiUfmmGcpZaNJMK
+NEW   losangeles | 2020 FORD F250 XL 4x4 >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $25,975 | https://www.craigslist.org/view/d/huntington-park-2020-ford-f250-xl-4x4/eeBJagFyK8BFsPbyoMfijw
+NEW   losangeles | 2018 Chevy Silverado LT Z71 | $22,995 | https://www.craigslist.org/view/d/el-monte-2018-chevy-silverado-lt-z71/uaFRUMQHizHxNEqL5FKAdL
+NEW   losangeles | 2021 Chevy Silverado | $34,995 | https://www.craigslist.org/view/d/huntington-park-2021-chevy-silverado/8nd53H8JxPMNSzEySZ7cni
+NEW   losangeles | 2021 Chevrolet Silverado DUALLY 3500HD LT Truck Diesel 4x4 4WD Chevy | $48,710 | https://www.craigslist.org/view/d/covina-2021-chevrolet-silverado-dually/3It59pnq8RGu06v08h7FEA
+NEW   losangeles | 2020 Chevrolet Silverado 1500 4x4 4WD Chevy LT Trail Boss Truck | $34,261 | https://www.craigslist.org/view/d/covina-2020-chevrolet-silverado-x4-4wd/widJKJnq8RG8F78gCjJx2g
+NEW   losangeles | 2021 Chevrolet Silverado 1500 4x4 4WD Chevy  Crew Cab LT Trail Boss Tr | $40,166 | https://www.craigslist.org/view/d/harbor-city-2021-chevrolet-silverado-x4/fK0v0bHp8RG7psME6XE3Fw
+NEW   losangeles | 2026 Chevrolet Chevy Silverado 1500 LT | $47,742 | https://www.craigslist.org/view/d/burbank-2026-chevrolet-chevy-silverado/3IBV_p7p8RGBZImwWCxM5A
+NEW   losangeles | 2019 Chevrolet Silverado 3500HD Contractor Body 10 Ft  | $29,995 | https://www.craigslist.org/view/d/la-puente-2019-chevrolet-silverado/plR-jQPp8RGdmsfXSt_exg
+NEW   losangeles | 2024 Chevrolet Silverado 2500 Utility Truck Crew Cab 4X4  | $51,995 | https://www.craigslist.org/view/d/la-puente-2024-chevrolet-silverado-2500/3MVVfQPp8RGJepS6NaVd3g
+NEW   losangeles | 2008 Chevy Silverado 2500,Crew cab,Long B.Duramax,Allison Transmission | $18,500 | https://www.craigslist.org/view/d/sun-valley-2008-chevy-silverado/huAuU8N9Cq7TjvBsNLaZoa
+NEW   losangeles | 2019 Chevrolet 2500 Utility 4x4 6.0L Flex fuel, Air compressor, tool  | $32,995 | https://www.craigslist.org/view/d/garden-grove-2019-chevrolet-2500/kkFLyQvm8RGlYP1rLsGGmQ
+NEW   losangeles | 1997 Ford F350 XLT 7.3L Power Stroke Turbo Diesel Crew Cab Long Bed  | $45,000 | https://www.craigslist.org/view/d/sacramento-1997-ford-f350-xlt-73l-power/DsJWV-nl8RG9DNeO4_JREg
+NEW   losangeles | 2002 Dodge Ram 2500 SLT Laramie 4X4 Gas V10 Ext cab Long Bed  | $18,900 | https://www.craigslist.org/view/d/sacramento-2002-dodge-ram-2500-slt/1BQoT-nl8RGf5_Y-PBY8yg
+NEW   losangeles | 2025 Chevrolet Silverado 2500HD White **For Sale..Great DEAL!! | $53,654 | https://www.craigslist.org/view/d/westlake-village-2025-chevrolet/_lZAx8Tl8RGOdce_pGFPqw
+NEW   losangeles | 106K Mile 2002 2500HD 6.6L 4x4 | $22,900 | https://www.craigslist.org/view/d/los-angeles-106k-mile-hd-66l-4x4/aGMWid3TgyaR7MpZpiupmE
+NEW   losangeles | 2019 Chevrolet Colorado Diesel 4x4 4WD Chevy  Crew Cab ZR2 Bison Editi | $28,166 | https://www.craigslist.org/view/d/harbor-city-2019-chevrolet-colorado/GoSP3Zvi8RGYUZdjEP11tw
+NEW   losangeles | 2020 Chevrolet Silverado 1500 Crew Cab Custom Pickup 4D 4x4 $15000 | $15,000 | https://www.craigslist.org/view/d/san-fernando-2020-chevrolet-silverado/1KCo7YAPDPZvcH1J8UbNuB
+NEW   losangeles | 2014 Toyota Tacoma Double Cab 4x4 RR DIFF LOCK 4WD Truck 5 ft Pickup | $27,795 | https://www.craigslist.org/view/d/portland-2014-toyota-tacoma-double-cab/7jYqX-Dh8RGYvf7nc9CWPA
+NEW   losangeles | 2000 Toyota Tundra Access Cab 4x4 109K MILES!! 4WD Truck LIMITED | $22,795 | https://www.craigslist.org/view/d/portland-2000-toyota-tundra-access-cab/Mq-3C-Dh8RGlr9Y82S26OA
+NEW   losangeles | 2015 Toyota Tacoma Double Cab 4x4 TRD 4WD LOADED Truck Pickup 4D 5 ft | $28,795 | https://www.craigslist.org/view/d/portland-2015-toyota-tacoma-double-cab/rOxAt9_h8RGsQ6PsBNyrIQ
+NEW   losangeles | 2015 Toyota Tacoma Double Cab 4x4 LIFTED 4WD Truck 4D 5 ft Pickup | $27,795 | https://www.craigslist.org/view/d/portland-2015-toyota-tacoma-double-cab/fIR2JN_h8RG8VaU3Lksiaw
+NEW   losangeles | 2014 Toyota Tacoma Double Cab 4x4 TRD 4WD DIFF LOCK Truck Pickup 4D | $30,995 | https://www.craigslist.org/view/d/portland-2014-toyota-tacoma-double-cab/KFYg0N7h8RGYvf7nc9CWPA
+NEW   losangeles | 2020 Jeep Gladiator 4x4 4WD AWD All Wheel Drive Truck SUV Rubicon Pickup 4D 5 ft | $34,995 | https://www.craigslist.org/view/d/portland-2020-jeep-gladiator-4x4-4wd/5Cgq2N7h8RG2t8rw9LPyLA
+NEW   losangeles | 2017 Toyota Tacoma Double Cab 4x4 4WD MANUAL! 59K MILES AWD TRD Pickup | $33,795 | https://www.craigslist.org/view/d/portland-2017-toyota-tacoma-double-cab/hpWLNt7h8RG6zp7c_Iz6Gw
+NEW   losangeles | 2015 Toyota Tacoma Double Cab 4x4 TRD 4WD Truck Pickup 4D 6 ft Pickup | $22,795 | https://www.craigslist.org/view/d/portland-2015-toyota-tacoma-double-cab/QoHtzd3h8RGbYOUMuj8kQA
+NEW   losangeles | 2019 Toyota Tacoma Double Cab 4x4 TRD LONGBED 4WD Truck 4D 6 ft Pickup | $28,950 | https://www.craigslist.org/view/d/portland-2019-toyota-tacoma-double-cab/pJIY1d3h8RGlr9Y82S26OA
+NEW   losangeles | 2018 Toyota Tacoma Double Cab 4x4 TRD OFF ROAD 4WD Truck Pickup 4D | $27,795 | https://www.craigslist.org/view/d/portland-2018-toyota-tacoma-double-cab/iFzzZd3h8RG6lPqZmAt9Dw
+NEW   losangeles | 2020 Toyota Tundra CrewMax 4x4 LIMITED 4WD Truck Crew cab Pickup 4D | $38,795 | https://www.craigslist.org/view/d/portland-2020-toyota-tundra-crewmax-4x4/IIElXt3h8RGSYLjIFTHgkQ
+NEW   losangeles | 2019 Toyota Tacoma Double Cab 4x4 LOCAL 4WD Truck SR5 4D 5 ft Pickup | $29,995 | https://www.craigslist.org/view/d/portland-2019-toyota-tacoma-double-cab/6p5cEt3h8RGFEcR0owE2jQ
+NEW   losangeles | 2015 Toyota Tacoma Double Cab 4x4 CUSTOM 4WD LOADED Truck Pickup 4D | $28,795 | https://www.craigslist.org/view/d/portland-2015-toyota-tacoma-double-cab/_CYrVdzh8RGjVrB51ZfWVQ
+NEW   losangeles | 2016 Toyota Tacoma Access Cab 4x4 TRD LONGBED 4WD Truck Pickup 6 ft | $29,695 | https://www.craigslist.org/view/d/portland-2016-toyota-tacoma-access-cab/lvE7qdvh8RGGwoAnjm4srg
+NEW   losangeles | 2013 Toyota Tundra CrewMax 4x4 NEW TIRES 4WD Truck Crew cab Limited | $24,795 | https://www.craigslist.org/view/d/portland-2013-toyota-tundra-crewmax-4x4/VvR2sNvh8RGmdefuZm-WmQ
+NEW   losangeles | 2003 Toyota Tacoma XtraCab 4x4 MANUAL!! 49K MILES!! LONGBED 4WD Pickup | $34,795 | https://www.craigslist.org/view/d/portland-2003-toyota-tacoma-xtracab-4x4/iFbpQdrh8RGrfp-erejuQg
+NEW   losangeles | 2015 Toyota Tacoma Double Cab 4x4 ICON LIFT 4WD LEATHER SUNROOF Pickup | $21,795 | https://www.craigslist.org/view/d/portland-2015-toyota-tacoma-double-cab/0EUXKNrh8RGPs7wvmQ0BVg
+NEW   losangeles | 2021 Toyota Tacoma Double Cab 4x4 51K MILES LIFTED 4WD Truck TRD Picku | $41,995 | https://www.craigslist.org/view/d/portland-2021-toyota-tacoma-double-cab/Nr00dNnh8RGlCMA2EFeOYg
+NEW   losangeles | 2012 Toyota Tacoma Double Cab 4x4 MANUAL!! TRD 4WD Truck 4D 5ft Pickup | $27,495 | https://www.craigslist.org/view/d/portland-2012-toyota-tacoma-double-cab/WmQFatnh8RGsQ6PsBNyrIQ
+NEW   losangeles | 2004 Toyota Tacoma Double Cab 4x4 95K MILES!! TIMING BELT 4WD Limited | $29,995 | https://www.craigslist.org/view/d/portland-2004-toyota-tacoma-double-cab/1t-J79fh8RGYvf7nc9CWPA
+NEW   losangeles | 2025 Mazda CX 50 PREFFERED | $20,900 | https://www.craigslist.org/view/d/ramona-2025-mazda-cx-50-preffered/8ip8jZJP8BuanpMLp8qbnq
+NEW   losangeles | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/rhNWjvPXRDs4hFZp5WkyuM
+NEW   losangeles | 2026 HONDA HR-V EX-L | $21,900 | https://www.craigslist.org/view/d/ramona-2026-honda-hr-ex/s4jXoXsqcAZ36UpEgthNjQ
+NEW   losangeles | 2025 Lexus NX 350 Premium | $34,900 | https://www.craigslist.org/view/d/ramona-2025-lexus-nx-350-premium/jGcFhEzgybjpvG1VBYYTU8
+NEW   losangeles | 🔥 2026 Mazda 3 Preferred 🔥 | $16,900 | https://www.craigslist.org/view/d/ramona-mazda-preferred/diU8iy2erWbZ7u1nELFKLw
+NEW   losangeles | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/pjFTWFJbLbS3mGKuCU4sQ5
+NEW   losangeles | 2020 Chevrolet Silverado 1500 4x4 4WD Chevy  Crew Cab RST All Star Edition Z71 O | $45,166 | https://www.craigslist.org/view/d/harbor-city-2020-chevrolet-silverado-x4/cvFGaLve8RG4Ga-i2Z535A
+NEW   losangeles | 2016 Chevrolet Silverado 1500 White *BIG SAVINGS..LOW PRICE* | $25,321 | https://www.craigslist.org/view/d/westlake-village-2016-chevrolet/EjbEIrPe8RGjNehOb6Sn2w
+NEW   losangeles | 2022 Chevrolet Silverado 2500 Pickup Truck Crew Cab 4X4  | $29,995 | https://www.craigslist.org/view/d/la-puente-2022-chevrolet-silverado-2500/SrK8zvHd8RGrMcS7zukO_g
+NEW   losangeles | 2024 Chevrolet Colorado 4x4 4WD Chevy  Crew Cab ZR2 Bison Edition Truc | $46,166 | https://www.craigslist.org/view/d/harbor-city-2024-chevrolet-colorado-4x4/3MrQ6eXd8RGflYJUiQg95Q
+NEW   losangeles | 2020 LEXUS RX350 PREMIUM 67.000 MILES ONLY 🔥 | $29,999 | https://www.craigslist.org/view/d/lancaster-2020-lexus-rx350-premium/kBzWp4QfTZowupGnjkvCUp
+NEW   losangeles | 2016 Toyota Tacoma Double Cab 4x4 TRD 4WD AWD LOW MILES Truck Pickup | $26,795 | https://www.craigslist.org/view/d/portland-2016-toyota-tacoma-double-cab/IFhEoSvd8RG8v6UOFom7Yg
+NEW   losangeles | 1999 DODGE RAM 2500 4X4 5.9L 0-RUST 91K  SERVICED 1998 2000 2001 2002 | $36,997 | https://www.craigslist.org/view/d/los-angeles-1999-dodge-ram-x4-59l-rust/1vfuTUrp8RGsJuasrTKEzQ
+NEW   losangeles | 2023 ISUZU NQR NPR HD CHEVROLET 4500 XD COE 14 FT MOVING BOX TRUCK | $35,000 | https://www.craigslist.org/view/d/los-angeles-2023-isuzu-nqr-npr-hd/w8xW3rZtM7R7JVH6n833Rk
+NEW   losangeles | 2019 Ford F-150 F150 XL Truck | $16,995 | https://www.craigslist.org/view/d/inglewood-2019-ford-150-f150-xl-truck/TIMkKJrn8RGN0IIDXfSjyA
+NEW   losangeles | ▲1970 CHEVROLET EL CAMINO CUSTOM *502 BIG-BLOCK V8* 700R4 3.73 POSI | $39,995 | https://www.craigslist.org/view/d/san-luis-obispo-1970-chevrolet-el/w5HHfoS5d7rkzd6H3WpQUN
+NEW   losangeles | 2017 Lexus NX 200t excellent condition | $18,990 | https://www.craigslist.org/view/d/lancaster-2017-lexus-nx-200t-excellent/61FzYxatJm5QvrisP3SJik
+NEW   losangeles | 2019 BMW X3 35.000 MILES ONLY 🔥 NO ACCIDENTS | $22,990 | https://www.craigslist.org/view/d/palmdale-2019-bmw-miles-only-no/uChmRmzYb8UYRYZmS1qE2c
+NEW   losangeles | 2022 NISSAN ALTIMA SV 25.000 MILES ONLY 🔥 NO ACCIDENTS | $17,500 | https://www.craigslist.org/view/d/palmdale-2022-nissan-altima-sv-miles/kYPcmfi2keYRw3upJzFeQy
+NEW   losangeles | 2018 MAZDA CX-5 SPORT 27.000 MILES ONLY 🔥 NO ACCIDENTS | $18,800 | https://www.craigslist.org/view/d/palmdale-2018-mazda-cx-sport-miles-only/jCR6uzvT7e2AJMMaufaNQc
+NEW   losangeles | 2017 Ford Explorer XLT 75.000 MILES ONLY | $16,990 | https://www.craigslist.org/view/d/palmdale-2017-ford-explorer-xlt-miles/vnFnA5Q7qdvdnYNsw3WHaq
+NEW   losangeles | 2018 Mercedes Benz C300 / 51.000 miles only / no accidents | $17,500 | https://www.craigslist.org/view/d/palmdale-2018-mercedes-benz-miles-only/whVTeV1AYpEuXqrYzrrL1b
+NEW   losangeles | 2020 VOLVO XC60 T6 INSCRIPTION 27k miles only | $26,990 | https://www.craigslist.org/view/d/palmdale-2020-volvo-xc60-t6-in-ion-27k/5dZVXM76MTG1jRJtwgmTMn
+NEW   losangeles | 2013 MERCEDES-BENZ ML 63 AMG 4MATIC | $22,500 | https://www.craigslist.org/view/d/palmdale-2013-mercedes-benz-ml-63-amg/aS9K5tWc4wmryLAAtDrny1
+NEW   losangeles | 2019 BMW 530i 32.000 miles only | $21,990 | https://www.craigslist.org/view/d/palmdale-2019-bmw-530i-miles-only/8gaGeePpEEbkdbzqMnVSra
+NEW   losangeles | 2016 BMW 428i GRAND COUP | $16,990 | https://www.craigslist.org/view/d/palmdale-2016-bmw-428i-grand-coup/uodYPLdGZRQJxAXsXNABjz
+NEW   losangeles | 2007 MERCEDES SL550 71.000 miles only 🔥 | $16,990 | https://www.craigslist.org/view/d/palmdale-2007-mercedes-sl-miles-only/dm6fzBRYi8H4Hr9WDx6c2v
+NEW   losangeles | 2023 BMW X5 16.000 MILES ONLY 🔥 BEAUTIFUL RARE INTERIOR | $44,000 | https://www.craigslist.org/view/d/palmdale-2023-bmw-miles-only-beautiful/myzhHWRzBimeCiiLs4tfu3
+NEW   losangeles | 2016 MERCEDES BENZ GLE350 48,500 MILES ONLY 🔥 NO ACCIDENTS | $18,500 | https://www.craigslist.org/view/d/palmdale-2016-mercedes-benz-gle-miles/pjDeyXoewyFJFvoDUxZT5U
+NEW   losangeles | 2023 FORD F150 PLATINUM 4.790 MILES ONLY 🔥 NO ACCIDENTS | $53,990 | https://www.craigslist.org/view/d/palmdale-2023-ford-f150-platinum-4790/k6VxrsPNapMQL6dBPj9cKY
+NEW   losangeles | 2014 Mercedes Benz S550 62.000 miles only, CarPlay 📲🔥 NO ACCIDENTS | $23,990 | https://www.craigslist.org/view/d/palmdale-2014-mercedes-benz-miles-only/sFEdQiNPGHLTDsMhcyY69x
+NEW   losangeles | 2020 TOYOTA COROLLA XSE 24.500 MILES ONLY 🔥 NO ACCIDENTS | $21,990 | https://www.craigslist.org/view/d/palmdale-2020-toyota-corolla-xse-miles/wCLUAa99pWiLeiPF1KKtgS
+NEW   losangeles | 2022 Chevrolet Silverado 1500 Limited LT Trail Boss *El Monte | $23,995 | https://www.craigslist.org/view/d/south-el-monte-2022-chevrolet-silverado/WjgkNwfl8RG-raCggNJPGQ
+NEW   losangeles | 2024 Kia  EV6 WIND 300+ mile range on 40 dollar charge! | $17,900 | https://www.craigslist.org/view/d/ramona-2024-kia-ev6-wind-300-mile-range/uiFW7PasHvDp494Dzairp6
+NEW   losangeles | 2025 Volkswagen Atlas Cross Sport · SE w/Technology Sport Utility 4D | $20,900 | https://www.craigslist.org/view/d/ramona-2025-volkswagen-atlas-cross/gZUzT1MUh3u8HVHxY9ARaS
+NEW   losangeles | 2022 FORD BRONCO SPORT 4x4 19k miles only | $21,500 | https://www.craigslist.org/view/d/palmdale-2022-ford-bronco-sport-4x4-19k/5i7oozKMZvnqNqhKKEbYek
+NEW   losangeles | 2022 HONDA PILOT SPECIAL EDITION AWD 9.400 MILES ONLY 🔥 NO ACCIDENTS | $29,999 | https://www.craigslist.org/view/d/palmdale-2022-honda-pilot-special/kEax1HCmQheVptaCUMwiZU
+NEW   losangeles | 2016 BMW 740i 49.000 MILES ONLY 🔥 NO ACCIDENTS | $21,000 | https://www.craigslist.org/view/d/palmdale-2016-bmw-740i-miles-only-no/dFVQaXHM7NevNCqw24QRC8
+NEW   losangeles | 2018 DODGE CHARGER R/T EXCELLENT CONDITION | $19,990 | https://www.craigslist.org/view/d/palmdale-2018-dodge-charger-t-excellent/qExNhqGH7KWzdubhahoMQb
+NEW   losangeles | 2002 Ford F-350 Lariat 4 Door truck | Boktor Motors | $16,988 | https://www.craigslist.org/view/d/valley-village-2002-ford-350-lariat/4XNFAZB6wETX4G4nxhHUGu
+NEW   losangeles | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/los-angeles-2007-gmc-sierra-2500hd/1BHDFjvp8RGwgeNbkFiMJQ
+NEW   losangeles | GMC 2500HD | $50,000 | https://www.craigslist.org/view/d/los-angeles-gmc-2500hd/fD6mw81mVxESUT9nrDDndB
+NEW   losangeles | 2009 GMC Sierra 1500 4x4 | $17,500 | https://www.craigslist.org/view/d/lynwood-2009-gmc-sierra-x4/6nKqSuYccXYpuH56A5buSe
+NEW   losangeles | 2022 GMC Sierra 1500 Limited Denali Crew Cab | $33,639 | https://www.craigslist.org/view/d/culver-city-2022-gmc-sierra-1500/7JHavXH4e6cSd8hAXHR8wU
+NEW   losangeles | 2014 GMC Sierra 1500 SLE    | $15,995 | https://www.craigslist.org/view/d/winnetka-2014-gmc-sierra-1500-sle/aJBelxrl8RGgq7RUG7QWPQ
+NEW   losangeles | 2021 GMC SIERRA 1500 Diesel 3.0 | $28,000 | https://www.craigslist.org/view/d/sun-valley-2021-gmc-sierra-1500-diesel/4fQsWFSRf3L1BnJt36shD6
+NEW   losangeles | 2021 GMC Sierra 1500 Denali Crew Cab 4WD | $45,995 | https://www.craigslist.org/view/d/san-carlos-2021-gmc-sierra-1500-denali/ilD7Gtni8RGvlZ8Arr0xLQ
+NEW   losangeles | 2020 Cadillac Escalade ESV Standard 4 Door SUV | Boktor Motors | $19,988 | https://www.craigslist.org/view/d/valley-village-2020-cadillac-escalade/acnxxdwbHJaMzgAJK35Dsd
+NEW   losangeles | 2007 Ford Mustang 302 Boss Saleen 2 Door Coupe | Boktor Motors | $25,588 | https://www.craigslist.org/view/d/valley-village-2007-ford-mustang-302/gqG6H7ixhasSXUX1bKG3Td
+NEW   losangeles | 2022 Lexus NX350  BEAUTIFUL | $29,900 | https://www.craigslist.org/view/d/ramona-2022-lexus-nx350-beautiful/jczvDNZ1U5HgM5MWufPwZd
+NEW   losangeles | 2019 Honda Accord Touring 4 Door Sedan | Boktor Motors | $15,988 | https://www.craigslist.org/view/d/valley-village-2019-honda-accord/kfwiPmSLa3GdbniRZmC7Ep
+NEW   losangeles | 1981 Ford Bronco 2 Door SUV | Boktor Motors | $34,988 | https://www.craigslist.org/view/d/valley-village-1981-ford-bronco-door/8ncguXRg7MPe5j2YswtD6P
+NEW   losangeles | 2024 BMW X5 sDrive40i 4 Door SUV | Boktor Motors | $39,888 | https://www.craigslist.org/view/d/valley-village-2024-bmw-x5-sdrive40i/7gaFXP44YB3KYw2tqtu4RZ
+NEW   losangeles | 2021 Lexus RC 300 F sport  Beautiful | $27,900 | https://www.craigslist.org/view/d/ramona-2021-lexus-rc-300-sport-beautiful/gHzrRVdyp7ns9Kp4xi8g41
+NEW   losangeles | 2007 Ford Mustang 302 Boss Saleen 2 Door Coupe | Boktor Motors | $25,988 | https://www.craigslist.org/view/d/valley-village-2007-ford-mustang-302/juXCUgZ6m55vJLKP1P6Dva
+NEW   losangeles | 2017 Mercedes Benz AMG GLE 43 4 Door SUV | Boktor Motors | $27,988 | https://www.craigslist.org/view/d/valley-village-2017-mercedes-benz-amg/9PkEQrpv21iVgEz9nNszvq
+NEW   losangeles | 1967 Lancia Flavia 2 Door Coupe | Boktor Motors | $28,988 | https://www.craigslist.org/view/d/valley-village-1967-lancia-flavia-door/wRK6UdaTMy17M3x2ySyXQp
+NEW   losangeles | 1970 Chevrolet Chevelle Classic 2 Door Coupe | Boktor Motors | $54,988 | https://www.craigslist.org/view/d/valley-village-1970-chevrolet-chevelle/7H2Au4gRBwNqsJjWbrxwAb
+NEW   losangeles | 1995 Jaguar XJ8 XJS 2 Door Convertible | Boktor Motors | $22,800 | https://www.craigslist.org/view/d/valley-village-1995-jaguar-xj8-xjs-door/8rNGQsHpdziksaTiBamubB
+NEW   losangeles | 2024 Honda CR-V Hybrid  SPORT | $23,900 | https://www.craigslist.org/view/d/lynwood-2024-honda-cr-hybrid-sport/aRgzX3SnmWcJKdQN4N1KJZ
+NEW   losangeles | 1973 Chevrolet Corvette Stingrey 2 Door T Top | Boktor Motors | $28,900 | https://www.craigslist.org/view/d/valley-village-1973-chevrolet-corvette/6ekZhxPGkYvXG6S7xSX9tD
+NEW   losangeles | 2019 CHEVROLET SUBURBAN LT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $19,975 | https://www.craigslist.org/view/d/huntington-park-2019-chevrolet-suburban/uNMtNpHmGd6A9x7AuFSPR1
+NEW   losangeles | 2011 GMC Sierra 2500 HD Crew Cab - Financing Available! | $28,995 | https://www.craigslist.org/view/d/bloomington-2011-gmc-sierra-2500-hd/mNRjegve8RGoCbEfu8xgqw
+NEW   losangeles | 2014 GMC Sierra 3500HD Chassis Work Truck Crew Cab 4WD | $19,999 | https://www.craigslist.org/view/d/winnetka-2014-gmc-sierra-3500hd-chassis/gtZXEXXpki3SSaLr9Vfi8F
+NEW   losangeles | 1961 Ford Galaxie Sunliner Convertible | $19,950 | https://www.craigslist.org/view/d/el-cajon-1961-ford-galaxie-sunliner/8jx7xMtWSh2tRXfrzQrud9
+NEW   losangeles | 2021 GMC Sierra 2500HD Denali | $30,000 | https://www.craigslist.org/view/d/sylmar-2021-gmc-sierra-2500hd-denali/iMoes2JaB3ZT7BSuf2skCr
+NEW   losangeles | 2007 Ford Mustang 302 Boss Saleen 2 Door Coupe | Boktor Motors | $25,988 | https://www.craigslist.org/view/d/valley-village-2007-ford-mustang-302/38su5xTkLS7zXDMHHzgpXV
+NEW   losangeles | 1981 Ford Bronco 2 Door SUV | Boktor Motors | $34,988 | https://www.craigslist.org/view/d/valley-village-1981-ford-bronco-door/xjdveftvkfqnzoGJaDSRKL
+NEW   losangeles | 1995 Jaguar XJ8 XJS 2 Door Convertible | Boktor Motors | $22,800 | https://www.craigslist.org/view/d/valley-village-1995-jaguar-xj8-xjs-door/iaYY74e624ZAouh5Q5dKiC
+NEW   losangeles | 2019 Toyota Sienna XLE Premium 4 Door Van | Boktor Motors | $16,988 | https://www.craigslist.org/view/d/valley-village-2019-toyota-sienna-xle/7M6L29yZdVRNYBWqCghZdo
+NEW   losangeles | 2019 Toyota 4Runner 4x4 TRD PRO 4WD 4 Runner 1 OWNER 4D SUV | $36,795 | https://www.craigslist.org/view/d/portland-2019-toyota-4runner-4x4-trd/jKb3q-Dh8RG89cVu6M24gA
+NEW   losangeles | 2016 Toyota 4Runner 4x4 TRD PRO 4WD NEW TIRES LEATHER 4 Runner 4D SUV | $34,995 | https://www.craigslist.org/view/d/portland-2016-toyota-4runner-4x4-trd/EO34EuDh8RGD2v-NYx504w
+NEW   losangeles | 2018 Toyota Sequoia 4x4 4WD AWD NEW TIRES 1 OWNER Limited 4D SUV | $37,920 | https://www.craigslist.org/view/d/portland-2018-toyota-sequoia-4x4-4wd/7uGZXNzh8RGg5Ks_uiKf8Q
+NEW   losangeles | 2021 Toyota 4Runner 4x4 4WD CUSTOM 4 Runner TRD Off-Road Premium SUV | $39,795 | https://www.craigslist.org/view/d/portland-2021-toyota-4runner-4x4-4wd/DFJHCNzh8RGFqpJbeFoUsA
+NEW   losangeles | 2020 Mercedes-Benz GLS580 AWD FULLY LOADED !!! GLS 580 4MATIC 4D SUV | $42,795 | https://www.craigslist.org/view/d/portland-2020-mercedes-benz-gls580-awd/JuUD8Nrh8RGD2v-NYx504w
+NEW   losangeles | 2008 Toyota 4Runner 31K MILES!! 4x4 4WD 4 Runner Limited 1OWNER 4D SUV | $33,795 | https://www.craigslist.org/view/d/portland-2008-toyota-4runner-31k-miles/GtNiltrh8RGKaejL-QDhIg
+NEW   losangeles | 2007 Lexus GX470 4x4 3RD ROW SEATS 4WD GX 470 Sport Utility 4D SUV | $16,795 | https://www.craigslist.org/view/d/portland-2007-lexus-gx470-4x4-3rd-row/oAC1n9rh8RGFEcR0owE2jQ
+NEW   losangeles | 2004 Lexus LX470 4x4 TIMING BELT DONE 4WD 1 OWNER DVD LX 470 SUV | $30,795 | https://www.craigslist.org/view/d/portland-2004-lexus-lx470-4x4-timing/pHWT2tnh8RGrfp-erejuQg
+NEW   losangeles | 2005 Toyota Sequoia 4x4 4WD LIMITED 1OWNER NAVI Sport Utility 4D SUV | $15,795 | https://www.craigslist.org/view/d/portland-2005-toyota-sequoia-4x4-4wd/KDbwwNnh8RGcfce_-3jdPw
+NEW   losangeles | 2007 Toyota 4Runner 4x4 93K MILES!! NEW TIRES LIMITED 4WD 4 Runner SUV | $23,995 | https://www.craigslist.org/view/d/portland-2007-toyota-4runner-4x4-93k/wuR4Hdnh8RGGwoAnjm4srg
+NEW   losangeles | 2004 Lexus GX470 91K MILES!! 4x4 4WD GX 470 BACKUP CAMERA 4D SUV | $27,795 | https://www.craigslist.org/view/d/portland-2004-lexus-gx470-91k-miles-4x4/1Enjzdjh8RG33-x6j7eBMw
+NEW   losangeles | 2005 Toyota Sequoia 4x4 1 OWNER 4WD CAPTAIN CHAIRS Limited 4D SUV | $17,795 | https://www.craigslist.org/view/d/portland-2005-toyota-sequoia-4x4-owner/ZsFZxtjh8RGSYLjIFTHgkQ
+NEW   losangeles | 2018 Lexus GX460 LIFTED!! NEW TIRES 4x4 LOADED 4WD GX 460 4D SUV | $33,995 | https://www.craigslist.org/view/d/portland-2018-lexus-gx460-lifted-new/lEsXW9jh8RGI7od2OQ8Rlw
+NEW   losangeles | 2009 Lexus LX570 4x4 4WD LX 570 Sport Utility 4D SUV | $31,995 | https://www.craigslist.org/view/d/portland-2009-lexus-lx570-4x4-4wd-lx/HNAaLtfh8RGsuK_Rbx_Duw
+NEW   losangeles | 2011 Porsche Panamera 4 4 Door Sedan | Boktor Motors | $15,988 | https://www.craigslist.org/view/d/valley-village-2011-porsche-panamera-4/iPZnQXQcjxBA2NgSf5Jucb
+NEW   losangeles | 2024 BMW X5 sDrive40i 4 Door SUV | Boktor Motors | $39,888 | https://www.craigslist.org/view/d/valley-village-2024-bmw-x5-sdrive40i/mkDWBeSyqg1r6P3BQs6mye
+NEW   losangeles | 2020 Land Rover Range Rover Evoque | Boktor Motors | $19,988 | https://www.craigslist.org/view/d/valley-village-2020-land-rover-range/iESCh3CSSKnuWjiaQuoeHY
+NEW   losangeles | 2017 Toyota Prius Two 4 Door Hatchback | Boktor Motors | $18,988 | https://www.craigslist.org/view/d/valley-village-2017-toyota-prius-two/cDRQ2ZCQEuMWFz6PcYdXuz
+NEW   losangeles | 2017 Mercedes Benz AMG GLE 43 4 Door SUV | Boktor Motors | $27,988 | https://www.craigslist.org/view/d/valley-village-2017-mercedes-benz-amg/1bD6cpYoPAEws65pbY3uQt
+NEW   losangeles | 2019 Ford F-150 Raptor 4 Door Truck | Boktor Motors | $30,073 | https://www.craigslist.org/view/d/valley-village-2019-ford-150-raptor/5JGBFUfqgJXgmoPkeDaNX1
+NEW   losangeles | 1970 Chevrolet Chevelle Classic 2 Door Coupe | Boktor Motors | $54,988 | https://www.craigslist.org/view/d/valley-village-1970-chevrolet-chevelle/fk4GYgAnHyyntjdhSsvbB9
+NEW   losangeles | Amazing 2013 AUDI S7 PREMIUM | $15,999 | https://www.craigslist.org/view/d/los-angeles-amazing-2013-audi-s7-premium/XpZlYvTd8RGEqu8DBM0Qfw
+NEW   losangeles | Amazing 2020 BMW X4 XDRIVEM40I | $28,888 | https://www.craigslist.org/view/d/los-angeles-amazing-2020-bmw-x4/Dk4cP_Td8RG55MqeNI1GKA
+NEW   orangecounty | 2002 Dodge Ram 2500 SLT Laramie 4X4 Gas V10 Ext cab Long Bed  | $18,900 | https://www.craigslist.org/view/d/sacramento-2002-dodge-ram-2500-slt/mHP_dOfl8RGsh8AcKr1zzg
+NEW   orangecounty | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/iDXKjfKeiDJj6F5DR93xWE
+NEW   orangecounty | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/4WwwPMiYJPJu8N52vwhJkA
+NEW   orangecounty | 2017 GMC SIERRA 1500 DENALI 4X4 – 6.2L V8 – 1 OWNER! | $29,119 | https://www.craigslist.org/view/d/santa-ana-2017-gmc-sierra-1500-denali/nQSL1KiEdD6ajxnCuKBUCd
+NEW   orangecounty | 2010 GMC Sierra 2500HD Diesel 4x4 4WD SLE  4dr Crew Cab SB Pickup Truc | $30,018 | https://www.craigslist.org/view/d/sacramento-2010-gmc-sierra-2500hd/eislK33u8RGs5om79Xuf2g
+NEW   orangecounty | 2001 GMC Sierra 2500HD 4x4 4WD SLE 4dr Extended Cab  LB Pickup Truck | $19,970 | https://www.craigslist.org/view/d/sacramento-2001-gmc-sierra-2500hd-4x4/yiu8snfu8RG4poAvBEs9iQ
+NEW   orangecounty | 2015 GMC SIERRA DURAMAX 4x4 | $15,900 | https://www.craigslist.org/view/d/la-habra-2015-gmc-sierra-duramax-4x4/nG3ZanVmoCEgxLWqy6T7tp
+NEW   orangecounty | 2006 GMC Sierra 2500HD 4x4 4WD SLT 4dr Extended Cab  SB Pickup Truck | $25,129 | https://www.craigslist.org/view/d/sacramento-2006-gmc-sierra-2500hd-4x4/hrLvbkDk8RGDQMHrzd81bQ
+NEW   orangecounty | 2022 GMC SIERRA 1500 CUSTOM 6.2 4WD LIFTED 3inch | $33,790 | https://www.craigslist.org/view/d/tustin-2022-gmc-sierra-1500-custom-62/auXu27CH9KXJ2TgPrQMx8y
+NEW   orangecounty | 2020 Ford F-250 Super Duty Diesel 4x4 4WD F250 XL  4dr Crew Cab 8 ft. | $34,980 | https://www.craigslist.org/view/d/sacramento-2020-ford-250-super-duty/xpUrmi7z8RGdFrtK-OvXbw
+NEW   orangecounty | 2018 RAM 3500 Diesel 4x4 4WD Dodge Tradesman  4dr Crew Cab 172.4 in. W | $34,980 | https://www.craigslist.org/view/d/sacramento-2018-ram-3500-diesel-4x4-4wd/Mn83Finz8RGQho4Fpv-i6A
+NEW   orangecounty | 2016 JEEP WRANGLER UNLIMITED SPORT S 4D – CLEAN CARFAX! | $17,119 | https://www.craigslist.org/view/d/santa-ana-2016-jeep-wrangler-unlimited/htDDEH3eFfpWhiQ9JvGuwh
+NEW   orangecounty | 2017 Jeep Wrangler Unlimited Sport 4x4 – 1 Owner, No Accidents | $18,200 | https://www.craigslist.org/view/d/santa-ana-2017-jeep-wrangler-unlimited/xAjRZTZ55Wa8DH4Sw1nYW4
+NEW   orangecounty | 2022 Honda CR-V AWD All Wheel Drive CRV EX  4dr SUV SUV | $33,129 | https://www.craigslist.org/view/d/sacramento-2022-honda-cr-awd-all-wheel/eGCBqA_w8RGr2LTQWk1alA
+NEW   orangecounty | 2017 Chevrolet Silverado 3500HD Diesel 4x4 4WD Chevy Work Truck  4dr C | $34,018 | https://www.craigslist.org/view/d/sacramento-2017-chevrolet-silverado/BmRBJQrw8RGFvrPulujA2Q
+NEW   orangecounty | 2014 RAM 2500 Diesel 4x4 4WD Dodge Tradesman  4dr Crew Cab 6.3 ft. SB | $30,129 | https://www.craigslist.org/view/d/sacramento-2014-ram-2500-diesel-4x4-4wd/DlnAcgTw8RGFgua5cFD5gQ
+NEW   orangecounty | 2009 Dodge Ram 2500 Diesel 4x4 4WD SLT  4dr Quad Cab 6.3 ft. SB Pickup | $33,129 | https://www.craigslist.org/view/d/sacramento-2009-dodge-ram-2500-diesel/kvxFdUbv8RGX--lZE4EkkA
+NEW   orangecounty | 2006 Dodge Ram 2500 Diesel 4x4 4WD SLT  4dr Quad Cab 8 ft. LB Pickup P | $32,129 | https://www.craigslist.org/view/d/sacramento-2006-dodge-ram-2500-diesel/eJZA8UDv8RG9_6HC2rgscA
+NEW   orangecounty | 2020 RAM 2500 Diesel 4x4 4WD Dodge Tradesman  4dr Crew Cab 6.3 ft. SB Pickup Pic | $32,998 | https://www.craigslist.org/view/d/sacramento-2020-ram-2500-diesel-4x4-4wd/pPpgfTvv8RG5RtIJwVisDQ
+NEW   orangecounty | 2003 Chevrolet Silverado 2500HD Diesel 4x4 4WD Chevy LT 4dr Crew Cab | $28,018 | https://www.craigslist.org/view/d/sacramento-2003-chevrolet-silverado/pPAEF3Lu8RGYp6Ne9s1zcg
+NEW   orangecounty | 2017 GMC YUKON XL SLE. SK# 361214. | $21,500 | https://www.craigslist.org/view/d/riverside-2017-gmc-yukon-xl-sle-sk/sHggmbSyGFKPSbpjT6JVUx
+NEW   orangecounty | 2025 GMC SIERRA 1500 SLT. SK# 309529. | $36,800 | https://www.craigslist.org/view/d/riverside-2025-gmc-sierra-1500-slt-sk/tivSq99ULdCZJTqLN4aS1Y
+NEW   orangecounty | 2021 GMC SIERRA 1500 DENALI. DIESEL. 4WD. SK# 258889. | $27,500 | https://www.craigslist.org/view/d/riverside-2021-gmc-sierra-1500-denali/kTrceyGZ2287Ast3YxJSpe
+NEW   orangecounty | 2015 GMC Sierra 2500 long bed | $28,900 | https://www.craigslist.org/view/d/laguna-niguel-2015-gmc-sierra-2500-long/9tLWCLyiMCj5B8HdntgVWN
+NEW   orangecounty | 2020 Jeep Wrangler Unlimited 4x4 4WD Sport  4dr SUV SUV | $20,018 | https://www.craigslist.org/view/d/sacramento-2020-jeep-wrangler-unlimited/Gvpxfffo8RGsD7nUpPJ2vg
+NEW   orangecounty | 2012 RAM 2500 Diesel 4x4 4WD Dodge Laramie  4dr Crew Cab 6.3 ft. SB Pi | $30,018 | https://www.craigslist.org/view/d/sacramento-2012-ram-2500-diesel-4x4-4wd/UJqV_PHo8RGFELdnmjeSBg
+NEW   orangecounty | 2008 Toyota Tundra 4x4 4WD Grade  4dr Double Cab SB (5.7L V8) Pickup Truck | $19,018 | https://www.craigslist.org/view/d/sacramento-2008-toyota-tundra-4x4-4wd/bnUWvzPo8RGfcN2lA1as-A
+NEW   orangecounty | 2009 Toyota Tacoma 4x4 4WD V6  4dr Double Cab 5.0 ft. SB 5A Pickup Truck | $20,018 | https://www.craigslist.org/view/d/sacramento-2009-toyota-tacoma-4x4-4wd/WFn0oCjo8RGhKYIvrGEmKQ
+NEW   orangecounty | 2012 RAM 2500 Diesel 4x4 4WD Dodge Laramie  4dr Mega Cab 6.3 ft. SB Pickup Picku | $34,618 | https://www.craigslist.org/view/d/sacramento-2012-ram-2500-diesel-4x4-4wd/1gijpmrn8RGcQJ52jD3DBg
+NEW   orangecounty | 2006 Jeep Wrangler 4x4 4WD X 2dr SUV  SUV | $16,618 | https://www.craigslist.org/view/d/sacramento-2006-jeep-wrangler-4x4-4wd/So6KEWXn8RGN_Yq6Lb8-qw
+NEW   orangecounty | 2022 TOYOTA CAMRY HYBRID | $21,990 | https://www.craigslist.org/view/d/lake-forest-2022-toyota-camry-hybrid/wsiwGHhxRAuVxeYGLLedgA
+NEW   orangecounty | 2023 KIA NIRO EX TOURING | $21,990 | https://www.craigslist.org/view/d/lake-forest-2023-kia-niro-ex-touring/kXXGysmCe3jNtTHu24yn7K
+NEW   orangecounty | 1997 Ford F350 XLT 7.3L Power Stroke Turbo Diesel Crew Cab Long Bed  | $45,000 | https://www.craigslist.org/view/d/sacramento-1997-ford-f350-xlt-73l-power/sMRCfefl8RGcINviSogB5A
+NEW   orangecounty | 2016 Mercedes-Benz Sprinter Diesel 2500 3dr Cargo 144 in. WB Cargo Van | $30,018 | https://www.craigslist.org/view/d/sacramento-2016-mercedes-benz-sprinter/9FMXRQ_l8RGG7LxD-hK_hw
+NEW   orangecounty | 2004 Jeep Wrangler 4x4 4WD Sport  2dr SUV SUV | $19,129 | https://www.craigslist.org/view/d/sacramento-2004-jeep-wrangler-4x4-4wd/nD3Plwnl8RG82qCNCEHOTg
+NEW   orangecounty | 2007 Ford F-250 Super Duty Diesel 4x4 4WD F250 XL 4dr Crew Cab  SB Pickup Truck | $30,018 | https://www.craigslist.org/view/d/sacramento-2007-ford-250-super-duty/9lZcETvk8RGNoPe-5Q5yYg
+NEW   orangecounty | 2017 BMW X5 XDRIVE40E IPERFORMANCE | $17,500 | https://www.craigslist.org/view/d/lake-forest-2017-bmw-x5-xdrive40e/4XTH9J7vtZ2RrqoiZ8jsbW
+NEW   orangecounty | 2018 Acura TLX 54.000 MILES ONLY 🔥 | $17,500 | https://www.craigslist.org/view/d/lake-forest-2018-acura-tlx-miles-only/6cE7n9Sfhpshuoi45t2knC
+NEW   orangecounty | 2007 Ford F-250 Super Duty Diesel 4x4 4WD F250 XLT 4dr SuperCab  LB Pickup Truck | $17,018 | https://www.craigslist.org/view/d/sacramento-2007-ford-250-super-duty/7qf80nzj8RGEk9KTyUm91A
+NEW   orangecounty | 2016 Ford F-350 Super Duty Diesel 4x4 4WD F350 XLT  4dr Crew Cab 176 in. WB SRW  | $34,129 | https://www.craigslist.org/view/d/sacramento-2016-ford-350-super-duty/RpxRI3fj8RGmstlQvmhrOA
+NEW   orangecounty | 2017 RAM 2500 Diesel 4x4 4WD Dodge Tradesman  2dr Regular Cab 8 ft. LB Pickup Pi | $24,018 | https://www.craigslist.org/view/d/sacramento-2017-ram-2500-diesel-4x4-4wd/6Ays1HHj8RGdjaBijE97Vg
+NEW   orangecounty | 2012 RAM 5500 Diesel 4x4 4WD Dodge  2dr Regular Cab 168.5 in. WB Chassis | $51,980 | https://www.craigslist.org/view/d/sacramento-2012-ram-5500-diesel-4x4-4wd/gCZp_cXe8RGw7fVhhgE2Qg
+NEW   orangecounty | 2010 Dodge Ram 2500 Diesel 4x4 4WD Laramie  4dr Crew Cab 6.3 ft. SB Pickup Picku | $35,018 | https://www.craigslist.org/view/d/sacramento-2010-dodge-ram-2500-diesel/SGP9QcDe8RGBuLUWabRntw
+NEW   orangecounty | 2018 RAM 2500 Diesel 4x4 4WD Dodge Big Horn  4dr Crew Cab 6.3 ft. SB Pickup Pick | $40,129 | https://www.craigslist.org/view/d/sacramento-2018-ram-2500-diesel-4x4-4wd/9io237re8RGvtNqPbnJWog
+NEW   orangecounty | 2012 Jeep Wrangler 4x4 4WD Sport  2dr SUV SUV | $18,018 | https://www.craigslist.org/view/d/sacramento-2012-jeep-wrangler-4x4-4wd/BnaJaTPd8RGimaPA-YP2oA
+NEW   orangecounty | 2011 RAM 2500 Diesel 4x4 4WD Dodge Laramie Longhorn  4dr Mega Cab 6.3 ft. SB Pic | $36,018 | https://www.craigslist.org/view/d/sacramento-2011-ram-2500-diesel-4x4-4wd/TJPnBy7d8RGBLfgCIwdrRg
+NEW   orangecounty | 2015 RAM 2500 Diesel 4x4 4WD Dodge Laramie Longhorn  4dr Crew Cab 6.3 ft. SB Pic | $37,129 | https://www.craigslist.org/view/d/sacramento-2015-ram-2500-diesel-4x4-4wd/YJYLgijd8RGdjszlhtdliw
+NEW   orangecounty | 2013 Ford F-350 Super Duty Diesel 4x4 4WD F350 Platinum  4dr Crew Cab 8 ft. LB S | $37,980 | https://www.craigslist.org/view/d/sacramento-2013-ford-350-super-duty/Dq5St2Tc8RGzltrLJlC51g
+NEW   palmsprings | 2021 RAM 1500 SLT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $20,975 | https://www.craigslist.org/view/d/coachella-2021-ram-1500-slt-call-now-ez/8Q7SfMgDLoQSrdZGMACNDj
+NEW   palmsprings | 2020 FORD F250 XL 4x4 >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $25,975 | https://www.craigslist.org/view/d/coachella-2020-ford-f250-xl-4x4-call/dx6X6yeFqUW9FwzDBt7kGV
+NEW   palmsprings | 2019 CHEVROLET SUBURBAN LT >  CALL NOW! (909)>587>21>24 EZ FINANCE!! | $19,975 | https://www.craigslist.org/view/d/coachella-2019-chevrolet-suburban-lt/oAaTKmvujiw7utBySjxEbi
+NEW   palmsprings | 2011 GMC Sierra 2500 HD Crew Cab - Financing Available! | $28,995 | https://www.craigslist.org/view/d/bloomington-2011-gmc-sierra-2500-hd/snIzfwve8RGcQuzok0eDpw
+NEW   bakersfield | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/hEhoPiWgnmY7H3kkr8tBWd
+NEW   bakersfield | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/vHWP1CEKGh7mNfcPtm4rQX
+NEW   bakersfield | 2005 Ford E-350 XLT 4x4 Van | $16,500 | https://www.craigslist.org/view/d/bakersfield-2005-ford-350-xlt-4x4-van/ksbH7QrgjVCSjjrQLxqJ9b
+NEW   bakersfield | 2013 FORD F550 XLT 20' 3 TON STUDIO GRIP BOX TRUCK 119K MILES LIFTGATE | $29,500 | https://www.craigslist.org/view/d/bakersfield-2013-ford-f550-xlt-20-ton/jMQh77UBt92tGgGSC9Nc8R
+NEW   saltlakecity | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/salt-lake-city-2002-ford-f250-4x4-v10/1gJsHj3p8RGQ_cuIIrAoOA

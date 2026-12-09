@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:36:12-07:00",
+  "updated": "2026-12-09T08:40:44-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -123,7 +123,7 @@
         "dealer"
       ],
       "redFlags": "Sold as-is with no detail on rust. Ask for underside photos.",
-      "notes": "GR Auto Gallery (Kentwood MI), stock B6682 S, VIN 1GCEK14H2BF350140 (same truck as classic.com k10-224). Red over black leather, 350 with Edelbrock carb, auto, lift, Mickey Thompson tires. Dec 2: CC ask cut $28,900 -> $27,110.",
+      "notes": "GR Auto Gallery (Kentwood MI), stock B6682 S, VIN 1GCEK14H2BF350140 (same truck as classic.com k10-224). Red over black leather, 350 with Edelbrock carb, auto, lift, Mickey Thompson tires. Dec 2: CC ask cut $28,900 -> $27,110. Dec 9: also on eBay as item 147718974277 (https://www.ebay.com/itm/147718974277), $26,900 OBO (GR stock B6682 S, 67,175 mi), $210 under the ClassicCars ask.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-16T21:30:00-07:00"
     },
@@ -599,7 +599,7 @@
         "manual"
       ],
       "redFlags": "Real rust and body filler. Throwout bearing noise. $299 dealer fee on top. Not the original engine.",
-      "notes": "Classic Auto Mall consignment. 4in lift, KC lights, lighted visor. Underside has surface rust only, per the dealer. A cheap Stepside base for a build. Nov 17: price cut on ClassicCars from $17,500 to $16,500 (Classic Auto Mall stock 8843).",
+      "notes": "Classic Auto Mall consignment. 4in lift, KC lights, lighted visor. Underside has surface rust only, per the dealer. A cheap Stepside base for a build. Nov 17: price cut on ClassicCars from $17,500 to $16,500 (Classic Auto Mall stock 8843). Dec 9: also on eBay as item 128240848856 (https://www.ebay.com/itm/128240848856), $16,500 OBO (no change): 454 4bbl, rebuilt 4-speed, 4in lift, new steering box/stabilizer, 39,726 mi shown, Medium Blue, VIN CKD1481191403 (K = 4WD).",
       "valueRating": "fair",
       "firstSeen": "2026-10-17T18:21:04-07:00",
       "id": "k10-29"
@@ -1718,7 +1718,7 @@
         "Warn hubs"
       ],
       "redFlags": "",
-      "notes": "Orange over black, Hooker headers, aluminum radiator, Rough Country lift. Same truck is on eBay direct from the Orlando FL dealer for $43,495 (item 900008966910, 37,249 mi listed), $4,500 under this broker price.",
+      "notes": "Orange over black, Hooker headers, aluminum radiator, Rough Country lift. Same truck is on eBay direct from the Orlando FL dealer for $43,495 (item 900008966910, 37,249 mi listed), $4,500 under this broker price. Dec 9: re-posted on eBay by the Orlando dealer (Clear Coast Motors) as item 900153365172 (https://www.ebay.com/itm/900153365172), $42,495 OBO (down $1,000 from the earlier $43,495 eBay ad), 37,249 mi; features list 4WD high/low (drive-type field wrongly says RWD).",
       "valueRating": "fair",
       "firstSeen": "2026-10-19T08:41:35-07:00",
       "id": "k10-64"
@@ -3321,57 +3321,6 @@
       "id": "k10-121"
     },
     {
-      "year": 1985,
-      "make": "GMC",
-      "model": "K15",
-      "trim": "K1500 Short Bed 4x4 (6in lift)",
-      "engine": "Small block V8, Holley carb",
-      "transmission": "Automatic",
-      "price": 49995,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "Listing shows 494 miles (5-digit odometer, clearly not actual); true miles unknown",
-      "location": "North Chesterfield, VA",
-      "state": "VA",
-      "lat": 37.4632,
-      "lng": -77.4555,
-      "source": "Davis Auto Sales (dealer)",
-      "url": "https://www.davisautosales.com/windowsticker/vehicle/1263841/1985_GMC_K-15_SQUAREBODY_4X4",
-      "imageUrl": "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298A.jpg",
-      "imageUrls": [
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298A.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298B.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298C.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298D.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298E.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298F.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298G.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298H.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298I.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298J.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298K.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298L.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298M.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298N.jpg",
-        "https://www.jtzimages.com/dealers/davisas/2GTEK14H1F1526298O.jpg"
-      ],
-      "condition": [
-        "6in lift",
-        "35in Super Swamper Boggers",
-        "refinished seats/door panels/carpet",
-        "rust-free frame (per dealer)",
-        "cowl hood",
-        "power steps",
-        "dealer"
-      ],
-      "redFlags": "Odometer shows 494, so mileage is unknown. Top of budget for a lifted driver.",
-      "notes": "Stock 85G6298, VIN 2GTEK14H1F1526298. Tomato orange. Listed on davisautosales.com; not on the davis4x4 custom page.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-10-24T18:12:14-07:00",
-      "id": "k10-123"
-    },
-    {
       "year": 1982,
       "make": "Chevrolet",
       "model": "K10",
@@ -3467,7 +3416,7 @@
         "dealer"
       ],
       "redFlags": "Dealer says the tach and A/C don't work and the dome light needs work; they promise to fix them before sale. Pricey for the condition.",
-      "notes": "Stock 80C9569, VIN CKL14A1139569. Silver, painted stripes, Decor hood, OBS-style seat. Dec 1: also on eBay as https://www.ebay.com/itm/307300102868 ('1980 C/K 1500 Squarebody Stepside 4x4 Lifted', $47,995 OBO, 34,584 mi; eBay item specifics say RWD, which contradicts the 4x4 title).",
+      "notes": "Stock 80C9569, VIN CKL14A1139569. Silver, painted stripes, Decor hood, OBS-style seat. Dec 1: also on eBay as https://www.ebay.com/itm/307300102868 ('1980 C/K 1500 Squarebody Stepside 4x4 Lifted', $47,995 OBO, 34,584 mi; eBay item specifics say RWD, which contradicts the 4x4 title). Dec 9: eBay relist again as item 307325396677 (https://www.ebay.com/itm/307325396677), still $47,995 OBO, 34,584 mi, Richmond VA; no price change (earlier eBay copies 307300102868, 307313192971).",
       "valueRating": "pricey",
       "firstSeen": "2026-10-24T18:12:14-07:00",
       "id": "k10-125"
@@ -5528,7 +5477,7 @@
       "trim": "Sierra Grande 4x4",
       "engine": "350 V8",
       "transmission": "3-speed automatic, part-time transfer case",
-      "price": 34000,
+      "price": 32000,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": null,
@@ -5552,7 +5501,7 @@
         "brush guard"
       ],
       "redFlags": "NOW 'PENDING SALE' on CLASSIC.COM (Nov 29), so it's probably spoken for. The dealer ad is mostly boilerplate: sold as-is, final sale, and they recommend an inspection. Florida truck, so check for rust. Confirm with the dealer.",
-      "notes": "VIN TKY143F716312 (GMC 4WD half-ton, 1973). Posted Nov 2. Nov 29: CLASSIC.COM shows Pending Sale, no price shown (was $34,000). Same truck (CCD stock AMS49601) is cross-posted on Classic Car Deals, mislabeled as a 'C/K 2500', at $38,999: https://www.classiccardeals.com/Listing/432347/1973-GMC-CK-2500-Series-4WD.aspx (still live Nov 29). That copy was tracked by mistake as k10-275 and was removed Nov 29 as a duplicate. Buy direct from Drive The Coast. If it sells, remove.",
+      "notes": "VIN TKY143F716312 (GMC 4WD half-ton, 1973). Dec 9: the Hagerty Marketplace copy (now slug '1973-GMC-Sierra-1500', same listing id 9965bb94..., Drive The Coast, Santa Rosa Beach FL) shows status LISTED at $32,000, down from $34,000; Hagerty shows 8,808 on the odometer, 350 / 3-speed auto, dark blue. CLASSIC.COM has shown 'Pending Sale' since Nov 29, so availability is unclear; confirm before acting. CCD cross-post (stock AMS49601) was $38,999. Buy direct from Drive The Coast.",
       "valueRating": "fair",
       "firstSeen": "2026-11-10T08:34:52-07:00",
       "id": "k10-226"
@@ -6219,48 +6168,6 @@
       "id": "k10-254"
     },
     {
-      "year": 1983,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "4x4, custom paint and interior (Dreamsicle Orange / Carmel)",
-      "engine": "5.0L (305) V8, rebuilt per title",
-      "transmission": "Automatic",
-      "price": 44999,
-      "priceType": "ask",
-      "auctionEnd": "2026-12-07T10:58:00-07:00",
-      "mileage": null,
-      "mileageNote": "eBay item specifics say '38' while the search card said 35,000; true miles unconfirmed",
-      "location": "Randleman, NC",
-      "state": "NC",
-      "lat": 35.8176,
-      "lng": -79.8031,
-      "source": "eBay Motors",
-      "url": "https://www.ebay.com/itm/940073502357",
-      "imageUrl": "https://i.ebayimg.com/images/g/-mIAAeSwF9Fq6-g5/s-l1600.webp",
-      "imageUrls": [
-        "https://i.ebayimg.com/images/g/-mIAAeSwF9Fq6-g5/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/uDoAAeSwgqhqhGcd/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/b9sAAeSw9uxq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/~gwAAeSwKJZq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/AjgAAeSwZbpq6-gi/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/5hkAAeSwMqBq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/5e8AAeSw-hpq6-gP/s-l1600.webp"
-      ],
-      "condition": [
-        "custom paint",
-        "custom interior",
-        "rebuilt V8",
-        "new stereo",
-        "clean title (per listing)",
-        "VIN 1GCEK14H5DS159502"
-      ],
-      "redFlags": "AutoCheck score 3 (vs 55-72 for similar), title check 'Minor Issue', 25 owners listed. Mileage field inconsistent. Seller description not captured; no rust/underside info confirmed. Seller is a sports-card dealer.",
-      "notes": "Price cut on eBay $48,500 -> $44,999 or Best Offer (listing updated Nov 20, 2026). Same 1983 K10 Dreamsicle Orange, VIN 1GCEK14H5DS159502, Randleman NC. AutoCheck score 3 (below 55-72 range), 25 owners, title check 'Minor Issue' per eBay report summary. Nov 30: browser pass shows it active at $44,999 with 1 bid, ending Mon Dec 7 at 10:58 AM AZ; a WebFetch copy the same morning still showed $44,999 or Best Offer with no bids, so the bid/end status isn't confirmed.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-11-18T08:30:57-07:00",
-      "id": "k10-256"
-    },
-    {
       "year": 1980,
       "make": "Chevrolet",
       "model": "K10",
@@ -6687,50 +6594,6 @@
       "valueRating": "pricey",
       "firstSeen": "2026-11-25T08:42:03-07:00",
       "id": "k10-270"
-    },
-    {
-      "year": 1984,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Scottsdale regular cab 4x4",
-      "engine": "V8 crate engine (displacement/brand not stated)",
-      "transmission": "Automatic",
-      "price": 30900,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": 108315,
-      "mileageNote": "108,315 shown; not stated as actual",
-      "location": "Statesville, NC",
-      "state": "NC",
-      "lat": 35.7826,
-      "lng": -80.8873,
-      "source": "eBay Motors (AP Vintage Motors, dealer/broker, stock AP1705)",
-      "url": "https://www.ebay.com/itm/227630805683",
-      "imageUrl": "https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.jpg",
-      "imageUrls": [
-        "https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.jpg",
-        "https://i.ebayimg.com/images/g/Ao8AAeSwCclqert7/s-l1600.jpg",
-        "https://i.ebayimg.com/images/g/mnsAAeSwnu5qert7/s-l1600.jpg",
-        "https://i.ebayimg.com/images/g/gTcAAeSwO2lqert7/s-l1600.jpg",
-        "https://i.ebayimg.com/images/g/mnoAAeSwnu5qert7/s-l1600.jpg",
-        "https://i.ebayimg.com/images/g/wwcAAeSwJgVqert7/s-l1600.jpg"
-      ],
-      "condition": [
-        "Cardinal Red, red interior",
-        "Factory A/C, power windows/locks, sliding rear glass",
-        "Rally wheels, 33in MT tires, bedliner",
-        "Clean title per eBay"
-      ],
-      "redFlags": [
-        "Unspecified crate V8, no build details",
-        "Broker sale; A/C, gauges and electrical not guaranteed",
-        "No rust disclosure; inspect cab corners, rockers, floors",
-        "Deposit terms inconsistent ($250 vs $500 non-refundable), $499 doc fee, firm price"
-      ],
-      "notes": "VIN 1GCEK14H0EF342980. BIN $30,900, no offers. Comps: BaT 1984 K10 Silverado $29,500 (10/2/26); C&B 1984 K10 $20,750. Update Dec 2: relisted on eBay as item 227642052820 (https://www.ebay.com/itm/227642052820), same $30,900 BIN, 108,315 mi; no price change. Dec 3: relisted on eBay again as item 227643394594 (https://www.ebay.com/itm/227643394594), same $30,900 classified, 108,315 mi, VIN 1GCEK14H0EF342980, clean title, shipping included in the lower 48; no price change.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-11-25T08:42:03-07:00",
-      "id": "k10-271"
     },
     {
       "year": 1978,
@@ -7259,7 +7122,7 @@
         "vinyl bench"
       ],
       "redFlags": "Sold as-is, all sales final, no dealer financing. True mileage unknown (TMU). Upper paint has several touch-ups. 'Most every gauge' works, so expect a gauge or two not working. South Dakota truck: verify the rust-free claim on cab corners, rockers, bed floor and frame.",
-      "notes": "New Dec 2 (CC-2131472). VIN 1GTEK14L1FJ510242 (K = 4WD). Also posted on Hagerty Marketplace as a classified at $33,900 (https://www.hagerty.com/marketplace/classified/1985-GMC-K1500/111175f9-b852-405b-ae51-f839b833d7b2). Pederson also has k10-49 (1987 V10) and k10-176 (1970 K20). Comps: BaT 1985 GMC K1500 Sierra Classic 350 sold $17,000 (11/16/26) and $15,500 (11/4/26); BaT 1986 GMC K1500 Sierra Classic bid to $32,500 (9/22/26, not sold); BaT 1977 K10 sold $28,500 (11/29/26). Asks: k10-72 B&B 1985 GMC K1500 $31,950, k10-33 1985 GMC K1500 $33,995. Fair is about $22-27k for a driver-grade 130k-mile short bed. Pricey at $33,995.",
+      "notes": "New Dec 2 (CC-2131472). VIN 1GTEK14L1FJ510242 (K = 4WD). Also posted on Hagerty Marketplace as a classified at $33,900 (https://www.hagerty.com/marketplace/classified/1985-GMC-K1500/111175f9-b852-405b-ae51-f839b833d7b2). Pederson also has k10-49 (1987 V10) and k10-176 (1970 K20). Comps: BaT 1985 GMC K1500 Sierra Classic 350 sold $17,000 (11/16/26) and $15,500 (11/4/26); BaT 1986 GMC K1500 Sierra Classic bid to $32,500 (9/22/26, not sold); BaT 1977 K10 sold $28,500 (11/29/26). Asks: k10-72 B&B 1985 GMC K1500 $31,950, k10-33 1985 GMC K1500 $33,995. Fair is about $22-27k for a driver-grade 130k-mile short bed. Pricey at $33,995. Dec 9: also on Hemmings (https://www.hemmings.com/classifieds/listing/1985-gmc-tea-sd-2981237, listed Dec 1, $33,995 per Hypercars); TMU (odometer 30,252, turned over), newer GM crate 350, lower body repainted last year. No price change.",
       "valueRating": "pricey",
       "firstSeen": "2026-12-02T08:36:45-07:00",
       "id": "k10-285"
@@ -7366,7 +7229,7 @@
         "build records"
       ],
       "redFlags": "Has a reserve (not No Reserve). Heavily modified big-lift show/street build on 40s, not an original truck. 5.0 V8 is a retrofit and true mileage is unknown (Carfax rollover and inconsistency notes). Passenger door refinished per the dealer. 20in wheels + 40in tires are hard on steering and axles; budget for a careful inspection.",
-      "notes": "Dec 8 AM check: bid still $25,000 (3 bids, 509 watchers). Ends Wed Dec 9 1:42 PM AZ.",
+      "notes": "Dec 9 ~8:30 AM AZ: bid still $25,000 (3 bids, 538 watchers, 3,373 views). Has a reserve. Ends TODAY Wed Dec 9 at 1:42 PM AZ (12:42 PM PT). Phase 2 / evening run: record the hammer or 'bid to' for --sold.",
       "valueRating": "fair",
       "firstSeen": "2026-12-03T08:41:19-07:00",
       "id": "k10-287"
@@ -7531,7 +7394,7 @@
       "trim": "Fleetside 4x4, two-tone white/blue, refurbished (No Reserve)",
       "engine": "5.7L (350) V8, aftermarket carburetor, Edelbrock valve covers",
       "transmission": "3-speed automatic, dual-range transfer case",
-      "price": 7000,
+      "price": 7500,
       "priceType": "bid",
       "auctionEnd": "2026-12-10T13:20:00-07:00",
       "mileage": null,
@@ -7571,7 +7434,7 @@
         "IL title in seller's name"
       ],
       "redFlags": "Early bid far below range (will rise). Repainted; refurbished by a previous owner, seller has owned it only since 2026. Mileage unknown (TMU). Aftermarket carb. Check rust in cab corners, rockers, floors and bed in the underside photos.",
-      "notes": "BaT lot #278,460, chassis CKL149F387136 (K = 4WD). Dec 8 AM check: bid still $7,000 (5 bids), 699 watchers. Ends Thu Dec 10 at 1:20 PM AZ. Likely hammer about $15-25k; BaT '77 K10 sold $28,500 (11/29).",
+      "notes": "BaT lot #278,460, chassis CKL149F387136 (K = 4WD). Bid rose $7,000 -> $7,500 (Dec 9 AM, 6 bids, 735 watchers). Ends Thu Dec 10 at 1:20 PM AZ. Likely hammer about $15-25k; BaT '77 K10 sold $28,500 (11/29).",
       "valueRating": "great",
       "firstSeen": "2026-12-04T08:43:14-07:00",
       "id": "k10-291"
@@ -7623,7 +7486,7 @@
         "dealer, 101 photos"
       ],
       "redFlags": "'New Arrival, details coming soon': no rust, frame, title or paint history yet. Mileage unknown (TMU). 700R4 is a swap (not original). Price includes Streetside's doc fee; Streetside asks retail-plus. It's in AZ, so an in-person look is easy (614 E Auto Center Dr, Mesa; 480-926-1344).",
-      "notes": "Stock 5387-PHX, VIN TKR1481548414 (K = 4WD, 1/2-ton). Also on Classic.com (dated Dec 3). Dec 4 page check: the description is still only the one-line spec list plus 'New Arrival! Details coming soon'; nothing on rust or title. Fair for a clean 350/auto short-bed driver is about $30-38k (BaT '77 K10 sold $28,500 11/29; BaT refurbished '73 K20 sold $49,000 12/3), so this is high unless the full write-up shows a fresh restoration.",
+      "notes": "Stock 5387-PHX, VIN TKR1481548414 (K = 4WD, 1/2-ton). Also on Classic.com (dated Dec 3). Dec 4 page check: the description is still only the one-line spec list plus 'New Arrival! Details coming soon'; nothing on rust or title. Fair for a clean 350/auto short-bed driver is about $30-38k (BaT '77 K10 sold $28,500 11/29; BaT refurbished '73 K20 sold $49,000 12/3), so this is high unless the full write-up shows a fresh restoration. Dec 9: also on Hemmings as '1978 GMC 4X4 Z77', Mesa AZ (https://www.hemmings.com/classifieds/listing/1978-gmc-mesa-az-2981838); same Streetside photo; Hemmings price not shown.",
       "valueRating": "pricey",
       "firstSeen": "2026-12-04T08:43:14-07:00",
       "id": "k10-292"
@@ -7765,7 +7628,7 @@
         "title says C10"
       ],
       "redFlags": "Washington title lists it as a 1977 C10 (2WD) and carries an antique brand, so a title correction may be needed even though chassis CKR147Z158609 is a K (4WD). Repainted. Stereo powers on but makes no sound. Mileage not verified. Listing doesn't discuss rust; check cab corners, rockers, floors and bed in the underside photos. Has a reserve (not No Reserve). Current bid isn't final.",
-      "notes": "Bid rose $16,000 -> $17,000 (Dec 8 AM check, 12 bids, 749 watchers). Ends Fri Dec 11 11:47 AM AZ.",
+      "notes": "Dec 9 AM: bid unchanged at $17,000 (12 bids, 789 watchers). Ends Fri Dec 11 11:47 AM AZ.",
       "valueRating": "fair",
       "firstSeen": "2026-12-05T08:41:14-07:00",
       "id": "k10-295"
@@ -8426,7 +8289,7 @@
       "trim": "Modified pickup 4x4, green, 6in Skyjacker lift (BaT, dealer consignment, No Reserve)",
       "engine": "350ci V8, Edelbrock 4-bbl, aluminum intake, MSD distributor, headers, Flowmaster dual exhaust",
       "transmission": "3-speed Turbo Hydramatic automatic, dual-range transfer case",
-      "price": 9500,
+      "price": 13500,
       "priceType": "bid",
       "auctionEnd": "2026-12-14T12:23:00-07:00",
       "mileage": null,
@@ -8466,7 +8329,7 @@
         "modified"
       ],
       "redFlags": "Title VIN is 'SD13747C06', not a GM-format 1971 VIN (should read like KE14..../CE14....), so it looks like a state-assigned or non-original VIN; BaT calls it a 'modified C10' with C/10 badging, so it may be a 2WD-to-4x4 conversion. Get the frame/door VIN and title history before bidding. TMU. Listing doesn't detail rust; check the underside photos. $425 dealer doc fee. Current bid isn't final. The grille/front clip in the photos looks like the 1969-70 style, not 1971-72 (commonly swapped, but another sign it isn't original).",
-      "notes": "BaT lot #278,911 (seller is a Mississippi dealer). Dec 8 ~8:30 AM AZ: bid $9,500 (5 bids), 604 watchers. Ends Mon Dec 14 at 12:23 PM AZ (11:23 AM PT). Comps: BaT '72 C10 4x4 conversion sold $19,500 (10/23); BaT '72 K10 454 4-spd $25,250 (11/6); BaT '70 K10 modified $45,750 (11/20). Expect roughly $15-22k given the VIN/conversion question.",
+      "notes": "BaT lot #278,911 (Mississippi dealer, No Reserve). Bid rose $9,500 -> $13,500 (Dec 9 ~8:30 AM AZ, 11 bids, 724 watchers). Ends Mon Dec 14 at 12:23 PM AZ. Comps: BaT '72 C10 4x4 conversion $19,500 (10/23); BaT '72 K10 454 4-spd $25,250 (11/6); BaT '70 K10 modified $45,750 (11/20). Expect roughly $15-22k given the VIN/conversion question.",
       "valueRating": "fair",
       "firstSeen": "2026-12-08T08:36:12-07:00",
       "id": "k10-312"
@@ -8553,6 +8416,331 @@
       "valueRating": "pricey",
       "firstSeen": "2026-12-08T08:36:12-07:00",
       "id": "k10-314"
+    },
+    {
+      "year": 1969,
+      "make": "GMC",
+      "model": "K10 (3/4-ton axles)",
+      "trim": "Short-box Stepside 4x4, red, lifted on 40in tires (Worldwide Vintage Autos, consignment dealer)",
+      "engine": "350 V8",
+      "transmission": "Automatic, 4WD",
+      "price": 25900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "eBay field shows 5,849, a 5-digit odometer on a 1969 truck; not actual miles",
+      "location": "Denver, CO",
+      "state": "CO",
+      "lat": 39.7742,
+      "lng": -104.9398,
+      "source": "eBay Motors classified (Worldwide Vintage Autos, stock WWVA1976.JF)",
+      "url": "https://www.ebay.com/itm/920229173542",
+      "imageUrl": "https://i.ebayimg.com/images/g/2BAAAeSw3v1rFv0-/s-l1600.jpg",
+      "imageUrls": [
+        "https://i.ebayimg.com/images/g/2BAAAeSw3v1rFv0-/s-l1600.jpg"
+      ],
+      "condition": [
+        "red paint, a few chips and imperfections",
+        "short-box stepside",
+        "lifted, 40in tires on alloy wheels",
+        "3/4-ton axles",
+        "front disc brakes",
+        "PS/PB",
+        "clean title"
+      ],
+      "redFlags": "VIN listed as 'OR95143', which is not a GM-format 1969 VIN (should read like KE14.../TE14...), so it is probably a state-assigned (Oregon?) number: the truck's origin as a factory K10 can't be confirmed, and the 3/4-ton axles suggest a swap or conversion. Odometer is meaningless. Heavy lift on 40s, so steering/driveline wear and highway manners need a test drive. Dealer consignment; eBay listing has no description text, only the headline.",
+      "notes": "Listed Dec 7 on eBay at $25,900 (classified, no bidding). On WWV's own list since ~Dec 3 as 'Call For Price' (WWVA1976.JF); this is the first posted price. Comps: WWV sold '69 K10 stepside 4x4 AZ truck ask $24,900 (CTP3331) and '69 K10 350/4-spd ask $25,900 (MHM856); BaT '72 K10 454/4-spd $25,250 (11/6); BaT '72 C10 4x4 conversion $19,500 (10/23). Fair money if the title and VIN check out; offer lower given the non-GM VIN.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-315"
+    },
+    {
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom Deluxe long-bed 4x4, silver/blue two-tone, lifted (highly original sheet metal)",
+      "engine": "Small-block V8 (VIN code H = factory 305)",
+      "transmission": "Automatic, 4WD",
+      "price": null,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Not stated by Barrett-Jackson (classic.com lists TMU)",
+      "location": "Scottsdale, AZ (Barrett-Jackson, WestWorld)",
+      "state": "AZ",
+      "lat": 33.6386,
+      "lng": -111.8865,
+      "source": "Barrett-Jackson (Scottsdale 2027, No Reserve)",
+      "url": "https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305985",
+      "imageUrl": "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305985/Front_3-4_Web.jpeg",
+      "imageUrls": [
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305985/Front_3-4_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305985/Rear_3-4_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305985/Interior_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305985/Engine_Web.jpeg"
+      ],
+      "condition": [
+        "all original sheet metal (per BJ)",
+        "original engine-bay paint",
+        "lifted",
+        "chrome American Racing wheels",
+        "new mud-terrain tires",
+        "new exhaust",
+        "reupholstered bench",
+        "bed liner",
+        "PS/PB"
+      ],
+      "redFlags": "Auction lot, not a buy-now ad: crosses the block at Barrett-Jackson Scottsdale, Jan 23-31, 2027 (day/lot number not posted yet). No Reserve, no estimate; add the buyer's premium. VIN 1GCEK14H5FJ161341: 8th digit H = 5.0L 305 V8 from the factory (BJ only says 'small-block'). No mileage, rust, or A/C info.",
+      "notes": "BJ lot ID 305985, status 'Available', newly docketed (not on yesterday's docket check). Closest-to-original of today's BJ adds. Comps: BJ 2026 lot 147.1 '85 K10 350/T400 6in lift sold $35,200; BJ Jan 2025 '87 K10 Silverado TBI 4in lift $42,900; BaT '87 V10 Custom Deluxe No Reserve $10,000 (11/18). Likely ~$25-38k hammer plus premium.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-316"
+    },
+    {
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom short-bed 4x4, Ruby Red repaint, 20in wheels / 35in tires",
+      "engine": "350ci V8 (per BJ; VIN code H = factory 305)",
+      "transmission": "3-speed automatic, 4WD",
+      "price": null,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Not stated by Barrett-Jackson (classic.com lists TMU)",
+      "location": "Scottsdale, AZ (Barrett-Jackson, WestWorld)",
+      "state": "AZ",
+      "lat": 33.6386,
+      "lng": -111.8865,
+      "source": "Barrett-Jackson (Scottsdale 2027, No Reserve)",
+      "url": "https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305608",
+      "imageUrl": "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305608/Front_3-4_Web.jpeg",
+      "imageUrls": [
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305608/Front_3-4_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305608/Rear_3-4_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305608/Interior_Web.jpeg",
+        "https://barrettjacksoncdn.azureedge.net/staging/carlist/items/fullsize/cars/305608/Engine_Web.jpeg"
+      ],
+      "condition": [
+        "new custom Ruby Red paint",
+        "20in black wheels, 35x12.50R20 tires",
+        "custom seat, matching door panels, maroon carpet",
+        "short bed"
+      ],
+      "redFlags": "Auction lot, not a buy-now ad: crosses the block at Barrett-Jackson Scottsdale, Jan 23-31, 2027 (day/lot number not posted yet). No Reserve, no estimate; add the buyer's premium. AutoCheck shows accidents reported 10/18/1998 and 08/06/2001. VIN 1GCEK14H7FF358756 has engine code H (305), yet BJ says 350, so the engine is likely a replacement. Thin description: no lift spec, mileage, or rust info.",
+      "notes": "BJ lot ID 305608, status 'Available'. Street-style build on 20s. Comps: BJ 2026 '85 K10 350/T400 6in lift $35,200; BJ 2026 '83 K10 5.3 LS 4in lift $33,000. Two accident records should hold it to ~$22-32k.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-317"
+    },
+    {
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K20 (3/4-ton)",
+      "trim": "Silverado Camper Special + Sequoia pkg 4x4, two-tone Light Blue/Midnight Blue (BaT, private, reserve)",
+      "engine": "6.2L diesel V8",
+      "transmission": "3-speed automatic, dual-range transfer case",
+      "price": 18500,
+      "priceType": "bid",
+      "auctionEnd": "2026-12-15T14:03:00-07:00",
+      "mileage": null,
+      "mileageNote": "Odometer shows 58k (5-digit); Carfax notes a potential rollover (July 2014), total mileage unknown",
+      "location": "Fox Island, WA",
+      "state": "WA",
+      "lat": 47.2515,
+      "lng": -122.629,
+      "source": "Bring a Trailer (private party, Montana title)",
+      "url": "https://bringatrailer.com/listing/1984-chevrolet-k20-pickup-12/",
+      "imageUrl": "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7046-scaled-90ae745577f58e9fd0bc62fb67e15518.jpg",
+      "imageUrls": [
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7046-scaled-90ae745577f58e9fd0bc62fb67e15518.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7020-scaled-2e6387f9abb399ff8729aa2e3f30f6c8.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7045-scaled-f0b5f0846473c9aa0f65f3709d74e5f7.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7044-scaled-d465fc99c8a0d46339df3f3108ce6e25.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7043-scaled-98d8f75b60f8047fd0077d71c04c5af9.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7042-scaled-04c047ff078f2dc9bd2c0d7f5ea9ef4b.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7041-scaled-86010e3de012567de967e156db7ce876.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7021-scaled-77a9e74eaaddc443f957648c2d35f89b.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7039-scaled-9c78c1e6cc3c03137811441817f33e13.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7037-scaled-6b3e718781aee03cef889257cf60ffa2.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7018-scaled-df4ef1e16fb7230d7981fe4485263cf2.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7036-scaled-2907a9e920d3d5f25f40ed652cfa507b.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7172-scaled-81dfa720f63c1400aaed3eb26cc26f75.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7170-scaled-e66073a2caece04cab93a8a9bee6840a.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_7049-scaled-66a59a072456b0fa5a321b777ad3bd8f.jpg"
+      ],
+      "condition": [
+        "refurbished before 2023",
+        "repainted factory two-tone ~4 years ago",
+        "blue interior refreshed",
+        "suspension lift, Rough Country shocks",
+        "Warn manual hubs",
+        "dual tanks",
+        "A/C, cruise, power windows/locks",
+        "17in alloys",
+        "fluids changed (engine, trans, t-case)"
+      ],
+      "redFlags": "3/4-ton, not a K10. Has a reserve. TMU (Carfax rollover flag). 6.2 diesel is slow and parts are getting scarce; budget glow plugs/injection pump. Montana title held in owner's name, sold on behalf of parents.",
+      "notes": "BaT lot ends Tue Dec 15 at 2:03 PM AZ (1:03 PM PT). Dec 9 ~8:30 AM AZ: bid $18,500 (4 bids), 369 watchers. Same truck (VIN 1GCGK24J6EJ144953) sold BJ Scottsdale Jan 2023 (~$39k) and BaT Mar 28 2023 for $37,250. A fair 2026 price is about $22-30k; a buy under ~$25k would be good for a sorted diesel Camper Special.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-318"
+    },
+    {
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado short bed 4x4 'Sequoia Special', white (claimed rust-free survivor)",
+      "engine": "Small-block V8 (displacement not stated)",
+      "transmission": "TH350 automatic",
+      "price": 44900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 64586,
+      "mileageNote": "64,586 claimed original (seller); not documented",
+      "location": "Las Vegas, NV",
+      "state": "NV",
+      "lat": 36.1716,
+      "lng": -115.1391,
+      "source": "Facebook Marketplace (private, seller account joined 2024)",
+      "url": "https://www.facebook.com/marketplace/item/1154407720847715/",
+      "imageUrl": "photos/k10-319/4e41916d621b.jpg",
+      "imageUrls": [
+        "photos/k10-319/4e41916d621b.jpg",
+        "photos/k10-319/0ef725b7e9d9.jpg",
+        "photos/k10-319/3286d6a790a0.jpg",
+        "photos/k10-319/079febd409eb.jpg",
+        "photos/k10-319/e6a4b159783f.jpg",
+        "photos/k10-319/d624bb2d5b79.jpg",
+        "photos/k10-319/f31869c8b5a1.jpg"
+      ],
+      "condition": [
+        "claimed survivor 'showroom condition'",
+        "3 owners",
+        "short bed",
+        "lived in SW Wyoming / S Utah, never salted (seller)",
+        "clean title (seller)",
+        "Used - Good"
+      ],
+      "redFlags": "4x4 only stated in the title; the description never mentions it, so check for a transfer case/front axle in the photos or in person. 'Original miles' isn't documented. Seller's FB account is new (2024). Facebook location is approximate. 'Sequoia Special' is a dealer/regional trim name; ask for the SPID (glovebox) sticker.",
+      "notes": "Listed ~12h before the Dec 9 morning browser pass. Price is high for a stock 305/350 driver unless it's a true low-mile survivor: BaT '84 K10 Silverado 4x4 sold $29,500 (10/2/26); BaT '87 V10 Silverado SB (No Reserve, repaint) $46,000 (11/28/26); BaT '86 GMC K1500 Sierra Classic $32,500 (8/31/26). A documented 64k-mile rust-free Silverado could justify the high $30s to ~$40k; $44,900 is an opening ask. Las Vegas is ~5 hr from Phoenix.",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-319"
+    },
+    {
+      "year": 1987,
+      "make": "Chevrolet",
+      "model": "V10 (K10)",
+      "trim": "Custom Deluxe short bed 4x4, white over blue",
+      "engine": "V8 (seller says 350/5.7; VIN engine code H = factory 305)",
+      "transmission": "Manual",
+      "price": 500,
+      "priceType": "bid",
+      "auctionEnd": "2026-12-15T17:40:00-07:00",
+      "mileage": 84369,
+      "mileageNote": "84,369 shown (5-digit odometer, not stated as actual)",
+      "location": "Portland, OR",
+      "state": "OR",
+      "lat": 45.5152,
+      "lng": -122.6784,
+      "source": "eBay Motors auction (private seller babyjordan007)",
+      "url": "https://www.ebay.com/itm/840204365468",
+      "imageUrl": "https://i.ebayimg.com/images/g/YfYAAeSw61FrDh3w/s-l1600.jpg",
+      "imageUrls": [
+        "https://i.ebayimg.com/images/g/YfYAAeSw61FrDh3w/s-l1600.jpg"
+      ],
+      "condition": [
+        "clean title (eBay)",
+        "4WD (eBay drive type)",
+        "manual transmission",
+        "short box",
+        "seller posts 123 photos"
+      ],
+      "redFlags": "RESERVE NOT MET at $500 (1 bid), so the real price is unknown. AutoCheck score 44 (below the 55-72 range for similar trucks), 5 owners, title check 'Minor Issue'. VIN 1GCEV14H3HS145708 has engine code H (305), but the listing says 350, so the engine is a swap or the listing is wrong. End time approximate: page said 'Ends in 6d 9h' at ~8:40 AM AZ Dec 9.",
+      "notes": "Auction ends about Tue Dec 15, ~5:40-6:40 PM AZ (extended bidding: bids in the last minute add 60 s). Seller has 100% feedback, 136 items sold, mostly trucks. Comps for a plain Custom Deluxe 4x4: BaT '87 V10 Custom Deluxe 4-spd (No Reserve) $10,000 (11/18/26); BaT '84 GMC K1500 High Sierra $18,000 (7/2/26); BaT '85 K1500 Sierra Classic $17,000 (11/16/26). Fair is ~$12-20k; watch where the reserve sits.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-320"
+    },
+    {
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Long bed 4x4, black over brown (modified)",
+      "engine": "305ci V8 (VIN code H)",
+      "transmission": "Automatic",
+      "price": 26900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "36,524 shown, TMU (classic.com)",
+      "location": "Mankato, MN",
+      "state": "MN",
+      "lat": 44.1636,
+      "lng": -93.9994,
+      "source": "Unique Classic Cars (dealer), via Classic.com",
+      "url": "https://www.classic.com/veh/1984-chevrolet-k10-long-bed-pickup-1gcek14h2ef3064-pJbwDgp/",
+      "imageUrl": "https://images.classic.com/vehicles/a56fce6eddc023693be8443a6809e288.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/a56fce6eddc023693be8443a6809e288.jpg"
+      ],
+      "condition": [
+        "long bed",
+        "modified (classic.com)",
+        "automatic",
+        "verified dealer"
+      ],
+      "redFlags": "Thin listing so far (posted Dec 9); no description, rust or lift details. Mileage is TMU. I couldn't find the dealer's own page (Unique's site search only turned up other '84 K10s). Minnesota truck: check cab corners, rockers, bed floor and frame for salt rust.",
+      "notes": "VIN 1GCEK14H2EF306496 (K = 4WD, H = 305). Unique Classic Cars, 2015 Bassett Dr, Mankato MN. Long beds sell for less than short beds. Comps: BaT '84 K10 Silverado $29,500 (10/2/26); Hagerty '84 K10 Custom Deluxe 4-spd $14,980 (10/14/26); BJ '83 K10 long bed 5.3 LS lifted $33,000 (1/2026). Fair is ~$18-25k for a 305 long bed, so $26,900 is a bit high; room to negotiate.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-321"
+    },
+    {
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Scottsdale regular cab 4x4",
+      "engine": "V8 crate engine (displacement/brand not stated)",
+      "transmission": "Automatic",
+      "price": 30900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 108315,
+      "mileageNote": "108,315 shown; not stated as actual",
+      "location": "Statesville, NC",
+      "state": "NC",
+      "lat": 35.7826,
+      "lng": -80.8873,
+      "source": "eBay Motors (AP Vintage Motors, dealer/broker, stock AP1705)",
+      "url": "https://www.ebay.com/itm/227652936675",
+      "imageUrl": "https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.jpg",
+      "imageUrls": [
+        "https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/DWMAAeSw-Mdqert8/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/Ao8AAeSwCclqert7/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/mnsAAeSwnu5qert7/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/gTcAAeSwO2lqert7/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/mnoAAeSwnu5qert7/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/wwcAAeSwJgVqert7/s-l1600.jpg"
+      ],
+      "condition": [
+        "Cardinal Red, red interior",
+        "Factory A/C, power windows/locks, sliding rear glass",
+        "Rally wheels, 33in MT tires, bedliner",
+        "Clean title per eBay"
+      ],
+      "redFlags": [
+        "Unspecified crate V8, no build details",
+        "Broker sale; A/C, gauges and electrical not guaranteed",
+        "No rust disclosure; inspect cab corners, rockers, floors",
+        "Deposit terms inconsistent ($250 vs $500 non-refundable), $499 doc fee, firm price"
+      ],
+      "notes": "VIN 1GCEK14H0EF342980. BIN $30,900, no offers. Comps: BaT 1984 K10 Silverado $29,500 (10/2/26); C&B 1984 K10 $20,750. Update Dec 2: relisted on eBay as item 227642052820 (https://www.ebay.com/itm/227642052820), same $30,900 BIN, 108,315 mi; no price change. Dec 3: relisted on eBay again as item 227643394594 (https://www.ebay.com/itm/227643394594), same $30,900 classified, 108,315 mi, VIN 1GCEK14H0EF342980, clean title, shipping included in the lower 48; no price change. Dec 9 RELIST: eBay item 227652936675 (classified, $30,900, 108,315 mi, same VIN, AP Vintage Motors, Statesville NC). No price change. The previously tracked item 227630805683 ended Dec 1. Same truck as ClassicCars k10-60.",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-09T08:40:44-07:00",
+      "id": "k10-322"
     }
   ],
   "comps": [
@@ -10281,6 +10469,39 @@
       "url": "https://wildaboutcarsgarage.com/vehicles/12874095-1986-GMC-Pickup/",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-08T08:36:12-07:00"
+    },
+    {
+      "id": "k10-256",
+      "year": 1983,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "4x4, custom paint and interior (Dreamsicle Orange / Carmel)",
+      "lastPrice": 44999,
+      "url": "https://www.ebay.com/itm/940073502357",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-09T08:40:44-07:00"
+    },
+    {
+      "id": "k10-123",
+      "year": 1985,
+      "make": "GMC",
+      "model": "K15",
+      "trim": "K1500 Short Bed 4x4 (6in lift)",
+      "lastPrice": 49995,
+      "url": "https://www.davisautosales.com/windowsticker/vehicle/1263841/1985_GMC_K-15_SQUAREBODY_4X4",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-09T08:40:44-07:00"
+    },
+    {
+      "id": "k10-271",
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Scottsdale regular cab 4x4",
+      "lastPrice": 30900,
+      "url": "https://www.ebay.com/itm/227630805683",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-09T08:40:44-07:00"
     }
   ]
 }
