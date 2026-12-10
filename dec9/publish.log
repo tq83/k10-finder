@@ -15,3 +15,8 @@ error: failed to push some refs to 'https://github.com/tq83/k10-finder.git'
 publish exit=1
 done: 0 listing(s) updated
 index.html updated: 198 listings, 40 comps
+Pushed d11d3ee.
+DEPLOY_NEEDED: pushed but Render hasn't deployed it. Call Render MCP trigger_deploy(serviceId="srv-db9fuhqjnfac73c5i370"), then run ./publish.sh --wait
+publish exit=3
+LIVE: https://k10-finder.onrender.com serving 198 listings, updated 2026-12-09T08:40:44-07:00
+publish --wait exit=0

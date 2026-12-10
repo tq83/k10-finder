@@ -1,0 +1,198 @@
+k10-02 | 1977 | K10 | 24995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/411180/classic-car-dealer.aspx
+k10-05 | 1986 | K10 | 29999 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2115292
+k10-06 | 1981 | K10 | 27110 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2093502
+k10-09 | 1986 | K10 | 39900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/373528/1986-Chevrolet-K10-Silverado.aspx
+k10-13 | 1981 | K10 | 22900 | ask | None | Worldwide Vintage Autos | https://www.worldwidevintageautos.com/vehicles/22273/1981-chevrolet-k10
+k10-15 | 1977 | K10 | 24000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/4469633756641975/
+k10-16 | 1984 | K10 | 38000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1087090410873322/
+k10-17 | 1981 | 1500 | 22000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1149061847791066/
+k10-20 | 1984 | K1500 | 49900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2119274
+k10-21 | 1977 | K15 | 45995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/430922/1977-GMC-K15.aspx
+k10-22 | 1978 | K10 | 22000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1378344834012638/
+k10-27 | 1967 | K10 | 35000 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2099079
+k10-28 | 1981 | K1500 | 39990 | ask | None | DMG Auto | https://dmgautoabq.com/vdp/23249222/Used-1981-GMC-CK-1500-Regular-Cab-4WD-for-sale-in-Albuquerque-NM-87123
+k10-29 | 1978 | K10 | 16500 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2107881
+k10-30 | 1985 | K10 | 24110 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2113861
+k10-31 | 1986 | K10 | 34900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2115341
+k10-33 | 1985 | K1500 | 33995 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2117210
+k10-34 | 1986 | K1500 | 24900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2118612
+k10-37 | 1970 | K10 | 28000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1086189924209177/
+k10-38 | 1986 | K10 | 30175 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2119773
+k10-40 | 1987 | Sierra 1500 (V1500) | 34900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/426359/1987-GMC-Sierra-1500.aspx
+k10-41 | 1980 | K1500 | 34900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/416658/1980-GMC-Sierra-K1500.aspx
+k10-42 | 1978 | K10 | 39900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/427040/1978-Chevrolet-K10.aspx
+k10-43 | 1968 | K10 | 23495 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/426220/1968-Chevrolet-K10.aspx
+k10-44 | 1967 | K10 | 27895 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/424125/1967-Chevrolet-Pickup.aspx
+k10-45 | 1971 | K10 | 19995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/430437/1971-Chevrolet-K10-Cheyenne.aspx
+k10-46 | 1983 | K10 | 19995 | ask | None | Rickie's Auto (dealer) | https://www.rickiesautollc.com/details/used-1983-chevrolet-ck-10-series/131311949
+k10-47 | 1975 | K15 | 35999 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2074598
+k10-48 | 1980 | K10 | 39900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/407267/1980-Chevrolet-Scottsdale.aspx
+k10-49 | 1987 | V10 | 31995 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2119897
+k10-52 | 1976 | K10 | 21495 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/428805/1976-Chevrolet-C10.aspx
+k10-54 | 1984 | K10 | 23500 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2093271
+k10-55 | 1984 | K10 | 31000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/2187080378852414/
+k10-57 | 1987 | V10 Silverado | 29500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/29014812801486365/
+k10-59 | 1977 | K10 | 34995 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2063871
+k10-60 | 1984 | K10 | 30900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2098132
+k10-61 | 1976 | Sierra Classic 1500 | 26900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2106044
+k10-62 | 1977 | Sierra Grande 15 | 24900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/1995214
+k10-64 | 1969 | K10 | 47995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/424206/1969-Chevrolet-K10.aspx
+k10-66 | 1985 | K10 | 44900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/360978/1985-Chevrolet-Silverado-K10.aspx
+k10-67 | 1978 | K1500 | 46997 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2082322
+k10-70 | 1982 | K10 | 24900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/369373/1982-Chevrolet-1500.aspx
+k10-72 | 1985 | K1500 | 31950 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1985-gmc-k1500-4x4-1gtek14h2fj504641-in-brookings-sd
+k10-73 | 1979 | K1500 | 31600 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1979-gmc-k1500-tkl149j516709-in-brookings-sd
+k10-78 | 1987 | K10 | 29500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1372429471632593/
+k10-80 | 1977 | K15 | 13500 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2119730
+k10-81 | 1978 | K10 | 27050 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1978-chevrolet-k10-ckl148f385044-in-brookings-sd
+k10-83 | 1970 | K10 | 26000 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/1996696
+k10-84 | 1981 | K1500 | 36900 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/1979365
+k10-86 | 1971 | K10 | 39995 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2093550
+k10-87 | 1968 | K10 | 49000 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2100002
+k10-88 | 1980 | K10 | 49800 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2082895
+k10-90 | 1987 | K10 | 39999 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/2134149880554210/
+k10-91 | 1983 | K10 | 30000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/964234882904088/
+k10-92 | 1974 | K10 | 26500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/2336200690460524/
+k10-93 | 1971 | K10 | 40000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1606533453668850/
+k10-96 | 1973 | K10 | 25000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/974190221794017/
+k10-98 | 1967 | K10 | 47999 | ask | None | ClassicCars.com (Gearhead Classics) | https://classiccars.com/listings/view/2120713
+k10-99 | 1985 | K10 | 26000 | ask | None | ClassicCars.com (Gateway Classic Cars) | https://classiccars.com/listings/view/2120528
+k10-100 | 1972 | K10 | 35400 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/431636/1972-GMC-K10.aspx
+k10-102 | 1970 | K10 | 35950 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1970-chevrolet-k10-ke140j140403-in-brookings-sd
+k10-103 | 1972 | K10 | 35950 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1972-chevrolet-k10-cke142s107176-in-brookings-sd
+k10-104 | 1971 | K1500 | 47550 | ask | None | B & B Auto Sales (dealer) | https://www.bnbautosales.com/inventory/used-1971-gmc-k1500-shortbox-4x4-ke134z121881-in-brookings-sd
+k10-105 | 1979 | K10 | 41499 | ask | None | Exotic Car Trader (dealer, via Carsforsale.com) | https://www.carsforsale.com/vehicle/details/125259192
+k10-107 | 1977 | K15 | 16000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1769493537672724/
+k10-109 | 1986 | K10 | 30000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1634620551771204/
+k10-110 | 1976 | K15 | 24900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/416002/1976-GMC-Sierra-Classic.aspx
+k10-111 | 1977 | K10 | 19900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/409321/1977-Chevrolet-Silverado.aspx
+k10-113 | 1986 | K10 | 18995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/419853/1986-Chevrolet-C-K10.aspx
+k10-114 | 1986 | K10 | 19900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/417314/1986-Chevrolet-Silverado-K10.aspx
+k10-115 | 1986 | K1500 | 40000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1360806895477473/
+k10-116 | 1978 | K10 | 20000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1655018779045577/
+k10-117 | 1970 | K10 | 19999 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1624246849319401/
+k10-121 | 1976 | K15 | 49000 | ask | None | Bird Imports (dealer) | https://www.birdimportstx.com/vehicle-details/used-1976-gmc-k15-truck-boerne-tx-id-63942549
+k10-124 | 1982 | K10 | 39995 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1248565/1982_CHEVROLET_C/K_10
+k10-125 | 1980 | K10 | 47995 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1238494/1980_CHEVROLET_C/K_PICKUP_1500
+k10-126 | 1973 | K10 | 39000 | ask | None | Bird Imports (dealer) | https://www.birdimportstx.com/vehicle-details/used-1973-chevrolet-k10-truck-boerne-tx-id-62526795
+k10-131 | 1984 | K10 | 39900 | ask | None | Facebook Marketplace (private) | https://www.facebook.com/marketplace/item/877252632077296/
+k10-134 | 1971 | K10 | 39995 | ask | None | Hemmings (Classics & Beyond) | https://www.hemmings.com/classifieds/listing/1971-chevrolet-k10-wayne-mi-2956897
+k10-135 | 1967 | K10 | 35000 | ask | None | Hemmings (Sierra Classics and Imports) | https://www.hemmings.com/classifieds/listing/1967-chevrolet-reno-nv-2819170
+k10-136 | 1987 | R10 | 34800 | ask | None | Davis Auto Sales | https://www.davisautosales.com/windowsticker/vehicle/1265261/1987_CHEVROLET_R10
+k10-137 | 1973 | K20 | 25950 | ask | None | B&B Auto Sales | https://www.bnbautosales.com/inventory/used-1973-chevrolet-k20-cheyenne-4x4-cky243j150151-in-brookings-sd
+k10-138 | 1979 | K10 | 40995 | ask | None | Hemmings (Exotic Car Trader) | https://www.hemmings.com/classifieds/listing/1979-chevrolet-k10-fort-lauderdale-fl-2944069
+k10-142 | 1987 | V10 (K10) | None | ask | None | Davis Auto Sales (coming soon) | https://www.davisautosales.com/windowsticker/vehicle/1266299/1987_CHEVROLET_V10
+k10-143 | 1979 | K10 | 39000 | ask | None | Fourbie Exchange (private) | https://www.fourbieexchange.com/listing/1979-chevrolet-k10-scottsdale
+k10-144 | 1973 | K10 | 33000 | ask | None | Fourbie Exchange (private) | https://www.fourbieexchange.com/listing/custom-1973-chevrolet-k10-4x4
+k10-145 | 1972 | K20 | 35000 | ask | None | Fourbie Exchange (HBS Enterprises, dealer) | https://www.fourbieexchange.com/listing/1972-chevrolet-k20-4x4
+k10-146 | 1979 | K20 | 49995 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1253826/1979_CHEVROLET_C/K_PICKUP_2500
+k10-147 | 1984 | K20 | 34900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/385064/1984-Chevrolet-Scottsdale-K20.aspx
+k10-151 | 1982 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1182668/1982-chevrolet-k10-silverado-pickup/
+k10-157 | 1986 | K25 | 26500 | ask | None | ClassicCars.com (private) | https://classiccars.com/listings/view/1915813
+k10-161 | 1975 | K20 | 34500 | ask | None | ClassicCars.com (Classic Rides and Rods, dealer) | https://classiccars.com/listings/view/2121762
+k10-163 | 1976 | K10 | 20000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/28772839099049421/
+k10-165 | 1976 | K10 | 48495 | ask | None | Streetside Classics (Atlanta) | https://www.streetsideclassics.com/vehicles/9501-atl/1976-chevrolet-k10-stepside-4x4
+k10-166 | 1987 | V10 | 48997 | ask | None | ClassicCars.com (Skyway Classics, dealer) | https://classiccars.com/listings/view/1954235
+k10-167 | 1978 | K2500 | 19995 | ask | None | Fourbie Exchange (Salem Autosports) | https://www.fourbieexchange.com/listing/1978-gmc-k2500-high-sierra-camper-special
+k10-170 | 1977 | K10 | 29900 | ask | None | GR Auto Gallery (dealer) | https://www.grautogallery.com/vehicles/b6865-k/1977-chevrolet-k-10
+k10-171 | 1981 | K1500 | 23990 | ask | None | ClassicCars.com (Route 65 Sales and Classics, dealer) | https://classiccars.com/listings/view/2123245
+k10-173 | 1967 | K10 | 43991 | ask | None | Hemmings | https://www.hemmings.com/classifieds/listing/1967-chevrolet-k10-north-east-pa-2976033
+k10-174 | 1985 | K10 | 39900 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/2879203792413750/
+k10-176 | 1970 | K20 | 33995 | ask | None | Hagerty Marketplace (Pederson's Classics, dealer) | https://www.hagerty.com/marketplace/classified/1970-Chevrolet-K20/0e78d508-6ca6-4eca-9c80-ac9eb173273d
+k10-177 | 1972 | K20 | 39500 | ask | None | Hagerty Marketplace (private party) | https://www.hagerty.com/marketplace/classified/1972-Chevrolet-K20/14ba6807-54a4-4ab0-9b5b-8936c4ee3073
+k10-180 | 1975 | K25 | 21995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/412501/1975-GMC-K25.aspx
+k10-181 | 1970 | K1500 | 41995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/387404/1970-GMC-1500.aspx
+k10-182 | 1979 | K2500 | 16995 | ask | None | Fourbie Exchange (Salem Autosports) | https://www.fourbieexchange.com/listing/1979-gmc-k2500-sierra-grande
+k10-183 | 1976 | K25 | 46500 | ask | None | ClassicCars.com (VL Classics, dealer) | https://classiccars.com/listings/view/2047259
+k10-185 | 1984 | K20 | 35000 | ask | None | ClassicCars.com (private party) | https://classiccars.com/listings/view/2117117
+k10-186 | 1970 | K25 | 45000 | ask | None | ClassicCars.com (private party) | https://classiccars.com/listings/view/1985891
+k10-187 | 1980 | K20 | 26900 | ask | None | Worldwide Vintage Autos (consignment dealer) | https://www.worldwidevintageautos.com/vehicles/22406/1980-chevrolet-k20
+k10-188 | 1979 | K10 | 36500 | ask | None | ClassicCars.com (Classic Auto Mall, consignment) | https://classiccars.com/listings/view/2123916
+k10-189 | 1985 | K10 | 46500 | ask | None | Fourbie Exchange (private party: nonprofit youth camp) | https://www.fourbieexchange.com/listing/1985-chevrolet-k10-Silverado
+k10-191 | 1971 | K10 | 39995 | ask | None | eBay Motors (Classic & Beyond Auto Gallery) | https://www.ebay.com/itm/147662620454
+k10-193 | 1984 | K10 | 29900 | ask | None | Sparky's Machines | https://sparkysmachines.com/our-cars/1984-chevrolet-k10/
+k10-203 | 1979 | K10 | 14900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/429637/1979-Chevrolet-K10-Scottsdale.aspx
+k10-204 | 1983 | K10 | 14900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/417549/1983-Chevrolet-K10.aspx
+k10-212 | 1967 | K10 | 47999 | ask | None | Carsforsale.com | https://www.carsforsale.com/vehicle/details/132569569
+k10-215 | 1977 | K20 | 18995 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/410448/1977-Chevrolet-K20.aspx
+k10-218 | 1976 | K10 | 19900 | ask | None | Fourbie Exchange (private party) | https://www.fourbieexchange.com/listing/1976-chevrolet-k-series-1
+k10-220 | 1976 | K10 | 48495 | ask | None | Hemmings | https://www.hemmings.com/classifieds/listing/1976-chevrolet-k10-lithia-springs-ga-2977185
+k10-223 | 1985 | K10 | 23900 | ask | None | Classic.com (GR Auto Gallery, dealer) | https://www.classic.com/veh/1985-chevrolet-k10-customdeluxe-short-bed-pickup-1-nO7GXEn/
+k10-224 | 1981 | K10 | 26900 | ask | None | Classic.com (GR Auto Gallery, dealer) | https://www.classic.com/veh/1981-chevrolet-k10-short-bed-pickup-1gcek14h2bf350-pgwYVOp/
+k10-225 | 1978 | K10 | 45000 | ask | None | Classic.com (private seller) | https://www.classic.com/veh/1978-chevrolet-k10-scottsdale-short-bed-pickup-ckl-pP7v2XW/
+k10-226 | 1973 | K1500 | 32000 | ask | None | Classic.com (Drive The Coast, dealer) | https://www.classic.com/veh/1973-gmc-k1500-sierra-grande-tky143f716312-nXOD574/
+k10-227 | 1980 | K1500 | 36000 | ask | None | Classic.com (The Daily Driver Classic Motors, dealer) | https://www.classic.com/veh/1980-gmc-k1500-tkl14af715462-4y1QqD4/
+k10-228 | 1971 | K10 | 29999 | ask | None | Carsforsale.com (Finley Motors, dealer) | https://www.carsforsale.com/vehicle/details/128348906
+k10-229 | 1970 | K10 | 39997 | ask | None | ClassicCars.com (Thiel Motor Sales, dealer) | https://classiccars.com/listings/view/2125286
+k10-230 | 1968 | K10 | 39900 | ask | None | CLASSIC.com (Rides Auto Sales, dealer) | https://www.classic.com/veh/1968-chevrolet-ck-pickup-1500-k10-ke148j114367-nQ9GJvn/
+k10-234 | 1976 | K1500 | 30990 | ask | None | Craigslist | https://www.craigslist.org/view/d/hays-1976-gmc-sierra-k1500-4x4-short/rE9V8Vg8tL29bCQ7rBximK
+k10-236 | 1979 | K10 | 19500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1142964134993766/
+k10-239 | 1981 | K20 | 19900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/431611/1981-Chevrolet-Scottsdale-K20.aspx
+k10-240 | 1976 | K20 | 45000 | ask | None | ClassicCars.com (Gateway Classic Cars San Antonio/Austin) | https://classiccars.com/listings/view/2113070
+k10-241 | 1970 | K20 | 44995 | ask | None | ClassicCars.com (Veit's Vettes and Collector Cars) | https://classiccars.com/listings/view/2026467
+k10-242 | 1985 | K10 | 36000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/936549639389056/
+k10-243 | 1976 | K10 | 20000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1095151700165442/
+k10-247 | 1972 | K10 | 45000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/922028987543697/
+k10-249 | 1980 | K20 | 29500 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1271812/1980_CHEVROLET_K-20
+k10-250 | 1977 | K20 | 24495 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/432447/1977-Chevrolet-K20.aspx
+k10-253 | 1977 | K20 | 25000 | ask | None | ClassicCars.com | https://classiccars.com/listings/view/2123874
+k10-254 | 1981 | K10 | 20000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/29946723918268547/
+k10-258 | 1980 | K10 | 28500 | ask | None | eBay (mcronin92) | https://www.ebay.com/itm/227621948070
+k10-259 | 1970 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1187064/1970-chevrolet-k10-cst-pickup/
+k10-260 | 1983 | Sierra 1500 | 42500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1991347678969909/
+k10-261 | 1985 | K10 | 39995 | ask | None | Craigslist (Diesel of Houston, dealer) | https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/xgqk1erl8RGv1KZ8AoT0_Q
+k10-262 | 1971 | K10 | 50495 | ask | None | eBay Motors | https://www.ebay.com/itm/940112728655
+k10-264 | 1983 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1185488/1983-chevrolet-k10-pickup/
+k10-266 | 1980 | K10 | 35000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1755903148835705/
+k10-267 | 1977 | K1500 | 29500 | ask | None | CLASSIC.COM (Creekwood Motor Company, dealer) | https://www.classic.com/veh/1977-gmc-k1500-sierra-grande-tkr147z522992-4VDYlvW/
+k10-269 | 1971 | K10 | 39999 | ask | None | Facebook Marketplace (listed on behalf of The Brubaker Collection) | https://www.facebook.com/marketplace/item/2408889663217411/
+k10-270 | 1986 | K1500 | 39995 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1272967/1986_GMC_K1500_SQUAREBODY_4X4
+k10-273 | 1978 | K10 | None | ask | None | Mecum Auctions | https://www.mecum.com/lots/1186141/1978-chevrolet-k10-cheyenne-pickup/
+k10-274 | 1985 | K10 | None | ask | None | Mecum Auctions | https://www.mecum.com/lots/1180759/1985-chevrolet-k10-pickup/
+k10-276 | 1975 | K10 | 21000 | ask | None | Craigslist | https://www.craigslist.org/view/d/colorado-springs-1975-chevy-silverado/qDNW89snePPhL1hwjgLWDi
+k10-277 | 1986 | K10 | 25000 | ask | None | eBay Motors (private seller gonecamaro69) | https://www.ebay.com/itm/147703276739
+k10-278 | 1983 | K10 | 49995 | ask | None | eBay Motors (Fast Lane Classic Cars, dealer) | https://www.ebay.com/itm/820411354064
+k10-279 | 1970 | K10 | 50000 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/1441391664368531/
+k10-280 | 1986 | K10 | 18500 | ask | None | Facebook Marketplace | https://www.facebook.com/marketplace/item/4601145220206502/
+k10-281 | 1984 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1181996/1984-chevrolet-k10-custom-pickup/
+k10-282 | 1980 | K10 | 31900 | ask | None | ClassicCars.com (Worldwide Vintage Autos, consignment dealer, stock MHM4400) | https://classiccars.com/listings/view/2130896
+k10-283 | 1971 | K10 | 35000 | ask | None | ClassicCars.com (private seller) | https://classiccars.com/listings/view/2130153
+k10-284 | 1972 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1181937/1972-chevrolet-k10-pickup/
+k10-285 | 1985 | K1500 | 33995 | ask | None | ClassicCars.com (Pederson's Classics, dealer, stock R510242) | https://classiccars.com/listings/view/2131472
+k10-286 | 1987 | V10 | 49000 | ask | None | ClassicCars.com (Gateway Classic Cars of Milwaukee, dealer, stock 1883-MWK) | https://classiccars.com/listings/view/2127955
+k10-287 | 1986 | K10 | 25000 | bid | 2026-12-09T13:42:00-07:00 | Bring a Trailer (dealer consignment, reserve) | https://bringatrailer.com/listing/1986-chevrolet-k10-pickup-33/
+k10-288 | 1977 | K20 | 29995 | ask | None | Davis Auto Sales (dealer) | https://www.davisautosales.com/windowsticker/vehicle/1273409/1977_CHEVROLET_K-20_SQUAREBODY_4X4
+k10-289 | 1979 | K2500 | 19900 | ask | None | Classic Car Deals | https://www.classiccardeals.com/Listing/428370/1979-GMC-Sierra-Pickup.aspx
+k10-290 | 1986 | K10 | 40110 | ask | None | ClassicCars.com (GR Auto Gallery) | https://classiccars.com/listings/view/2134143
+k10-291 | 1979 | K10 | 7500 | bid | 2026-12-10T13:20:00-07:00 | Bring a Trailer (private party, No Reserve) | https://bringatrailer.com/listing/1979-chevrolet-k10-pickup-24/
+k10-292 | 1978 | K15 | 45495 | ask | None | Streetside Classics (dealer) | https://www.streetsideclassics.com/vehicles/5387-phx/1978-gmc-k-15-4x4-z77
+k10-293 | 1982 | K10 | 21500 | ask | None | Facebook Marketplace (private) | https://www.facebook.com/marketplace/item/3065491263790689/
+k10-294 | 1983 | K10 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1185725/1983-chevrolet-k10-silverado-pickup/
+k10-295 | 1977 | K10 | 17000 | bid | 2026-12-11T11:47:00-07:00 | Bring a Trailer (dealer consignment, GriotsMotors) | https://bringatrailer.com/listing/1977-chevrolet-k10-pickup-21/
+k10-296 | 1987 | K10 (V1500) | 39950 | ask | None | PC Classic Cars (dealer) | https://www.pcclassiccars.com/inventory/1GTEV14K0HS522331
+k10-297 | 1986 | K1500 | None | ask | None | Mecum Auctions (Kissimmee 2027) | https://www.mecum.com/lots/1183334/1986-gmc-sierra-k1500-custom-pickup/
+k10-298 | 1987 | V10 | 48997 | ask | None | Fourbie Exchange (Skyway Classics, dealer) | https://www.fourbieexchange.com/listing/1987-chevrolet-v-10
+k10-299 | 1980 | K10 | 19995 | ask | None | Fourbie Exchange (Salem Autosports) | https://www.fourbieexchange.com/listing/1980-chevrolet-k10-custom-deluxe
+k10-300 | 1983 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1983-chevrolet-k10-custom-pickup-304106
+k10-301 | 1986 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1986-chevrolet-k10-pickup-305633
+k10-302 | 1972 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1972-chevrolet-k10-305843
+k10-303 | 1972 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1972-chevrolet-k10-custom-pickup-302901
+k10-304 | 1987 | K1500 (V10) | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1987-chevrolet-k1500-custom-pickup-304808
+k10-305 | 1980 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1980-chevrolet-k10-custom-pickup-304796
+k10-306 | 1978 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1978-chevrolet-k10-custom-pickup-305568
+k10-307 | 1978 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1978-chevrolet-k10-custom-pickup-305136
+k10-308 | 1985 | K1500 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-gmc-k1500-custom-pickup-304909
+k10-309 | 1986 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1986-chevrolet-k10-custom-pickup-304603
+k10-310 | 1986 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1986-chevrolet-k10-custom-pickup-305138
+k10-311 | 1985 | Sierra 1500 (K1500) | 39990 | bid | None | eBay Motors (seller vacarguys2) | https://www.ebay.com/itm/880178172017
+k10-312 | 1971 | K10 (titled/badged C10) | 13500 | bid | 2026-12-14T12:23:00-07:00 | Bring a Trailer (dealer, BaT Local Partner, No Reserve) | https://bringatrailer.com/listing/1971-chevrolet-k10-pickup-29/
+k10-313 | 1987 | Sierra 1500 (V1500) 4x4 | 11000 | ask | None | ClassicCars.com (private seller, OBO) | https://classiccars.com/listings/view/2134845
+k10-314 | 1986 | K10 | 43995 | ask | None | Davis Auto Sales (dealer) | https://www.davis4x4.com/vehicle-details/1986-chevrolet-k10-squarebody-4x4-truck-768a911948d2074595cf85783fb7ca7e
+k10-315 | 1969 | K10 (3/4-ton axles) | 25900 | ask | None | eBay Motors classified (Worldwide Vintage Autos, stock WWVA1976.JF) | https://www.ebay.com/itm/920229173542
+k10-316 | 1985 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305985
+k10-317 | 1985 | K10 | None | ask | None | Barrett-Jackson (Scottsdale 2027, No Reserve) | https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1985-chevrolet-k10-custom-pickup-305608
+k10-318 | 1984 | K20 (3/4-ton) | 18500 | bid | 2026-12-15T14:03:00-07:00 | Bring a Trailer (private party, Montana title) | https://bringatrailer.com/listing/1984-chevrolet-k20-pickup-12/
+k10-319 | 1984 | K10 | 44900 | ask | None | Facebook Marketplace (private, seller account joined 2024) | https://www.facebook.com/marketplace/item/1154407720847715/
+k10-320 | 1987 | V10 (K10) | 500 | bid | 2026-12-15T17:40:00-07:00 | eBay Motors auction (private seller babyjordan007) | https://www.ebay.com/itm/840204365468
+k10-321 | 1984 | K10 | 26900 | ask | None | Unique Classic Cars (dealer), via Classic.com | https://www.classic.com/veh/1984-chevrolet-k10-long-bed-pickup-1gcek14h2ef3064-pJbwDgp/
+k10-322 | 1984 | K10 | 30900 | ask | None | eBay Motors (AP Vintage Motors, dealer/broker, stock AP1705) | https://www.ebay.com/itm/227652936675

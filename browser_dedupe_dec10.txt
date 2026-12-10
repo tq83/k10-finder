@@ -1,0 +1,158 @@
+K10 browser pass, Thu Dec 10 2026 (read-only, no sign-in)
+
+Status: partial
+
+I covered all eight steps. A few gaps are listed at the end. Everything was read-only: no messages, bids, sign-ins or form submissions.
+
+**1) Facebook Marketplace**
+I was signed in and the radius was already 250 mi from Phoenix. I ran all five queries sorted newest first. Three new in-scope cards turned up, and I opened each one. I did not see a seller type on any of them. All three show an individual seller's name.
+
+- **1974 Chevrolet "Super Cheyenne" (Super 10), custom 4x4 short bed. Seller: Johnathan Musgrove, individual.**
+  - URL: https://www.facebook.com/marketplace/item/1714795353319723/
+  - Price: $37,500 (no "was" price). Location: Tucson, AZ. Listed 2 hours ago.
+  - Mileage: 1,234 shown, which looks like a placeholder or rebuilt-engine figure.
+  - Drivetrain: 350 V8 with a 4-speed manual. The page lists an automatic, but the description says 4-speed. It is 4WD.
+  - Condition: lifted, 35-inch mud tires on 26x15.5 polished American Force wheels, headers, aluminum intake and 4-barrel, power brakes, black bench seat, chrome bumpers.
+  - Photos (full URLs in the first 3 photo strings; I'm giving the first 4 here):
+    1. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/927679664_4712961865695894_2053206532893339020_n.jpg?stp=dst-jpg_tt6&cstp=mx1290x861&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=idgbkHWurnsQ7kNvwHPp1Os&_nc_oc=Adq-J827kKgB-3By9Yf_fkdkN3XW9vLzJ-f0Q1Rxp6uDZgL7aF4VBO8WkHSCkOuoYMY&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=32ToyrAy2X2oRVqi0aOiyw&_nc_ss=7b3a8&oh=00_AQW3VejQ9LKRFooN6ivWlDzbVqSXpRAY22rGnAAfCiB6nw&oe=6B2093D0
+    2. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/939179095_4712941282364619_4926018141691771971_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=eGmOYNR-JK0Q7kNvwHplt_h&_nc_oc=AdqNUe8a2L72NotykJTeLZU4zfxS5QA89InJb87M3DfdWCsnpVzwT3rWwr0K1dPZBRk&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=32ToyrAy2X2oRVqi0aOiyw&_nc_ss=7b3a8&oh=00_AQW87aBH1VL_aJR-AOwQasFN0WrzNB6VOsG6xrGU-bMkIA&oe=6B20A3E8
+    3. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/943866412_4712941272364620_8014546042133025155_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1874&ctp=s960x960&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=Sq73d7fxgPQQ7kNvwF0I4jo&_nc_oc=Adr6Uzo0vyDMGfMne7NfouEg2INkx9_vIRcTz4GBI7YOiv0ow6SlHeRjcFhmmU2qVp0&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=32ToyrAy2X2oRVqi0aOiyw&_nc_ss=7b3a8&oh=00_AQVTySr85YoBtMTrZCH9TO3z23WgHpMBp2O9GZwCWDcENQ&oe=6B20A277
+    4. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/954377970_4712941299031284_9057009046798700145_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=OKFjjhiwGRUQ7kNvwEv1p58&_nc_oc=AdoIomKQjI0Lyt6vhtzJBtZiMuwZSd0UmKo-DoYrmWl19_rgdxtRAVFHUmpU68NY5Hk&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=32ToyrAy2X2oRVqi0aOiyw&_nc_ss=7b3a8&oh=00_AQUauAHDNroDhqG5UaolZCRQZmsXYUBkSpVvJ8bdEyNLEA&oe=6B208DB3
+  - I captured 9 photo URLs in total. The other 5 use the same host and path pattern but have different IDs, so I haven't listed them here. I can re-pull them if you need all 9.
+
+- **1981 GMC "shortbed stepside" K10, 4x4. Seller: Ken Kuban, individual (joined Facebook in 2026).**
+  - URL: https://www.facebook.com/marketplace/item/1189198633648484/
+  - Price: $30,000 (no "was" price). Location: Phoenix, AZ. Listed 13 hours ago.
+  - Mileage: 555 shown, probably a placeholder. Manual transmission, gasoline, clean title, paid off.
+  - Engine and condition: an "HP LS carbureted" engine (the seller's wording) on 24x14 wheels and 37-inch tires. It has an oak bed and a 10-inch lift, and was just painted red. Vintage Air is not fully installed (seller says he has the parts), and the steering could use better modifications.
+  - Photos: the first 2 full URLs are below. I captured 9 in total (the last of my 10 captured strings is the seller avatar, which I excluded).
+    1. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/927679670_122124826473490130_6235697149309297254_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=l8isgbE22zgQ7kNvwGYHQLG&_nc_oc=AdoTnzU4Cah_I_g6WiV2XEmcyQVBIUo9b9kQfCZLCuk6odWSy8RhqNWLdD7SuP2Xxpg&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=MNO8Q6LryJzki8t95bf65A&_nc_ss=7b3a8&oh=00_AQUzWiK2XNzxPZzgIV7LV8KcJH4KN32tOeoINi8nRd2eqw&oe=6B208947
+    2. https://scontent-phx1-1.xx.fbcdn.net/v/t39.30808-6/953827491_122124824367490130_823511832012876190_n.jpg?stp=dst-jpg_tt6&cstp=mx1536x2048&ctp=s960x960&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=946e27&_nc_ohc=-MtD4kOKLOsQ7kNvwFn5VAQ&_nc_oc=AdoBGL9jsCn-kBvRl13tw8whg_AUR9pFEzlWYvnORD6d4JUbOUxVWYFLGU2ye1T2vHQ&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=MNO8Q6LryJzki8t95bf65A&_nc_ss=7b3a8&oh=00_AQU5DpXORYlO_IQy94nSUi3e3__qj2DY8rszixjRmFDhuw&oe=6B2083CD
+
+- **1979 Chevrolet K-10 Custom Deluxe short bed 4x4. Seller: Curt Buettner, individual (joined Facebook in 2026).**
+  - URL: https://www.facebook.com/marketplace/item/1074552849023214/
+  - Price: $28,500 OBO (no "was" price). Location: Las Vegas, NV. Listed "a day ago".
+  - Mileage: 150,000. Automatic transmission, brown. The engine isn't stated.
+  - Condition: "needs minor repairs." The seller says he has new parts to finish it. Completed work includes Yukon 4.11 gears, rebuilt front end, rear disc swap, an 8-inch Super Lift, and 37x14.50 Toyo M/T tires on Mickey Thompson wheels.
+  - Photos: the first 2 full URLs are below. I captured 8 in total.
+    1. https://scontent-phx1-1.xx.fbcdn.net/v/t39.84726-6/938282922_1527040745937982_3268051797158674285_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=GgVjIHgkHxUQ7kNvwH1zhpD&_nc_oc=Adod7_DnEGeirVtos5vAALA-2Yxl4TEaivSZxOj3ij5vivror07PKRKpexcVFSaa25c&_nc_zt=14&_nc_ht=scontent-phx1-1.xx&_nc_gid=q6mEJb_Qh9RF0KB2rNRskQ&_nc_ss=7b3a8&oh=00_AQX-7s0TNVoEAWUfXY8G9ipwrdUL0E_zTUD2C7k2-7_hHQ&oe=6B209245
+    2. https://scontent-phx1-1.xx.fbcdn.net/v/t45.5328-4/946113305_1452366819947584_3973193295978619653_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=INQ3_33Dpy4Q7kNvwFAusHr&_nc_oc=Adrs9VpI1eYyZtoILC1Ve9amPR0YWPGO-222QLzDn1fCUmKKfQv7anKhmOSPmQhxuK0&_nc_zt=23&_nc_ht=scontent-phx1-1.xx&_nc_gid=q6mEJb_Qh9RF0KB2rNRskQ&_nc_ss=7b3a8&oh=00_AQVdvJdjv2qivbH2Lg1foU04mwMYyMQ5WAVK6a-jLJOmlw&oe=6B207CC3
+
+- **Already known:** the '84 K10 Silverado in Las Vegas (item 1154407720847715) is still listed at $44,900. There is no price change, and it shows no "was" price.
+
+- **Other 1967–87 results I did not open** (out of price range, or not clearly a 4x4 pickup):
+  - 1977 GMC K10, Goodyear, $6,700 (item 1509581561144359).
+  - 1987 K20 4x4, Phoenix, $2,900 (item 2152381245642096).
+  - 1986 Chevrolet silverado, Tucson, $5,500 (was $7,000) (item 1190526056750156).
+  - 1973 Chevrolet K10, Ramona CA, $10,000 (item 2219701311958799).
+  - 1985 Chevrolet blazer, Las Vegas, $36,500 (item 2020922638865905). This is an SUV.
+  - 1972 Chevrolet blazer CST, Safford AZ, $45,000 (item 2057443241631843). This is an SUV.
+  - 1973 Chevrolet suburban, Phoenix, $17,895 (item 1462666132137165). This is an SUV.
+  - 1977 Chevrolet suburban, Taylor AZ, $15,000 (item 1731637905201794). This is an SUV.
+- **"Today's picks" leads, not opened:** a 1979 Chevrolet silverado 4x4 shortbed at $18,000 in Kingman, AZ. A 1986 Chevrolet 1500 at $48,000 and a 1987 Chevrolet 2500 at $50,000, both in Lake Havasu City. I didn't get their item IDs. A "k15" search returned nothing in range.
+
+**2) eBay item 880178172017**
+- Status: active, 1985 GMC Sierra 1500, "4x4 GM Crate Motor Just Restored".
+- Bid: US $39,990 with 0 bids. Buy It Now $49,990 (US $500 deposit required).
+- Ends: Friday (Dec 11), 10:25 AM, in about 1d 2h. Extended bidding is on.
+- Condition: used, clean title, 46,023 miles, automatic. Seller: vacarguys2 (1127 feedback, 100% positive, trusted dealer).
+
+**3) eBay search (k10 4x4, motors, newest first)**
+The result cards don't show a location (every item says "Located in United States") or an end time. Almost all are fixed price or best offer. Relevant 1967–87 Chevy/GMC K-series 4x4 pickups, in the order shown:
+- 1967 K10, $47,999 or best offer, 62,385 mi (gearheadclassics) — https://www.ebay.com/itm/257892388566
+- 1978 K-10 Custom Deluxe Stepside, $16,500 or best offer, 39,726 mi (Classic Auto Mall Morgantown) — https://www.ebay.com/itm/128240848856
+- 1978 K10 Silverado, $115,000 or best offer, 3,000 mi (out of range) — https://www.ebay.com/itm/820454206662
+- 1984 K10 Silverado 4x4 with crate V8, $30,900 classified ad, 108,315 mi (apvintagemotors) — https://www.ebay.com/itm/227652936675
+- 1969 K10 4x4 454, $42,495 or best offer, 37,249 mi (clearcoastmotors) — https://www.ebay.com/itm/900153365172
+- 1985 K-10 Squarebody 4x4, $55,000 Buy It Now, 130,220 mi (davistrucks) — https://www.ebay.com/itm/307280953952
+- 1971 K-10 4x4, $39,995 or best offer, 97,158 mi (classicsandbeyond) — https://www.ebay.com/itm/147710537337
+- 1980 K-20 4x4, $29,500 Buy It Now, 25,852 mi (davistrucks) — https://www.ebay.com/itm/307280953935
+- 1983 K10, $49,995 or best offer, 391 mi (Fast Lane Saint Charles) — https://www.ebay.com/itm/820442342909
+- 1980 C/K 1500 stepside 4x4 lifted, $47,995 or best offer, 34,584 mi (davistrucks). The card says RWD, so check it. — https://www.ebay.com/itm/307325396677
+- 1977 C/K 10, $29,900 or best offer, 350 4-speed, 33,621 mi (grautogallery) — https://www.ebay.com/itm/147714624849
+- 1987 V10 Silverado short bed 4x4, $60,000 or best offer, 82,857 mi (out of range) — https://www.ebay.com/itm/128240857755
+- 1986 K10 4WD short bed, $39,900 or best offer, 66,605 mi (GR Auto Gallery Indianapolis) — https://www.ebay.com/itm/147720854515
+- 1986 K10 4WD short bed, $34,900 or best offer, 124 mi (GR Auto Gallery Detroit) — https://www.ebay.com/itm/147722035509
+- 1981 K10 Silverado 4WD short bed, $26,900 or best offer, 5.0 V8 automatic, 67,175 mi (grautogallery) — https://www.ebay.com/itm/147718974277
+- 1970 K20 fuel-injected 4x4, $44,995 Buy It Now, 29,577 mi (callawaycary) — https://www.ebay.com/itm/940147426161
+- 1987 C/K 1500 Custom Deluxe 10 4WD short box, 350, manual, 9 bids, current bid $2,550, 84,369 mi (babyjordan007). This is the only true auction I saw, and it is below your price range. — https://www.ebay.com/itm/840204365468
+- 1983 K10 Silverado short bed 4WD, $9,995 or best offer, 74,379 mi (steves_biz) — https://www.ebay.com/itm/128214602871
+- Not relevant or out of scope: the 1972 C/K 1500 Cheyenne at $59,500 (https://www.ebay.com/itm/128238671505), a 1988 Suburban, Blazers, a Toyota pickup, and several 1999+ trucks.
+
+**4) Mecum Kissimmee 2027 (Jan 5–17), "K10" search**
+There is no price field; these are lots only. The letter prefix on each lot number is the sale day. I did not map the letters to dates.
+- Lot K287, 1972 K10 Pickup, 402 V-8, automatic — https://www.mecum.com/lots/1186745/1972-chevrolet-k10-pickup/
+- Lot J280, 1983 K10 Pickup, 502/510 hp, automatic — https://www.mecum.com/lots/1185488/1983-chevrolet-k10-pickup/
+- Lot J142, 1984 K10 Custom Pickup, custom build by John White of JB Conversions — https://www.mecum.com/lots/1181996/1984-chevrolet-k10-custom-pickup/
+- Lot F101, 1972 K10 Pickup, 350, automatic, Vintage Air — https://www.mecum.com/lots/1181937/1972-chevrolet-k10-pickup/
+- Lot L239, 1979 K10 Pickup, 383/479 hp, 4-speed — https://www.mecum.com/lots/1184772/1979-chevrolet-k10-pickup/
+- Lot L200, 1983 K10 Pickup, 540 CI, automatic — https://www.mecum.com/lots/1184853/1983-chevrolet-k10-pickup/
+- Lot K318, 1970 K10 CST Pickup, 350, automatic — https://www.mecum.com/lots/1187064/1970-chevrolet-k10-cst-pickup/
+- Lot K112, 1983 K10 Silverado Pickup, V-8, automatic, A/C — https://www.mecum.com/lots/1185725/1983-chevrolet-k10-silverado-pickup/
+- Lot J127, 1982 K10 Silverado Pickup, 9,825 miles, factory A/C — https://www.mecum.com/lots/1182668/1982-chevrolet-k10-silverado-pickup/
+
+**5) Barrett-Jackson 2027 Scottsdale (Jan 23–31)**
+The docket search works, but lot numbers are not assigned yet ("Lot Numbers are Being Assigned"). So I could not confirm a Lot 1085. The only 1979 K10 Custom is https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1979-chevrolet-k10-custom-pickup-306112. It has a 454 big-block, TH350 automatic, NP205 transfer case, 4WD, a 4-inch lift, and is two-tone red and white. It shows no lot number. All URLs below are prefixed with https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/
+
+K10 pickups:
+- 1986-chevrolet-k10-custom-pickup-305085 (Gen 5 engine)
+- 1986-chevrolet-k10-custom-pickup-304603 (5.3L)
+- 1986-chevrolet-k10-custom-pickup-305138
+- 1986-chevrolet-k10-pickup-305633 (350)
+- 1985-chevrolet-k10-custom-pickup-304426 (650 hp)
+- 1983-chevrolet-k10-custom-pickup-304106 (350)
+- 1980-chevrolet-k10-custom-pickup-304796 (454)
+- 1979-chevrolet-k10-custom-pickup-306112 (454)
+- 1978-chevrolet-k10-custom-pickup-305568
+- 1978-chevrolet-k10-custom-pickup-305136 (383)
+- 1972-chevrolet-k10-custom-pickup-305515, -306052, -302901, -304574, -305982, -305821
+- 1971-chevrolet-k10-custom-pickup-305087, -303879, -305343
+- 1970-chevrolet-k10-custom-pickup-302048, -304267
+- 1970-chevrolet-k10-cheyenne-super-custom-pickup-304651
+- 1967-chevrolet-k10-custom-pickup-304609
+
+K1500 and K20 pickups:
+- 1987-chevrolet-k1500-custom-pickup-304808
+- 1986-gmc-k1500-custom-pickup-304601
+- 1985-gmc-k1500-custom-pickup-304909
+- 1984-gmc-k1500-custom-pickup-304945
+- 1977-gmc-k1500-custom-pickup-305489
+- 1972-gmc-k1500-custom-pickup-305199
+- 1976-chevrolet-k20-custom-pickup-304284
+- 1972-chevrolet-k20-custom-pickup-306054
+
+Other trucks that came up:
+- 1992-gmc-sierra-k2500-pickup-305604
+- 1982-gmc-sierra-3500-custom-flatbed-truck-306124
+- 1986-chevrolet-silverado-custom-pickup-sleeperado-304248
+
+K5 Blazers (SUVs, 18 listed): 1988 (-304742), 1987 (-304663), 1986 (-304367), 1985 (-304869 and -304065), 1984 (-304067), 1984 K10 Blazer (-305904, shown under the "K10" search), and 1969–72 K5s, including 1972 -303943, -303922, -305379, -304916, -305503, -304438, -303920.
+
+**6) Unique Classic Cars (Mankato, MN), current inventory**
+I found no K-series 4x4 truck in 1967–87. The nearest are:
+- 1972 Chevrolet Cheyenne K10 Custom, 454, TH350, 44,626 mi, $64,900 (over budget; the title says K10, so likely 4x4, not checked) — https://www.uniqueclassiccars.com/vehicles/6838/1972-chevrolet-cheyenne-k10-custom
+- Several 2WD C10s, for example 1969 C10 longbox $19,900, 1972 C10 Custom Deluxe $29,900 (live auction), and 1972 C10 Custom Cab $36,900.
+- 1968 GMC C20 Camper Special, $16,900 (2WD) — https://www.uniqueclassiccars.com/vehicles/7372/1968-gmc-c20-camper-special
+
+**7) Gateway Classic Cars**
+Gateway's search is fuzzy, so the "K10" and "K20" queries returned some non-trucks. The K-series 4x4 trucks it showed:
+- 1985 Chevrolet K10, $26,000, Philadelphia showroom, stock #2161-PHY — https://www.gatewayclassiccars.com/vehicles/phy/2161/1985-chevrolet-k10
+- 1972 Chevrolet K10, $49,000, Philadelphia showroom, stock #2140-PHY — https://www.gatewayclassiccars.com/vehicles/phy/2140/1972-chevrolet-k10
+- 1968 Chevrolet K10, $49,000, St. Louis showroom, stock #10050-STL, "clean blue, classic V8" — https://www.gatewayclassiccars.com/vehicles/stl/10050/1968-chevrolet-k10
+- 1964 Chevrolet K20, $58,000, Milwaukee showroom, 350, 4-speed 4x4 (outside the 1967–87 range) — https://www.gatewayclassiccars.com/vehicles/mwk/1913/1964-chevrolet-k20
+
+I found no Scottsdale showroom K-series truck. The "Chevrolet truck 4x4" query returned nothing, so I did not browse the Trucks category.
+
+**8) Fast Lane (fastlanecars.com, all 5 pages, about 150 vehicles)**
+1967–87 Chevy trucks:
+- 1983 Chevrolet K-10, "Vortec-swapped short bed K10", $49,995 — https://www.fastlanecars.com/vehicles/4694/1983-chevrolet-k-10. This is the only K-series 4x4.
+- 1987 Chevrolet C10 Custom, square body, fuel-injected 350, $44,995 (likely 2WD) — https://www.fastlanecars.com/vehicles/4651/1987-chevrolet-c10
+- 1979 Chevrolet C10 Stepside, V8 5-speed, $34,995 (2WD) — https://www.fastlanecars.com/vehicles/4681/1979-chevrolet-c10-stepside
+- 1970 C10 short bed, $69,995 (over budget) — https://www.fastlanecars.com/vehicles/4599/1970-chevrolet-c10-short-bed
+- 1971 C10 short bed, $57,995 (over budget) — https://www.fastlanecars.com/vehicles/4592/1971-chevrolet-c10-short-bed
+
+**Gaps**
+- I did not open any listings on the dealer or auction sites for photos, since the task only asked for photos on listings I opened, and I opened only the three Facebook ones.
+- The Mecum lot days (letter-to-date mapping) were not captured.
+- Gateway showed no Scottsdale/Phoenix-showroom K-series truck, but only because the search is fuzzy and I did not check the Trucks category.
+- I saw no captcha or bot wall on any site.
