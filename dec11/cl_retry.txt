@@ -1,0 +1,265 @@
+SHORT2 bakersfield k10 0
+SHORT2 bakersfield k-10 0
+SHORT2 bakersfield squarebody 0
+SHORT2 imperial k1500 0
+SHORT2 stgeorge k-10 0
+SHORT2 saltlakecity k1500 0
+SHORT2 denver v10 4x4 0
+SHORT2 denver k5 pickup 0
+SHORT2 denver k15 0
+NEW   bakersfield | 2013 Ford E350 12-Passenger Cargo Van RV Camper Bus Loaded 1-Ton 76,000 MILES! | $15,995 | https://www.craigslist.org/view/d/corona-2013-ford-passenger-cargo-van-rv/4wbfz3PVWV7bUKk1Hpy4Xa
+NEW   bakersfield | 2014 Ford F250 Utility Service Work Truck Ladder Rack Ex-Gov Tow Pkg 56,000 MILE | $15,995 | https://www.craigslist.org/view/d/corona-2014-ford-f250-utility-service/pjudfQnMHfThdb5cnhGQX3
+NEW   bakersfield | 2015 Ford F250 Utility Liftgate Service Work Truck Ex-City Two Pkg 32,000 MILES! | $17,995 | https://www.craigslist.org/view/d/corona-2015-ford-f250-utility-liftgate/hEhoPiWgnmY7H3kkr8tBWd
+NEW   bakersfield | Ford F350 Stakebed Liftgate Utility Service Truck Flatbed Ex-Gov 17,000 MILES | $19,995 | https://www.craigslist.org/view/d/corona-ford-f350-stakebed-liftgate/vHWP1CEKGh7mNfcPtm4rQX
+NEW   bakersfield | 2005 Ford E-350 XLT 4x4 Van | $16,500 | https://www.craigslist.org/view/d/bakersfield-2005-ford-350-xlt-4x4-van/ksbH7QrgjVCSjjrQLxqJ9b
+NEW   bakersfield | 2000 ford excursion limited v10 | $18,000 | https://www.craigslist.org/view/d/bakersfield-2000-ford-excursion-limited/3oVsAZeeqqAW7NwWH6fvnn
+NEW   bakersfield | 2003 Ford F450 V10 Welder Utility w/27K LOW MILES | $19,600 | https://www.craigslist.org/view/d/bakersfield-2003-ford-f450-v10-welder/iV8YiYF2xysaERtdNk5qTe
+NEW   bakersfield | 2006 Ford F-350 S.D. N/A | $27,900 | https://www.craigslist.org/view/d/north-hills-2006-ford-350-sd-a/av5Joxjp8RGgFs9B-5G32Q
+NEW   bakersfield | 2004 Ford F-550 S.D. Bucket Truck N/A | $27,900 | https://www.craigslist.org/view/d/north-hills-2004-ford-550-sd-bucket/kpROixjp8RGdTJeiiYtwZw
+NEW   bakersfield | 2008 Ford F-450 S.D. Gravel Dump Truck N/A | $34,900 | https://www.craigslist.org/view/d/north-hills-2008-ford-450-sd-gravel/MgW2nBHp8RGEiYOs5wgWeA
+NEW   bakersfield | 2020 GMC Sierra 1500 | $20,970 | https://www.craigslist.org/view/d/elk-grove-2020-gmc-sierra-1500/oJQv0-Lx8RGd-eUUM12TBw
+NEW   bakersfield | 2012 Ford F350 Turbo Diesel 4X4 Dually Cab & Chassis w/107K LOW MILES | $28,000 | https://www.craigslist.org/view/d/bakersfield-2012-ford-f350-turbo-diesel/5mkQUPaXpmHGSx4kUEGDQb
+NEW   bakersfield | 2021 Chevrolet Silverado DUALLY 3500HD LT Truck Diesel 4x4 4WD Chevy | $48,710 | https://www.craigslist.org/view/d/covina-2021-chevrolet-silverado-dually/JN2W8J3q8RGgB_vc3eV_Ig
+NEW   bakersfield | 2020 Chevrolet Silverado 1500 4x4 4WD Chevy LT Trail Boss Truck | $33,485 | https://www.craigslist.org/view/d/covina-2020-chevrolet-silverado-x4-4wd/GuYd0pXq8RGLnYFNK7qgzQ
+NEW   bakersfield | 2019 Chevrolet 2500 Utility 4x4 6.0L Flex fuel, Air compressor, tool  | $32,995 | https://www.craigslist.org/view/d/garden-grove-2019-chevrolet-2500/8qvUQgzm8RGMP97BQ8aNBA
+NEW   bakersfield | 2017 Chevrolet Silverado 3500HD LTZ 4x4 4dr Crew Cab SRW | $26,970 | https://www.craigslist.org/view/d/elk-grove-2017-chevrolet-silverado/mO969Pfl8RGgJob0w2oFdA
+NEW   bakersfield | 2021 CHEVROLET SILVERADO LT, 4 X 4,LOW61800Mls,REAL XLNT CONDITIONS. | $19,995 | https://www.craigslist.org/view/d/bakersfield-2021-chevrolet-silverado-lt/kZmvxjpjCXqZYKxMyivswf
+KNOWN bakersfield | Chevy Silverado | $31,000 | https://www.craigslist.org/view/d/nipomo-chevy-silverado/rE7QTLcDxqHhPmiYLbgW45
+NEW   bakersfield | 2023 ISUZU NQR NPR HD CHEVROLET 4500 XD COE 14 FT MOVING BOX TRUCK | $35,000 | https://www.craigslist.org/view/d/bakersfield-2023-isuzu-nqr-npr-hd/g3KudJKjDEtLPLbeAKKrEG
+NEW   bakersfield | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/mOUNtrPf8RGif_KkJg5QEA
+NEW   bakersfield | 2021 Chevrolet Silverado 2500 4x4 4WD Chevy LIFTED DIESEL TRUCK  3 LIFT 37 TIRE  | $46,788 | https://www.craigslist.org/view/d/scottsdale-2021-chevrolet-silverado-x4/is2IV5Xf8RG1xJ1hycYVYw
+NEW   bakersfield | ▲1970 CHEVROLET EL CAMINO CUSTOM *502 BIG-BLOCK V8* 700R4 3.73 POSI | $39,995 | https://www.craigslist.org/view/d/san-luis-obispo-1970-chevrolet-el/2cC2NYmE3jURuabuEKzNiT
+NEW   bakersfield | 2024 Chevrolet Silverado 1500 Crew Cab RST | $19,500 | https://www.craigslist.org/view/d/saint-paul-2024-chevrolet-silverado/EAkoe0Pk8RGlmJBqalBLYw
+NEW   bakersfield | 2020 GMC Sierra 1500 Elevation 4x4 4dr Crew Cab 5.8 ft. SB | $20,970 | https://www.craigslist.org/view/d/elk-grove-2020-gmc-sierra-1500/tmNm9Pfl8RGRw5asboI8Hw
+NEW   saltlakecity | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/salt-lake-city-2002-ford-f250-4x4-v10/1gJsHj3p8RGQ_cuIIrAoOA
+NEW   saltlakecity | 2001 FORD EXCURSION LIMITED V10 1-OWNER 52K 0-RUST 2000 2002 2003 2005 | $37,997 | https://www.craigslist.org/view/d/salt-lake-city-2001-ford-excursion/Yvd8ykDz8RG5XtqOc0L7hg
+NEW   saltlakecity | 2003 Ford F450 V10 Welder Utility w/27K LOW MILES | $19,600 | https://www.craigslist.org/view/d/bakersfield-2003-ford-f450-v10-welder/dZMrY1vZhMdbx2gWjdEXbr
+NEW   saltlakecity | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/salt-lake-city-2007-gmc-sierra-2500hd/FJNMS0Pp8RGkUOu6RI_rUA
+NEW   saltlakecity | 2017 GMC 1500 Crew Cab Denali 4WD 6.2 Liter V8 | $22,990 | https://www.craigslist.org/view/d/park-city-2017-gmc-1500-crew-cab-denali/km71ihqQ491rDykSgpqScV
+KNOWN saltlakecity | GMC 2500HD Classic | $30,000 | https://www.craigslist.org/view/d/moscow-gmc-2500hd-classic/1tJrLZo8ubJygi5xtxLxPD
+NEW   saltlakecity | 2025 FORD BRONCO BIG BEND 4X4 SUV LIFTED ~ UNIQUE TRUCKS  | $43,995 | https://www.craigslist.org/view/d/scottsdale-2025-ford-bronco-big-bend/3g3Xlrbi8RGQPo4dtFvZvg
+NEW   provo | 2021 Chevrolet Silverado 1500 Work Truck Crew Cab Short Box 4WD | $27,850 | https://www.craigslist.org/view/d/payson-2021-chevrolet-silverado-1500/WkFtSHLk8RGzxt_2B4QOzg
+KNOWN denver | 1975 Chevy Silverado k10 4x4 short bed | $21,000 | https://www.craigslist.org/view/d/colorado-springs-1975-chevy-silverado/qDNW89snePPhL1hwjgLWDi
+KNOWN denver | 1985 CHEVROLET CHEVY SILVERADO C/K 10 4X4 | $39,995 | https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/xgqk1erl8RGv1KZ8AoT0_Q
+NEW   denver | 2001 FORD EXCURSION LIMITED V10 1-OWNER 52K 0-RUST 2000 2002 2003 2005 | $37,997 | https://www.craigslist.org/view/d/denver-2001-ford-excursion-limited-v10/iCyYZj3z8RGRaZShM2GLSA
+NEW   denver | 2002 FORD F250 4X4 V10 6SPD 1OWNER 0-RUST 70K 2001 2003 2004 2005 F350 | $34,997 | https://www.craigslist.org/view/d/denver-2002-ford-f250-4x4-v10-6spd/ljtwQHfv8RGiM82ymy6jBQ
+NEW   denver | 2015 FORD F550 SUPER DUTY 6.8 V10 4X4 DUMP BED AND SNOW PLOW DUALLY | $37,999 | https://www.craigslist.org/view/d/wheat-ridge-2015-ford-f550-super-duty/nKfZBzsznbyqd15eNmKs7N
+NEW   denver | 2006 FORD F450 SUPER DUTY 6.8 V10 WALK IN UTILITY BED DUALLY 4X4 | $19,999 | https://www.craigslist.org/view/d/wheat-ridge-2006-ford-f450-super-duty/7V34G3UkehxW7WWMUyWt1c
+NEW   denver | 2002 FORD F-250 F250 F 250 LARIAT 4X4 ZF6 MANUAL 6.8L V10 | $33,995 | https://www.craigslist.org/view/d/houston-2002-ford-250-f250-250-lariat/WPjBQfDl8RGPXcKrpZB56w
+NEW   denver | 2000 FORD F-350 F 350 F350 LARIAT 4X4 MANUAL V10 | $35,995 | https://www.craigslist.org/view/d/houston-2000-ford-350-350-f350-lariat/MiFjEfDl8RGrP5m3whnCqw
+NEW   denver | 2002 Dodge Ram 2500 SLT Laramie 4X4 Gas V10 Ext cab Long Bed  | $18,900 | https://www.craigslist.org/view/d/sacramento-2002-dodge-ram-2500-slt/TJOKdubl8RGAFuso0wd-Gg
+NEW   denver | 1999 F-250 XLT SuperCab 4x4 V10 | $15,000 | https://www.craigslist.org/view/d/denver-1999-250-xlt-supercab-4x4-v10/kkLsM7UKLsFECrcQJAB1Pw
+NEW   denver | 2019 Ford F350, Super Duty Crew Cab Platinum 4WD TURBO DIESEL | $52,500 | https://www.craigslist.org/view/d/dupont-2019-ford-f350-super-duty-crew/fiwkB9apYRyqcjPteSMotn
+NEW   denver | 2019 Ford F250, Super Duty Crew Cab Platinum 4WD Turbo Diesel | $50,500 | https://www.craigslist.org/view/d/dupont-2019-ford-f250-super-duty-crew/7Bf77uVB4hi6YVXkMKrjp6
+NEW   denver | 2005 Dodge Ram 1500 Srt-10 BASE VIPER SRT 10, 6 SPEED MANUAL, INFINITY | $42,999 | https://www.craigslist.org/view/d/commerce-city-2005-dodge-ram-1500-srt/oxUVRxbpNdTVNDchcXYaPy
+NEW   denver | 2006 Ford F450 4X4 UTILITY KUV STYLE BOX LOW MILES!!! | $19,999 | https://www.craigslist.org/view/d/wheat-ridge-2006-ford-f450-4x4-utility/kM2au9kgwafQzm4s4QegBR
+NEW   denver | 2020 Ford F150, SuperCrew Cab Platinum 4WD | $27,900 | https://www.craigslist.org/view/d/dupont-2020-ford-f150-supercrew-cab/9akNfAsSZzteMC1BGeqJoe
+NEW   denver | 2017 Ford F350, Super Duty Crew Cab Platinum 4WD | $42,400 | https://www.craigslist.org/view/d/dupont-2017-ford-f350-super-duty-crew/6j29cWfV6ceenTzTibHddf
+NEW   denver | 2003 Ford Excursion Limited | $15,500 | https://www.craigslist.org/view/d/canon-city-2003-ford-excursion-limited/a4JYFzyboLLYbV9jScFvay
+NEW   denver | 1976 GMC Sierra K1500 4x4 short bed LS swapped 4l80e | $30,990 | https://www.craigslist.org/view/d/hays-1976-gmc-sierra-k1500-4x4-short/3cdmxR6ibrrrqWdQGw3avK
+NEW   denver | 2014 GMC Sierra 3500HD Denali DRW | $29,988 | https://www.craigslist.org/view/d/denver-2014-gmc-sierra-3500hd-denali-drw/qObBJOXo8RGWnuIJRR3F2g
+KNOWN denver | 1982 Chevrolet Blazer Restored | $21,000 | https://www.craigslist.org/view/d/lamar-1982-chevrolet-blazer-restored/6YghTd7DBuU6isK685FK7C
+NEW   denver | 2014 Chevrolet Silverado 1500 Crew Cab 4x4 4WD Chevy Truck LT Pickup 4 | $16,999 | https://www.craigslist.org/view/d/wheat-ridge-2014-chevrolet-silverado/Ro8A33Py8RGzXNRLlKRrSA
+NEW   denver | 2023 Chevrolet Silverado 1500 Double Cab 4x4 4WD Chevy Work Truck Pickup 4D 6 1/ | $21,999 | https://www.craigslist.org/view/d/wheat-ridge-2023-chevrolet-silverado/lpGBdDvv8RG6z4DKzR-QsQ
+NEW   denver | 2018 Chevrolet Silverado 1500 77K 2LT 4WD 5.3L V8 F OHV 16V | $19,999 | https://www.craigslist.org/view/d/denver-2018-chevrolet-silverado-2lt-4wd/hgo3oodCw8auknr12vcFtN
+NEW   denver | 55K Mile 2014 Chevy 2500HD 6.6L 4x4 | $34,900 | https://www.craigslist.org/view/d/denver-55k-mile-2014-chevy-2500hd-66l/gKDXS9gobHSMFGjvU7Mbgm
+NEW   denver | 2007 Chevrolet Silverado 2500HD Diesel 4x4 4WD Chevy LTZ Truck | $28,999 | https://www.craigslist.org/view/d/longmont-2007-chevrolet-silverado/FHnsz-H08RGzsNbCGZPFDw
+NEW   denver | 2022 CHEVY SILVERADO CREW CAB 2500 HD 4X4 6.6 DURAMAX DIESEL FLATBED | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevy-silverado-crew/gMEjRJeJUC9DhV218xeSRc
+NEW   denver | 2006 Dodge Ram2500, 4WD 160K Miles | $22,900 | https://www.craigslist.org/view/d/dupont-2006-dodge-ram2500-4wd-160k-miles/ntnTmDpwY8hjFs1MVvtYew
+NEW   denver | 2018 Chevrolet Silverado1500, 4WD | $18,900 | https://www.craigslist.org/view/d/dupont-2018-chevrolet-silverado1500-4wd/9DXkW7Jd3BecxmqnMaXtyY
+NEW   denver | 2017 Chevrolet Silverado 1500 4x4 4WD Chevy 2LZ Truck | $25,500 | https://www.craigslist.org/view/d/denver-2017-chevrolet-silverado-x4-4wd/dHWxb8v08RGGGrseDqdJ7Q
+NEW   denver | 2016 Chevrolet Colorado Work Truck 4x4 Crew Cab / 34k MILES! | $23,975 | https://www.craigslist.org/view/d/parker-2016-chevrolet-colorado-work/7rYSkRJXsRYKeDJrSmRk4Z
+NEW   denver | 2001 CHEVY SILVERADO 2500 HD Extended Cab 4X4  only 87k miles | $15,900 | https://www.craigslist.org/view/d/englewood-2001-chevy-silverado-2500-hd/jeG2K4gZxx9CpQ8DJmNx9j
+NEW   denver | 2022 CHEVROLET SILVERADO 2500 HD 6.6 DURAMAX DIESEL FLAT BED | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-silverado/cgY4oGb69ohXCEBL66pmTn
+NEW   denver | 2018 Chevrolet Silverado 2500HD 4x4 Crew Cab / FULL CREW / NEW TIRES! | $25,975 | https://www.craigslist.org/view/d/parker-2018-chevrolet-silverado-2500hd/2Xh7SRx1APffctjvMwSP5t
+NEW   denver | 2016 Ram 1500, Crew Cab Rebel 4WD | $21,500 | https://www.craigslist.org/view/d/dupont-2016-ram-1500-crew-cab-rebel-4wd/fUQo9wLuwtFVbgdbaBywFS
+NEW   denver | 2021 Ram 1500, 5.7L HEMI eTorque  Big Horn 4WD | $24,900 | https://www.craigslist.org/view/d/dupont-2021-ram-hemi-etorque-big-horn/wSsd5tfnMHZPuoRzjwBwLx
+NEW   denver | 2015 Chevrolet Silverado 1500 4WD Crew Cab LTZ Pickup 4D | $15,999 | https://www.craigslist.org/view/d/littleton-2015-chevrolet-silverado-wd/73z9dDH4WMMLym2Vj4E6jB
+NEW   denver | 2021 Chevrolet Silverado 3500HD Cha Diesel 4x4 4WD Chevy Work Truck Tr | $29,999 | https://www.craigslist.org/view/d/longmont-2021-chevrolet-silverado/1F3qjfDz8RGoHcI6pDMTrg
+NEW   denver | 2022 Chevrolet Silverado 2500HD 4X4 Flatbed Duramax Diesel! | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-silverado/8AfrK9Va6gaxqRiXY7NBUb
+NEW   denver | 2015 Chevy Silverado 1500 4x4 | $19,500 | https://www.craigslist.org/view/d/littleton-2015-chevy-silverado-x4/2XjGifbuPbi8g83oGsCx37
+NEW   denver | 2016 Chevy Silverado LT 1500 Z71 | $18,000 | https://www.craigslist.org/view/d/pierce-2016-chevy-silverado-lt-1500-z71/v2gWrfWMPja1uoyUbjvNcc
+NEW   denver | 2019 Dodge Ram 1500========================4x4 5.7 Hemi==only 63k | $25,900 | https://www.craigslist.org/view/d/denver-2019-dodge-ram-15004x4-57/gSg6WBcqQxEbpuQu8mH8yN
+NEW   denver | 2020 Silverado rst | $30,000 | https://www.craigslist.org/view/d/denver-2020-silverado-rst/v8dAeSK8hrPSdFr7VGjnH3
+NEW   denver | 2015 Chevrolet Silverado 3500 Reg Cab Service Body Utility Truck 4X4 | $24,999 | https://www.craigslist.org/view/d/wheat-ridge-2015-chevrolet-silverado/ejRzaLUDHv8XZuLfHYFyiC
+NEW   denver | 2014 Chevrolet Silverado Work Truck 1500 4x4 / REGULAR CAB / LONG BED! | $15,975 | https://www.craigslist.org/view/d/parker-2014-chevrolet-silverado-work/b4qsGqcmyonXYPHw6BumU4
+NEW   denver | 2015 CHEVROLET SILVERADO 3500HD 6.0 V8 REG CAB 4X4 UTILITY BED | $23,999 | https://www.craigslist.org/view/d/wheat-ridge-2015-chevrolet-silverado/7bHUN7Q9dZxRW5BfbG3fgm
+NEW   denver | 2017 Chevrolet Chevy Silverado 2500hd WORK TRUCK ONE OWNER! NEW TIRES! | $31,799 | https://www.craigslist.org/view/d/commerce-city-2017-chevrolet-chevy/k3BFGRk1sV2Na2Rk5Wtsjh
+NEW   denver | 2020 Chevy Silverado 1500 RST | $24,000 | https://www.craigslist.org/view/d/frederick-2020-chevy-silverado-1500-rst/k9FoicLbrHEHWq9hBfEpyD
+NEW   denver | 2020 Chevy Silverado 2500HD Duramax Diesel Long Bed 4x4 | $26,000 | https://www.craigslist.org/view/d/littleton-2020-chevy-silverado-2500hd/jA3bAm91s7QDPEpDEsf1PB
+NEW   denver | 2019 Chevrolet Silverado 3500HD Diesel 4x4 4WD Chevy LTZ Truck | $15,999 | https://www.craigslist.org/view/d/longmont-2019-chevrolet-silverado/_EY5xNrw8RGPX8COVKlNkg
+NEW   denver | 2017 CHEVROLET CHEVY SILVERADO 2500HD DOUBL CAB 4X4 1 OWNER 74K | $27,900 | https://www.craigslist.org/view/d/brush-2017-chevrolet-chevy-silverado/t6vy4WZDh88rcpqCvdj7pR
+NEW   denver | 2012 DODGE RAM 1500 4X4 4WD QUAD CAB 1 OWNER 83K | $15,900 | https://www.craigslist.org/view/d/brush-2012-dodge-ram-x4-4wd-quad-cab/oSFXLpUtsSqSyYS5E9t6fB
+NEW   denver | 2022 CHEVY SILVERADO K 2500 HD LT CREW CAB 4X4 SHORT BED 6.6 DIESEL | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevy-silverado-2500/cx4m3VKwcvENjn4iHpfBg5
+NEW   denver | 1967 Chevrolet C10 Chevy Step Side 454cid V8 Pickup Truck | $23,495 | https://www.craigslist.org/view/d/denver-1967-chevrolet-c10-chevy-step/5PIjFIHv8RGkNahcmIX_RQ
+NEW   denver | 2024 Chevy 2500 LT Duramax | $46,999 | https://www.craigslist.org/view/d/denver-2024-chevy-2500-lt-duramax/4R4T8gbjGAeu8WUYw3tFhF
+NEW   denver | 2008 Chevrolet Silverado 2500HD Diesel 4x4 4WD Chevy LTZ Truck | $17,999 | https://www.craigslist.org/view/d/longmont-2008-chevrolet-silverado/6r_pd0jv8RGIrcHv0chDkg
+NEW   denver | 2018 Chevrolet Silverado 2500HD 4x4 / CREW CAB / LONG BED / 66k MILES! | $27,975 | https://www.craigslist.org/view/d/parker-2018-chevrolet-silverado-2500hd/6wB5jNjAPu8eio3e56XG1J
+NEW   denver | 2015 Chevrolet Silverado 1500 Work Truck 4x4 / LOW MILES / 5.3L V8! | $18,975 | https://www.craigslist.org/view/d/parker-2015-chevrolet-silverado-1500/nCTJz1Ghs51S6XHdnZWB4U
+NEW   denver | 2007 Dodge Ram 1500 4x4 4WD Laramie 4dr Quad Cab  SB Pickup Truck | $15,495 | https://www.craigslist.org/view/d/denver-2007-dodge-ram-x4-4wd-laramie/nADAVLLu8RGelsz-u7lR1g
+NEW   denver | 2008 Toyota Tacoma 4x4 4WD V6  4dr Access Cab 6.1 ft. SB 6M Pickup Tru | $19,995 | https://www.craigslist.org/view/d/denver-2008-toyota-tacoma-4x4-4wd-v6/Qt__qazu8RGX--lZE4EkkA
+NEW   denver | 2021 Chevrolet Silverado 1500 4x4 4WD Chevy  Double Cab Standard Bed Custom Truc | $20,999 | https://www.craigslist.org/view/d/longmont-2021-chevrolet-silverado-x4/jkQGhJPu8RG3UqtxboOvzQ
+NEW   denver | 2022 CHEVROLET SILVERADO 2500 HD DURAMAX 6.6 DIESEL Z71 4X4 4 DOOR | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-silverado/ddSTnPsYycUzgV4inc4vPF
+NEW   denver | 2018 Chevrolet Silverado 3500HD 4x4 – Reading Enclosed Walk-In Utility | $28,000 | https://www.craigslist.org/view/d/arvada-2018-chevrolet-silverado-3500hd/wZqivDYKQ9YeJzNMbQGfpV
+NEW   denver | 2023 Chevrolet Silverado 2500 HD | $31,999 | https://www.craigslist.org/view/d/wheat-ridge-2023-chevrolet-silverado/tT4ZUiNYJHJnLytHEXMsrK
+NEW   denver | 2022 Chevrolet Colorado Extra Cab 4X4 | $19,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-colorado/5SBYViokvm8SvCd7RQG3us
+NEW   denver | 2022 Chevrolet Colorado 4X4 | $19,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-colorado-4x4/iQ8fJXZSM8zSL5U7Kt1Nu2
+NEW   denver | 2017 Chevrolet Silverado 1500 4X4 LTZ Z71 | $17,999 | https://www.craigslist.org/view/d/wheat-ridge-2017-chevrolet-silverado-x4/u3gGdcNHupVk8YbsXWYrnH
+NEW   denver | 2022 Chevrolet Silverado 2500HD Duramax Diesel 4X4 Crew Cab | $36,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-silverado/5qVem8rfH5nKrJhK5TV6ix
+NEW   denver | 2022 Chevrolet Silverado 2500 Long Box 4X4 | $33,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-chevrolet-silverado/qWKj6LYyTeJDMZp8esr7Br
+NEW   denver | 2024 Chevrolet Silverado 3500 Diesel Duramax FLATBED 4X4 DUALLY LOADED | $47,999 | https://www.craigslist.org/view/d/wheat-ridge-2024-chevrolet-silverado/huCjGh7Rfuxx8J9cGQr8rH
+NEW   denver | 2005 Toyota Tacoma 4x4 4WD Base 4dr Access Cab  SB Pickup Truck | $18,995 | https://www.craigslist.org/view/d/denver-2005-toyota-tacoma-4x4-4wd-base/gp1m3R_t8RGNeu_KH9V1GQ
+NEW   denver | 2015 Chevrolet Silverado, 1500 Double Cab Z71 LT 4WD | $18,900 | https://www.craigslist.org/view/d/dupont-2015-chevrolet-silverado-1500/qa3sWG8AQbpcGziKTnPYxW
+NEW   denver | 2018 Chevrolet Silverado 1500, Crew Cab LT 4WD | $24,900 | https://www.craigslist.org/view/d/dupont-2018-chevrolet-silverado-1500/tdZTfqtib9qsJg6snHCsHC
+NEW   denver | 2019 Chevrolet Silverado 2500HD 4x4 Crew Cab / LONG BED / 17k MILES! | $37,975 | https://www.craigslist.org/view/d/parker-2019-chevrolet-silverado-2500hd/wkctgvTf1LX9oT3oGcBBq2
+NEW   denver | 2017 Chevrolet Colorado Work Truck 4x4 V6 Crew Cab / 28k MILES! | $24,975 | https://www.craigslist.org/view/d/parker-2017-chevrolet-colorado-work/3y6rhqBWY46Shzh2rdoAJV
+NEW   denver | 2011 LTZ Silverado 1500 | $17,500 | https://www.craigslist.org/view/d/littleton-2011-ltz-silverado-1500/cASEd6anpmyu54YJffVGpS
+NEW   denver | 2011 Chevy Silverado 2500HD Duramax | $25,000 | https://www.craigslist.org/view/d/littleton-2011-chevy-silverado-2500hd/kNiCe9wddw9JE43eLUeg9m
+NEW   denver | 2015 CHEVY SILVERADO 2500HD LT DIESEL 4X4 | $19,995 | https://www.craigslist.org/view/d/golden-2015-chevy-silverado-2500hd-lt/qtpjdW6Lh1mgjHqRLu5CK4
+NEW   denver | 2020 Chevrolet Silverado 1500 4x4 4WD Chevy  Crew Cab Standard Bed RST Truck | $27,999 | https://www.craigslist.org/view/d/longmont-2020-chevrolet-silverado-x4/9gSK627r8RG91sY9IpADaA
+NEW   denver | 2013 Chevrolet Avalanche, Black Diamond LTZ 4WD | $18,900 | https://www.craigslist.org/view/d/dupont-2013-chevrolet-avalanche-black/9oB6yz8TQfa1HXA4xxZgYb
+NEW   denver | 2022 Chevrolet Silverado 1500 4x4 / NEW TIRES / Z71 OFF-ROAD PACKAGE! | $23,975 | https://www.craigslist.org/view/d/parker-2022-chevrolet-silverado-x4-new/kBti7CstrVtkc2Hz1u7Qyv
+NEW   denver | 2006 Toyota Tundra 4x4 4WD SR5 4dr Double Cab  SB (4.7L V8) Pickup Tru | $18,995 | https://www.craigslist.org/view/d/denver-2006-toyota-tundra-4x4-4wd-sr5/UCdEPvvp8RGMhsXHagdA_A
+NEW   denver | 2020 Chevrolet Silverado 1500 LOW MILES!! 4x4! | $26,988 | https://www.craigslist.org/view/d/brighton-2020-chevrolet-silverado-1500/1Sy6WEFSZS7ADhgUw4a9tg
+NEW   denver | 2017 Chevrolet Silverado 1500 4x4!! Z71 EDITION! LIKE A ROCK!! | $19,999 | https://www.craigslist.org/view/d/brighton-2017-chevrolet-silverado-x4/bkV1tu34NUpL523JEPBkZV
+NEW   denver | 2012 Chevrolet Silverado 1500 | $18,988 | https://www.craigslist.org/view/d/brighton-2012-chevrolet-silverado-1500/bo8cCN7ZesgRyapmpX8p2K
+NEW   denver | 2020 Chevrolet Colorado 4x4! V6! Reliable, Capable, and Ready for Work | $25,988 | https://www.craigslist.org/view/d/brighton-2020-chevrolet-colorado-4x4-v6/tssxy6KBynKkQ1QbU5zJHL
+NEW   denver | 2018 Chevrolet Colorado Strong, Dependable, ZR2, 4x4! | $22,498 | https://www.craigslist.org/view/d/brighton-2018-chevrolet-colorado-strong/e2CbXSgAS6iDGKa3F8Mp5r
+NEW   denver | 2001 Chevrolet Silverado 3500 4x4 4WD Chevy LS Truck | $22,999 | https://www.craigslist.org/view/d/longmont-2001-chevrolet-silverado-x4/5hq3rOHo8RG1asTh7X3b_Q
+NEW   denver | 2022 Chevrolet Silverado 1500 Limited High Country  6.2L V8 4X4 LEAT  | $39,900 | https://www.craigslist.org/view/d/gresham-2022-chevrolet-silverado-1500/_hMxoWfo8RGTi-j2cY0gdQ
+NEW   denver | 2004 Chevy Silverado 2500HD LT Crew Cab 4x4 Duramax (LLY) - 170,650 mi | $16,500 | https://www.craigslist.org/view/d/englewood-2004-chevy-silverado-2500hd/1jiCBmCHVSSw6dePynybqD
+NEW   denver | 2004.5 Duramax Silverado 2500HD Crewcab 4x4 | $15,000 | https://www.craigslist.org/view/d/castle-rock-duramax-silverado-2500hd/2oGGejwQtPTpSmaBVvzyhc
+NEW   denver | Chevy Silverado 2500HD | $28,500 | https://www.craigslist.org/view/d/westminster-chevy-silverado-2500hd/wdiKzLUa8NAMRX1KFrp9JD
+NEW   denver | 2015 Chevrolet Silverado 2500HD Diesel 4x4 4WD Chevy LTZ Truck | $28,999 | https://www.craigslist.org/view/d/longmont-2015-chevrolet-silverado/lMOky7Lm8RG8o8Zlj6Z0iA
+NEW   denver | 2011 Chevrolet Silverado 2500HD Diesel 4x4 4WD Chevy LTZ Truck | $22,999 | https://www.craigslist.org/view/d/longmont-2011-chevrolet-silverado/Gka-0ajm8RG1Qsbq3ADtgg
+NEW   denver | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT3 4X4 6.6L DURAMAX DIESEL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/ljspkOvl8RGIBeV_eoeXbw
+NEW   denver | 2006 Chevrolet Chevy SILVERADO 2500HD LT3 4X4 6.6L LBZ DURAMAX DIESEL | $39,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/ms3Kt-vl8RGtE_wOqBYsNw
+NEW   denver | 2006 CHEVROLET CHEVY SILVERADO 3500HD LT3 4X4 LBZ DURAMAX DIESEL  DUAL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/AnliP-vl8RGdtsPHkR8aLQ
+NEW   denver | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT 4X4 6.6L DURAMAX DIESEL | $43,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/DOSlY-vl8RGu7dY9wKU45g
+NEW   denver | 2005 CHEVROLET CHEVY AVALANCHE 2500 LT3 4X4 LIMITED EDITION V8 | $42,995 | https://www.craigslist.org/view/d/houston-2005-chevrolet-chevy-avalanche/RvqKQuvl8RG1v4tdoE-E-Q
+NEW   denver | 2004 CHEVROLET CHEVY SILVERADO 2500HD LT4 4X4 6.6L LLY DURAMAX DIESEL | $32,995 | https://www.craigslist.org/view/d/houston-2004-chevrolet-chevy-silverado/bk6Q_erl8RGVILyPH8Z4RA
+NEW   denver | 2006 CHEVROLET CHEVY 3500 LT3 4X4 6.6L LBZ DURAMAX DIESEL | $42,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-3500-lt3/vsJr4Orl8RGZF92FiXra4w
+NEW   denver | 2007 CHEVROLET CHEVY SILVERADO 2500HD LT 4X4 LBZ DURAMAX DIESEL | $38,995 | https://www.craigslist.org/view/d/houston-2007-chevrolet-chevy-silverado/cEISverl8RGIRdubQZOS7Q
+NEW   denver | 2004 CHEVROLET CHEVY SILVERADO 2500HD LT3 4X4 LBZ DURAMAX DIESEL | $36,995 | https://www.craigslist.org/view/d/houston-2004-chevrolet-chevy-silverado/uEIwmOrl8RGHRePdv_dbbQ
+NEW   denver | 1997 Ford F350 XLT 7.3L Power Stroke Turbo Diesel Crew Cab Long Bed  | $45,000 | https://www.craigslist.org/view/d/sacramento-1997-ford-f350-xlt-73l-power/SHLyfubl8RGcINviSogB5A
+NEW   denver | 2020 Chevrolet Silverado 3500HD Diesel 4x4 4WD Chevy  Crew Cab Standar | $36,999 | https://www.craigslist.org/view/d/longmont-2020-chevrolet-silverado/rGiAsd_l8RG8MMLDJfxuyg
+NEW   denver | 2006 Dodge Ram 2500 Quad Cab 4x4 5.9 Cummins Diesel 76,000 Miles | $32,000 | https://www.craigslist.org/view/d/wheat-ridge-2006-dodge-ram-2500-quad/eMQvhgto4hm7R8R6nVZ8im
+NEW   denver | 106K Mile 2002 2500HD 6.6L 4x4 | $22,900 | https://www.craigslist.org/view/d/denver-106k-mile-hd-66l-4x4/6UgmNczXwqqhCdBw1xczQ6
+NEW   denver | 2017 Chevy Colorado Turbo | $16,650 | https://www.craigslist.org/view/d/littleton-2017-chevy-colorado-turbo/3WGSxB8rBih9bPXFtb5dVY
+NEW   denver | 2022 Chevrolet Silverado 3500HD Diesel 4x4 4WD Chevy  Crew Cab Standard Bed LTZ  | $42,999 | https://www.craigslist.org/view/d/longmont-2022-chevrolet-silverado/2PYpHk3k8RGNie1S1WOuQA
+NEW   denver | 2016 Chevrolet Colorado Work Truck 4x4 Crew Cab / 27k MILES! | $24,975 | https://www.craigslist.org/view/d/parker-2016-chevrolet-colorado-work/6zQv2Md1qGmpLRrR9A9k7y
+NEW   denver | 2008 Ford F-250 Diesel 4x4 4WD F250 LARIAT Truck | $17,900 | https://www.craigslist.org/view/d/denver-2008-ford-250-diesel-4x4-4wd/bBjM9Mz08RGLGIjCDEFHQw
+NEW   denver | 2023 Chevrolet Silverado 2500HD 4WD Crew Cab Standard Bed WT | $42,999 | https://www.craigslist.org/view/d/denver-2023-chevrolet-silverado-2500hd/pF1EZ7_08RGkitLQGKfIXA
+NEW   denver | 2024 Toyota Tundra Hybrid CrewMax Limited Pickup 4D 5 12 ft | $51,999 | https://www.craigslist.org/view/d/denver-2024-toyota-tundra-hybrid/SLQuFRT08RGRd7-kH_CkfQ
+NEW   denver | 2020 Chevrolet Silverado 1500 4WD Crew Cab Short Bed RST | $29,988 | https://www.craigslist.org/view/d/denver-2020-chevrolet-silverado-wd-crew/0KVvmP7z8RGc3YBD8lfaxg
+NEW   denver | 2012 Chevrolet Silverado 3500HD LT 4x4 / LONG BED / CREW CAB! | $21,975 | https://www.craigslist.org/view/d/parker-2012-chevrolet-silverado-3500hd/4Su9ropRWkLRVVhMKZCyyf
+NEW   denver | 2015 Chevrolet Silverado 2500HD 4x4 Crew Cab / 37k MILES / LONG BED! | $29,975 | https://www.craigslist.org/view/d/parker-2015-chevrolet-silverado-2500hd/3bfjHuLCMXWRJcKQvHRNKh
+NEW   denver | 2016 Chevrolet Silverado 2500HD Long Bed 8ft Long Bed 4x4 One Owner Pickup | $24,995 | https://www.craigslist.org/view/d/westminster-2016-chevrolet-silverado/bniLvBEsh5PP8F9yjxmAjp
+NEW   denver | 2024 Toyota Tacoma Double Cab TRD Off-Road Pickup 4D 5 ft | $37,999 | https://www.craigslist.org/view/d/denver-2024-toyota-tacoma-double-cab/QOhwsHDy8RGGnv4XMJw_vw
+NEW   denver | 2013 Chevrolet Silverado 1500 4x4 4WD Chevy LT  4dr Extended Cab 6.5 f | $15,995 | https://www.craigslist.org/view/d/denver-2013-chevrolet-silverado-x4-4wd/Gj2WkB_i8RGwGtvg5HjoXQ
+NEW   denver | 2008 Dodge Ram 1500 4x4 4WD SLT 4dr Quad Cab  SB Pickup Truck | $15,995 | https://www.craigslist.org/view/d/denver-2008-dodge-ram-x4-4wd-slt-4dr/istq5hni8RGe0KJk2co1kg
+NEW   denver | 2023 Toyota Tacoma Double Cab TRD Sport- TRD Pro Replica | $39,999 | https://www.craigslist.org/view/d/denver-2023-toyota-tacoma-double-cab/roA2tBDx8RGqAMqCG0FEtA
+NEW   denver | 2019 Ram 3500 Crew Cab Big Horn Pickup 4D 8 ft | $49,995 | https://www.craigslist.org/view/d/pueblo-2019-ram-3500-crew-cab-big-horn/tPVa4odq4s7H4srpnLwSpY
+NEW   denver | 2024 Toyota Tundra CrewMax SR5 | $36,999 | https://www.craigslist.org/view/d/denver-2024-toyota-tundra-crewmax-sr5/lr1N9SXw8RGFLq4KFd2JXQ
+NEW   denver | 2020 Chevrolet Colorado 4WD Extended Cab Long Box WT | $16,988 | https://www.craigslist.org/view/d/denver-2020-chevrolet-colorado-4wd/EBzIwXXv8RG7zs8bunvXZw
+NEW   denver | 2022 Chevrolet Silverado 3500HD 3500 HD 3500-HD Crew Cab Long Bed LT F | $38,771 | https://www.craigslist.org/view/d/longmont-2022-chevrolet-silverado/GDbSwILu8RGeHOaOtRPOfw
+NEW   denver | 2022 Chevrolet Chevy Silverado 1500 LTZ | $29,971 | https://www.craigslist.org/view/d/longmont-2022-chevrolet-chevy-silverado/BtNcaPjt8RGGea1rLG3RZg
+NEW   denver | 2003 Chevrolet Silverado 2500 HD Crew Cab LS Pickup 4D 6 12 ft Pickup | $18,999 | https://www.craigslist.org/view/d/denver-2003-chevrolet-silverado-2500-hd/jiPJELbt8RGeCu2dljQfEg
+NEW   denver | 2005 Chevrolet Silverado 3500 4x4 4WD Chevy LIFTED LONG BED DIESEL TRUCK  CHEYV  | $28,299 | https://www.craigslist.org/view/d/scottsdale-2005-chevrolet-silverado-x4/wonBx7bf8RGTubZU-wAyKw
+NEW   denver | 2021 Chevrolet Silverado 2500 4x4 4WD Chevy LIFTED DIESEL TRUCK  3 LIFT 37 TIRE  | $46,788 | https://www.craigslist.org/view/d/scottsdale-2021-chevrolet-silverado-x4/Tmo6JKzf8RG3qKHLTAvJBA
+NEW   denver | 2013 Chevrolet Silverado 3500HD Cha Diesel 4x4 4WD Chevy Work Truck Truck | $18,999 | https://www.craigslist.org/view/d/longmont-2013-chevrolet-silverado/9qQhSKrf8RGO9LyKCHAYpw
+NEW   denver | 2023 Ford Maverick XLT Pickup 4D 4 12 ft | $26,999 | https://www.craigslist.org/view/d/denver-2023-ford-maverick-xlt-pickup-4d/9OODyCLt8RGwWok8dr7tEA
+NEW   denver | 2013 Chevrolet Silverado 3500 4x4 4WD LTZ DUALLY DIESEL TRUCK  LOADED CHEVY 3500 | $29,299 | https://www.craigslist.org/view/d/scottsdale-2013-chevrolet-silverado-x4/BgADDJXf8RGVDLLMwZRwhw
+NEW   denver | 2023 Chevrolet Silverado 2500HD 4WD Crew Cab Standard Bed WT | $41,998 | https://www.craigslist.org/view/d/denver-2023-chevrolet-silverado-2500hd/rAHTFQHt8RGf4JXG5k3RzA
+NEW   denver | 2018 Honda Pilot Touring AWD SUV 4D 3rd Row Seating | $15,999 | https://www.craigslist.org/view/d/englewood-2018-honda-pilot-touring-awd/v5nHKiHYRNGNySyEojZitV
+NEW   denver | 2022 Hyundai Santa Cruz SEL AWD - Blue Stone - Activity Package | $21,999 | https://www.craigslist.org/view/d/denver-2022-hyundai-santa-cruz-sel-awd/0AYQsH_r8RGMrYKCz8l_7Q
+NEW   denver | 2023 Chevrolet Silverado 1500 4WD Crew Cab Short Bed RST | $26,988 | https://www.craigslist.org/view/d/denver-2023-chevrolet-silverado-wd-crew/9IEbwlnr8RGhLq9_y2tekw
+NEW   denver | 2017 Ford F150 Regular Cab Short Bed XL 4WD 27L EcoBoost - 1 Owner  BI | $18,999 | https://www.craigslist.org/view/d/denver-2017-ford-f150-regular-cab-short/ItQ47k7r8RGdabauIAi1_A
+NEW   denver | 2019 Chevrolet Silverado 2500 HD Crew Cab Work Truck Pickup 4D 6 12 ft | $16,999 | https://www.craigslist.org/view/d/denver-2019-chevrolet-silverado-2500-hd/WD3Eh07r8RGbSpu1fIJDfg
+NEW   denver | 2025 Chevrolet Silverado 1500 Regular Cab Long Bed WT FOR | $35,963 | https://www.craigslist.org/view/d/longmont-2025-chevrolet-silverado-1500/-kVbbc3q8RGoBvBo_V3MYA
+NEW   denver | 2023 Chevrolet Colorado Crew Cab Short Box WT FOR | $25,963 | https://www.craigslist.org/view/d/longmont-2023-chevrolet-colorado-crew/LNO4kLrq8RGib5y1RzLKsA
+NEW   denver | 2022 Chevrolet Colorado 4WD Crew Cab Short Box ZR2 | $33,988 | https://www.craigslist.org/view/d/denver-2022-chevrolet-colorado-4wd-crew/jn9lm5Dq8RGaEKeM-PEW8w
+NEW   denver | 2018 Chevrolet Colorado Z71 | $21,988 | https://www.craigslist.org/view/d/denver-2018-chevrolet-colorado-z71/iiARkODp8RG6Xpbh0XPVUw
+NEW   denver | 2023 Toyota Tundra Hybrid CrewMax Limited- TRD Off-Road Pkg | $39,999 | https://www.craigslist.org/view/d/denver-2023-toyota-tundra-hybrid/uImtmEXp8RGVxPr3kOLv2g
+NEW   denver | 2023 Chevrolet Silverado 2500HD 4WD Crew Cab Standard Bed LT | $34,690 | https://www.craigslist.org/view/d/aurora-2023-chevrolet-silverado-2500hd/kvkzdaU8d1yp4ZtN6fjymH
+NEW   denver | 2022 Chevrolet Colorado 4WD Crew Cab Long Box WT | $19,690 | https://www.craigslist.org/view/d/aurora-2022-chevrolet-colorado-4wd-crew/bT1TNgPz42kvgKKcin1U6G
+NEW   denver | 2024 Chevrolet Silverado 2500HD 4WD Crew Cab Long Bed LT | $38,890 | https://www.craigslist.org/view/d/aurora-2024-chevrolet-silverado-2500hd/bLLBtMiD8kNXFKQVAkDS4m
+NEW   denver | 2022 Chevrolet Silverado 2500HD 4WD Double Cab Long Bed WT | $29,890 | https://www.craigslist.org/view/d/aurora-2022-chevrolet-silverado-2500hd/tfKvceRMeuNvLnCjCrkmbZ
+NEW   denver | 2017 Chevrolet Silverado 1500 WT | $16,988 | https://www.craigslist.org/view/d/denver-2017-chevrolet-silverado-1500-wt/KPQ1cizp8RGVxPr3kOLv2g
+NEW   denver | 2015 Chevrolet Silverado 2500HD Long Bed 4x4 8ft Long Bed One Owner 4 Door | $24,995 | https://www.craigslist.org/view/d/westminster-2015-chevrolet-silverado/tzAbxLE5UVzqhXXWTtJMV5
+NEW   denver | 2024 Chevrolet Silverado 1500 Crew Cab Short Bed WT FOR | $30,961 | https://www.craigslist.org/view/d/longmont-2024-chevrolet-silverado-1500/vmlFw6jn8RGYxobhLvJaKQ
+NEW   denver | 2024 Toyota Tacoma Double Cab SR5- Underground Gray - Black Wheels | $34,999 | https://www.craigslist.org/view/d/denver-2024-toyota-tacoma-double-cab/KurUnaLn8RGZgYZHVR0iEw
+NEW   denver | 2024 Chevrolet Colorado ZR2 FOR | $52,122 | https://www.craigslist.org/view/d/longmont-2024-chevrolet-colorado-zr2-for/Qvp_NHDn8RGSxdRkYeApGA
+NEW   denver | 2019 Chevrolet Silverado 2500HD 2500 HD 2500-HD LT FOR | $34,562 | https://www.craigslist.org/view/d/longmont-2019-chevrolet-silverado/6MGKmN_m8RG7DO8Hhg4fIw
+NEW   denver | 2023 Toyota Tundra CrewMax 1794 Edition Pickup 4D 5 12 ft | $44,999 | https://www.craigslist.org/view/d/denver-2023-toyota-tundra-crewmax-1794/FnGGSRDm8RGLa5hndtstpQ
+NEW   denver | 2005 CHEVROLET CHEVY SILVERADO 2500 HD LT3 6.6L LLY DURAMAX | $25,995 | https://www.craigslist.org/view/d/houston-2005-chevrolet-chevy-silverado/RNgil-vl8RG1v4tdoE-E-Q
+NEW   denver | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT3 DURAMAX DIESEL SHORT BED | $41,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/qj-2Xuvl8RGfj_vr3oiYVQ
+NEW   denver | 2006 CHEVROLET CHEVY SILVERADO 2500HD LT LBZ DURAMAX DIESEL 1-OWNER CA | $37,995 | https://www.craigslist.org/view/d/houston-2006-chevrolet-chevy-silverado/aO1ZHevl8RGRpZeFobab0A
+NEW   denver | 2007 CHEVROLET CHEVY SILVERADO 3500 LT3 6.6L LBZ DURAMAX DIESEL | $49,995 | https://www.craigslist.org/view/d/houston-2007-chevrolet-chevy-silverado/ENiq8-rl8RGdtsPHkR8aLQ
+NEW   denver | 2021 CHEVROLET TAHOE RST DURAMAX DIESEL | $37,995 | https://www.craigslist.org/view/d/houston-2021-chevrolet-tahoe-rst/pL5HGOvl8RG3aaqPKrFGTQ
+NEW   denver | 2022 Chevrolet Silverado 1500 4WD Crew Cab Short Bed LTZ | $40,988 | https://www.craigslist.org/view/d/denver-2022-chevrolet-silverado-wd-crew/bjq6dxDl8RGbyKpxEaV1QQ
+NEW   denver | 2022 Chevrolet Silverado 2500HD 4WD Crew Cab Standard Bed Custom | $43,988 | https://www.craigslist.org/view/d/denver-2022-chevrolet-silverado-2500hd/_FnofRDl8RG-raCggNJPGQ
+NEW   denver | 2004 Chevrolet Monte Carlo | $15,995 | https://www.craigslist.org/view/d/englewood-2004-chevrolet-monte-carlo/1Pk9X6Tj8RG3vcKbFqSbxg
+NEW   denver | 2009 GMC Sierra 1500 | $16,495 | https://www.craigslist.org/view/d/englewood-2009-gmc-sierra-1500/iHPDW6Tj8RGSodAj3A3qPg
+NEW   denver | 2026 Nissan Altima | $22,995 | https://www.craigslist.org/view/d/englewood-2026-nissan-altima/FLkFXKTj8RGaGbQfGWaEzA
+NEW   denver | 2025 Ford Escape | $18,995 | https://www.craigslist.org/view/d/englewood-2025-ford-escape/DAqVW6Tj8RGw9OzFhQPQTw
+NEW   denver | 2016 GMC Sierra 1500 | $18,995 | https://www.craigslist.org/view/d/englewood-2016-gmc-sierra-1500/xBSYXqTj8RGMYpTZrJKpsw
+NEW   denver | 2016 Ram 1500 | $18,995 | https://www.craigslist.org/view/d/englewood-2016-ram-1500/BICSWaTj8RGxoIUC6KF-WQ
+NEW   denver | 2005 Dodge Ram 2500 | $17,995 | https://www.craigslist.org/view/d/englewood-2005-dodge-ram-2500/fB5UVKTj8RG97-81f0EHVw
+NEW   denver | 2023 Ford Escape | $17,995 | https://www.craigslist.org/view/d/englewood-2023-ford-escape/qkVcVqTj8RGufZeNNqI1wA
+NEW   denver | 2023 Chrysler Pacifica | $16,995 | https://www.craigslist.org/view/d/englewood-2023-chrysler-pacifica/wqLmVqTj8RGPqrCfdO4w3Q
+NEW   denver | 2004 Lexus GX 470 | $17,995 | https://www.craigslist.org/view/d/englewood-2004-lexus-gx-470/7qPpU6Tj8RGknZxR3eACpg
+NEW   denver | 2024 Ford F-150 | $34,995 | https://www.craigslist.org/view/d/englewood-2024-ford-150/0t0GS6Tj8RGxb-9zh9TCuA
+NEW   denver | 2025 Subaru Crosstrek | $24,995 | https://www.craigslist.org/view/d/englewood-2025-subaru-crosstrek/eN2WTKTj8RGpQK01_FchDw
+NEW   denver | 2020 Subaru Forester | $19,995 | https://www.craigslist.org/view/d/englewood-2020-subaru-forester/JkedTKTj8RGfUN9-re9I8g
+NEW   denver | 2020 Ram 1500 Classic | $18,995 | https://www.craigslist.org/view/d/englewood-2020-ram-1500-classic/sB_0R6Tj8RGvj84dkDjdWQ
+NEW   denver | 2019 Subaru Forester | $17,995 | https://www.craigslist.org/view/d/englewood-2019-subaru-forester/CqHcPaTj8RG3sMbLlhYMGA
+NEW   denver | 2024 Chevrolet Silverado 1500 Crew Cab RST | $19,500 | https://www.craigslist.org/view/d/saint-paul-2024-chevrolet-silverado/JJZFSWfj8RGzFvxfcHDwbw
+NEW   denver | 2018 Chevrolet Silverado 3500HD LTZ Crew Cab 4WD | $31,999 | https://www.craigslist.org/view/d/englewood-2018-chevrolet-silverado/pB31DPPh8RGsuK_Rbx_Duw
+NEW   denver | 2018 Chevrolet Colorado 4WD Crew Cab 128.3 Z71 | $20,911 | https://www.craigslist.org/view/d/denver-2018-chevrolet-colorado-4wd-crew/KuUPTl_g8RG2Xc2wmEj-Uw
+NEW   denver | 2014 Chevrolet Silverado 1500 High Country | $18,498 | https://www.craigslist.org/view/d/denver-2014-chevrolet-silverado-1500/1Bx8j_Xd8RGbnvtozK09Cg
+NEW   denver | 2018 GMC Sierra 2500HD Diesel 4x4 4WD SLT Truck | $34,999 | https://www.craigslist.org/view/d/longmont-2018-gmc-sierra-2500hd-diesel/IGS5BvH08RGLorF5Hajdkg
+NEW   denver | 2023 GMC Sierra 1500 Denali Ultimate 4X4 | $39,990 | https://www.craigslist.org/view/d/aurora-2023-gmc-sierra-1500-denali/4Nv99o6S9weDb9kcRkXRW7
+NEW   denver | 2015 Gmc Sierra 1500 DENALI DENALI! 4X4! SUNROOF! CREW CAB! | $16,999 | https://www.craigslist.org/view/d/commerce-city-2015-gmc-sierra-1500/sjz8n5ChNh3tgWz2UqVAw7
+NEW   denver | 2001 GMC Sierra 1500 4x4 4WD SLE Truck | $34,999 | https://www.craigslist.org/view/d/longmont-2001-gmc-sierra-x4-4wd-sle/KqynXzbz8RGj0JnJNuUq0A
+NEW   denver | 2016 GMC Sierra 1500 4x4 4WD SLT Truck | $19,999 | https://www.craigslist.org/view/d/longmont-2016-gmc-sierra-x4-4wd-slt/xmXTMK7x8RGL3p0pPTA1hA
+NEW   denver | 2013 GMC Sierra 2500HD Diesel 4x4 4WD SLE Truck | $15,999 | https://www.craigslist.org/view/d/longmont-2013-gmc-sierra-2500hd-diesel/XlSY4eTw8RGqseyiYzwluA
+NEW   denver | 2003 GMC Sierra 3500 Diesel 4x4 4WD SLE Truck | $38,999 | https://www.craigslist.org/view/d/longmont-2003-gmc-sierra-3500-diesel/Jqxgn8bw8RGsooRjEzb1Tg
+NEW   denver | 2018 GMC Sierra 1500 4x4 4WD SLE Truck | $24,999 | https://www.craigslist.org/view/d/longmont-2018-gmc-sierra-x4-4wd-sle/JB5puRHw8RG8x8h-pjsh-w
+NEW   denver | 2022 GMC Sierra 1500 Limited Crew Cab 4x4 4WD Truck SLT Pickup 4D 5 3/4 ft | $37,999 | https://www.craigslist.org/view/d/wheat-ridge-2022-gmc-sierra-1500/Ij7bwrvt8RGynOyJ9SYrNw
+NEW   denver | 2020 GMC Sierra 3500HD Diesel 4x4 4WD Denali Truck | $42,999 | https://www.craigslist.org/view/d/longmont-2020-gmc-sierra-3500hd-diesel/ju9pHLbt8RGwV5B-LsF59Q
+NEW   denver | 2016 GMC Sierra 1500 Crew Cab 4x4 4WD Truck SLT Pickup 4D 6 1/2 ft | $24,777 | https://www.craigslist.org/view/d/wheat-ridge-2016-gmc-sierra-1500-crew/JnF4x5Dq8RGD-4-zlboVzg
+NEW   denver | 2011 GMC Sierra SLE 2500 HD Crew Cab 4x4 | $20,000 | https://www.craigslist.org/view/d/littleton-2011-gmc-sierra-sle-2500-hd/cF48TByH6295yYWVAGPXP9
+NEW   denver | 2015 GMC Sierra 1500, Crew Cab SLT 4WD | $22,900 | https://www.craigslist.org/view/d/dupont-2015-gmc-sierra-1500-crew-cab/aopuokBkuyHT6d576jNetx
+NEW   denver | 2007 GMC SIERRA 2500HD DURAMAX LBZ 1-OWNER 0-RUST 4X4 2006 2005 3500 | $44,997 | https://www.craigslist.org/view/d/denver-2007-gmc-sierra-2500hd-duramax/1PmeIjnp8RG6avE_dhX5Yw
+NEW   denver | 2020 GMC Sierra 2500 AT4  4X4 DIESEL LOADED  | $47,900 | https://www.craigslist.org/view/d/gresham-2020-gmc-sierra-2500-at4-4x4/QofFyGfo8RGSJYF5hiRc1A
+NEW   denver | 2022 GMC Sierra 2500HD 4WD Crew Cab Standard Bed Pro | $27,988 | https://www.craigslist.org/view/d/denver-2022-gmc-sierra-2500hd-4wd-crew/PquL79nw8RGGPNZK0bTSFA
+NEW   denver | 2023 GMC Sierra 1500, SLT, Crew Cab, (X31 Off Package), 3.0L Diesel | $44,900 | https://www.craigslist.org/view/d/arvada-2023-gmc-sierra-1500-slt-crew/njeqS3p7HidBh6LKgRqSnb
+NEW   denver | 2006 GMC SIERRA 2500HD SLE 4X4 6.6L LBZ DURAMAX DIESEL | $33,995 | https://www.craigslist.org/view/d/houston-2006-gmc-sierra-2500hd-sle-4x4/FlFhTvHl8RGu7dY9wKU45g
+NEW   denver | 2004 GMC SIERRA 3500 SLT 4X4 6.6L LB7 DURAMAX DIESEL NAV 53K | $37,995 | https://www.craigslist.org/view/d/houston-2004-gmc-sierra-3500-slt-4x4/fBI_YvHl8RGKfdVW8A6fOQ
+NEW   denver | 2007 GMC SIERRA 2500HD SLE 4X4 6.6L LBZ DURAMAX DIESEL | $33,995 | https://www.craigslist.org/view/d/houston-2007-gmc-sierra-2500hd-sle-4x4/ntcNL_Hl8RGhmKy8Eu24PQ
+NEW   denver | 2004 GMC SIERRA 2500HD SLE 4X4 6.6L LLY DURAMAX DIESEL 66K MILES | $39,995 | https://www.craigslist.org/view/d/houston-2004-gmc-sierra-2500hd-sle-4x4/CBH-DvHl8RG3aaqPKrFGTQ
+NEW   denver | 2006 GMC SIERRA 3500HD SLT 4X4 6.6L LBZ DURAMAX DIESEL | $46,995 | https://www.craigslist.org/view/d/houston-2006-gmc-sierra-3500hd-slt-4x4/GOiA9fDl8RG2vJWwjigUpw
+NEW   denver | 2017 GMC Sierra 1500 Crew Cab - Financing Available! | $20,399 | https://www.craigslist.org/view/d/denver-2017-gmc-sierra-1500-crew-cab/vAinPtvv8RGubakwlFh0PQ
+NEW   denver | 2019 GMC Sierra 1500 4x4 4WD AT4 Truck | $21,999 | https://www.craigslist.org/view/d/longmont-2019-gmc-sierra-x4-4wd-at4/Kh5kfOTl8RGRw5asboI8Hw
+NEW   denver | 2021 GMC Sierra 1500 Denali – Duramax Diesel | $25,000 | https://www.craigslist.org/view/d/denver-2021-gmc-sierra-1500-denali/pwBf17twCX8vXYprKhijC6
+NEW   denver | 2022 GMC SIERRA 2500HD AT4 4X4 DURAMAX NAV ROOF 360 CAMS 37" TOYOS! | $49,991 | https://www.craigslist.org/view/d/georgetown-2022-gmc-sierra-2500hd-at4/hSzzmraeHjHLrkKbbnGLZw
+NEW   denver | 2024 GMC 1500 AT4 Original Owner | $51,000 | https://www.craigslist.org/view/d/littleton-2024-gmc-1500-at4-original/d3aufvUf2JucbvBUz8shKp
+NEW   denver | 2018 GMC Sierra 1500 Denali, 4WD 77K Miles | $26,300 | https://www.craigslist.org/view/d/dupont-2018-gmc-sierra-1500-denali-4wd/sBfnGHj2hAgtKTsaCyxYvR
+NEW   denver | 2018 GMC Sierra 1500 4x4 4WD Denali Truck | $20,999 | https://www.craigslist.org/view/d/longmont-2018-gmc-sierra-x4-4wd-denali/vrD8Uafj8RG_P9zFiJrJ_A
+NEW   denver | 2018 GMC SIERRA 2500HD DENALI 4X4 6.0L V8 LEATHER SUNROOF BED COVER! | $29,995 | https://www.craigslist.org/view/d/georgetown-2018-gmc-sierra-2500hd/dLiv1cD88azYpEiue6KRNA
+NEW   denver | 2018 GMC Sierra 1500 4x4 4WD Denali Truck | $23,999 | https://www.craigslist.org/view/d/longmont-2018-gmc-sierra-x4-4wd-denali/bBd9IY7j8RGv1MOKCS5U1Q
+KNOWN denver | Gms siera | $16,400 | https://www.craigslist.org/view/d/denver-gms-siera/9MUW9ShXcSb5hRxzVzkfN9
+NEW   denver | 2021 GMC Sierra 1500 AT4 pickup Ebony Twilight Metallic | $35,900 | https://www.craigslist.org/view/d/longmont-2021-gmc-sierra-1500-at4/9rDG6F_n8RGivaDJEkQizw
+NEW   denver | 2007 GMC Sierra 3500 6.6 DuraMax diesel | $22,500 | https://www.craigslist.org/view/d/arvada-2007-gmc-sierra-duramax-diesel/tYcUcWUHQjNCWp11pTpy7K
+NEW   denver | 2005 GMC SIERRA 2500HD SLT 6.6L LLY DURAMAX DIESEL | $36,995 | https://www.craigslist.org/view/d/houston-2005-gmc-sierra-2500hd-slt-66l/JNy2qvHl8RGG0_uZLa91jA
+NEW   denver | 2007 GMC SIERRA 2500HD CLASSIC SLE 6.6L LBZ DURAMAX DIESEL 54K | $32,995 | https://www.craigslist.org/view/d/houston-2007-gmc-sierra-2500hd-classic/YG1ba_Hl8RGKw_mx0SOorQ
+NEW   denver | 2005 GMC SIERRA 2500HD SLT 6.6L LLY DURAMAX DIESEL | $35,995 | https://www.craigslist.org/view/d/houston-2005-gmc-sierra-2500hd-slt-66l/ZGnO6fDl8RGp5em3NAZSFA
+NEW   denver | 2021 GMC Sierra 1500 4WD Crew Cab Short Box AT4 | $32,988 | https://www.craigslist.org/view/d/denver-2021-gmc-sierra-wd-crew-cab/SP26cBDl8RGY2ruDpUZ3wg
+NEW   denver | 2019 GMC Sierra 1500 AT4 | $28,988 | https://www.craigslist.org/view/d/denver-2019-gmc-sierra-1500-at4/5I0ER6zj8RGvppSibzB5pA
+NEW   denver | 2019 GMC Canyon, 4WD Duramax | $23,500 | https://www.craigslist.org/view/d/dupont-2019-gmc-canyon-4wd-duramax/3kzwMW7pWjCeRHUohsvGwd
+NEW   denver | 2019 Chevrolet Tahoe 4x4 4WD Chevy LT SUV | $18,900 | https://www.craigslist.org/view/d/denver-2019-chevrolet-tahoe-4x4-4wd/qu8tlc708RGLorF5Hajdkg
+NEW   denver | 2019 Honda Pilot AWD All Wheel Drive LX SUV | $15,900 | https://www.craigslist.org/view/d/denver-2019-honda-pilot-awd-all-wheel/-sNC18v08RGNQZDSvSMlOw
+NEW   denver | 2014 GMC 2500HD Sierra SLT Duramax. Deleted | $20,000 | https://www.craigslist.org/view/d/aurora-2014-gmc-2500hd-sierra-slt/6yEsoEDXpA2VGRKPGjrsvy
+NEW   denver | 1990 GMC Suburban V15004WD SUV | $39,995 | https://www.craigslist.org/view/d/houston-1990-gmc-suburban-v15004wd-suv/Xhv_1fDl8RGgopevoKlzVw
+NEW   denver | 2014 Ford F150 XLT 4x4 Super Crew | $16,450 | https://www.craigslist.org/view/d/littleton-2014-ford-f150-xlt-4x4-super/vPUf7KvteRPjHTTAEu8jgs
