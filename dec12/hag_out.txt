@@ -1,0 +1,78 @@
+359275 33 https://www.hagerty.com/marketplace/search?q=k10
+359275 33 https://www.hagerty.com/marketplace/search?q=k20
+359275 33 https://www.hagerty.com/marketplace/search?q=k15
+359293 33 https://www.hagerty.com/marketplace/search?q=k1500
+359339 33 https://www.hagerty.com/marketplace/search?q=square%20body
+359331 33 https://www.hagerty.com/marketplace/search?q=squarebody
+359333 33 https://www.hagerty.com/marketplace/search?q=gmc%20sierra
+359307 33 https://www.hagerty.com/marketplace/search?q=gmc%20k15
+359413 33 https://www.hagerty.com/marketplace/search?q=chevrolet%20pickup%204x4
+359275 33 https://www.hagerty.com/marketplace/search?q=v10
+359315 33 https://www.hagerty.com/marketplace/search?q=cheyenne
+359365 33 https://www.hagerty.com/marketplace/search?q=silverado%201987
+359363 33 https://www.hagerty.com/marketplace/search?q=scottsdale%20k10
+220057 15 https://www.hagerty.com/marketplace/chevrolet/k10
+176644 8 https://www.hagerty.com/marketplace/chevrolet/k20
+35336 0 https://www.hagerty.com/marketplace/gmc/k15
+184911 8 https://www.hagerty.com/marketplace/gmc/k1500
+208504 11 https://www.hagerty.com/marketplace/gmc/sierra
+288873 26 https://www.hagerty.com/marketplace/chevrolet/c10
+193988 10 https://www.hagerty.com/marketplace/chevrolet/k5
+OLD   https://www.hagerty.com/marketplace/auction/1967-Chevrolet-C10/06a9b273-dddb-472b-837f-20f9d6fa62fd
+OLD   https://www.hagerty.com/marketplace/auction/1968-Chevrolet-C10/31242e6c-3db8-4115-8e51-f9c53d7e6855
+OLD   https://www.hagerty.com/marketplace/auction/1968-Chevrolet-Camaro/e043bee9-c8fa-4e03-994c-b9ddfd9952c5
+OLD   https://www.hagerty.com/marketplace/auction/1968-Chevrolet-Chevelle/c6d8a418-1594-5f12-be52-2e6c603b2116
+KNOWN https://www.hagerty.com/marketplace/auction/1968-Chevrolet-K20/66173ac5-24e0-4a20-aee5-4787333b2cac
+OLD   https://www.hagerty.com/marketplace/auction/1969-Chevrolet-C10/79c0c551-e119-4a5a-892b-ce3103c9fb52
+OLD   https://www.hagerty.com/marketplace/auction/1969-Chevrolet-C10/bf026664-bf24-47b8-a528-cf164166dfdc
+OLD   https://www.hagerty.com/marketplace/auction/1969-Chevrolet-C10/c4c615fa-f712-44fa-8d23-812ba06bfdac
+KNOWN https://www.hagerty.com/marketplace/auction/1969-Chevrolet-K10/62635f5d-2ad8-4759-b039-c6f4186e2a13
+OLD   https://www.hagerty.com/marketplace/auction/1971-Chevrolet-C10/a1a42059-041e-44d4-9f6f-05b65b83237e
+OLD   https://www.hagerty.com/marketplace/auction/1971-Chevrolet-K5-Blazer/b4704051-4fb0-496a-a68e-88e98ca77531
+OLD   https://www.hagerty.com/marketplace/auction/1972-Chevrolet-C10/0bb3acf9-c56a-46a5-a713-0e9eeb445b4c
+OLD   https://www.hagerty.com/marketplace/auction/1972-Chevrolet-C10/57918da8-8592-42f2-8a9e-4ff9726e9920
+NEW   https://www.hagerty.com/marketplace/auction/1972-Chevrolet-Camaro/5285b655-b982-42b8-a257-d3b19a972bd0
+KNOWN https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K10/014cf1e3-588d-41e8-9a13-b5ab83e0db7f
+KNOWN https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K10/288956f8-68af-4176-8142-f8efd4eb9c72
+KNOWN https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K10/6fd2e36d-c0cf-4373-8044-9fbd68ccea48
+OLD   https://www.hagerty.com/marketplace/auction/1972-Chevrolet-K5/2e108e05-1181-4072-a908-05fc36470367
+OLD   https://www.hagerty.com/marketplace/auction/1974-Chevrolet-K5-Blazer/97a221aa-1b44-4d0c-b8d6-6a7221ed8b02
+OLD   https://www.hagerty.com/marketplace/auction/1976-Chevrolet-C10/50744a61-b7db-483f-9f22-4dffe60daffc
+OLD   https://www.hagerty.com/marketplace/auction/1977-Chevrolet-C10/86ade26c-689f-438a-b0d8-2c29e3e37cdc
+KNOWN https://www.hagerty.com/marketplace/auction/1977-Chevrolet-K10/PpSjFzDLhQ0uroOAM45nM
+KNOWN https://www.hagerty.com/marketplace/auction/1977-GMC-K1500/76bdc30d-2bb3-4cc8-97ff-9971f607d514
+KNOWN https://www.hagerty.com/marketplace/auction/1978-Chevrolet-K10/d4550c82-9367-45ce-a740-6c3fbc804949
+KNOWN https://www.hagerty.com/marketplace/auction/1978-GMC-K1500/78483934-b451-4376-9686-04bac26ab591
+KNOWN https://www.hagerty.com/marketplace/auction/1978-GMC-K1500/c3473b8a-60ed-470a-a80a-70fc0b144314
+NEW   https://www.hagerty.com/marketplace/auction/1979-Chevrolet-Corvette/8c61bc03-8cb4-45f7-8f9a-d5e669fa8e82
+KNOWN https://www.hagerty.com/marketplace/auction/1979-Chevrolet-K20/10cc9cdd-cf9a-496f-adf3-eedb369f0237
+KNOWN https://www.hagerty.com/marketplace/auction/1979-Chevrolet-K20/9dbebbcb-2487-4796-abc5-09da41f476e2
+KNOWN https://www.hagerty.com/marketplace/auction/1979-Chevrolet-K20/d6b31c7a-cb3e-447e-b133-8b82098f54ab
+OLD   https://www.hagerty.com/marketplace/auction/1980-Chevrolet-K5-Blazer/bcd857f0-e7ae-4017-93d6-fb76dfe4aa87
+OLD   https://www.hagerty.com/marketplace/auction/1981-Chevrolet-Corvette/4ca0ef4c-93ad-4884-b6db-fb80fcbe781c
+KNOWN https://www.hagerty.com/marketplace/auction/1981-Chevrolet-K10/6bcd94a4-fcd5-40ea-9e1d-7195fb68c803
+OLD   https://www.hagerty.com/marketplace/auction/1983-Chevrolet-C10/0c0c1d8b-0031-4f65-aa9c-392b0a821021
+KNOWN https://www.hagerty.com/marketplace/auction/1984-Chevrolet-K10/4b76e4ae-6ae7-47d2-a904-451b6c98288c
+KNOWN https://www.hagerty.com/marketplace/auction/1984-Chevrolet-K10/7f04b728-7ceb-4f84-8524-d1affd86af26
+OLD   https://www.hagerty.com/marketplace/auction/1984-Chevrolet-K5-Blazer/5mTGwNXs4YyXs27IsEpeXy
+OLD   https://www.hagerty.com/marketplace/auction/1984-Chevrolet-K5-Blazer/b94a1bc3-55d1-4304-a811-93ec80d114f6
+KNOWN https://www.hagerty.com/marketplace/auction/1985-Chevrolet-K20-Pickup/721d7fd3-8408-4143-9ddd-77a0955908ba
+KNOWN https://www.hagerty.com/marketplace/auction/1985-Chevrolet-K20/c43ee3cb-8dec-49e6-bc96-404b1113b059
+KNOWN https://www.hagerty.com/marketplace/auction/1985-GMC-K1500/b55b2243-b527-4734-a213-b45f91ebe1e3
+OLD   https://www.hagerty.com/marketplace/auction/1986-Chevrolet-K10-Blazer/6a479a59-6d20-49e6-96af-5920316074d6
+OLD   https://www.hagerty.com/marketplace/auction/1987-Chevrolet-K5-Blazer/0ac676b7-6d3d-4e65-b260-6244cce2f9d2
+OLD   https://www.hagerty.com/marketplace/classified/1968-Chevrolet-C10/ab7f736b-571d-4ec2-9808-41235694c5f1
+OLD   https://www.hagerty.com/marketplace/classified/1969-Chevrolet-C10/35cd38b7-70e1-48aa-8472-d9fea409c25b
+OLD   https://www.hagerty.com/marketplace/classified/1969-Chevrolet-C10/3a526b2a-44c4-494d-877f-acd1bad09789
+OLD   https://www.hagerty.com/marketplace/classified/1969-Chevrolet-C10/99e2b5c6-a722-4dba-b01a-fbcc6d41b12e
+OLD   https://www.hagerty.com/marketplace/classified/1972-Chevrolet-C10/171e00f2-c09e-4ca6-906b-23decdf56de0
+KNOWN https://www.hagerty.com/marketplace/classified/1972-Chevrolet-K20/14ba6807-54a4-4ab0-9b5b-8936c4ee3073
+KNOWN https://www.hagerty.com/marketplace/classified/1973-GMC-Sierra-1500/9965bb94-c64d-43c2-b38f-4cac149d6ca9
+OLD   https://www.hagerty.com/marketplace/classified/1975-Chevrolet-C10/1acba3d1-c74d-4820-b556-f171c819caa7
+OLD   https://www.hagerty.com/marketplace/classified/1975-Chevrolet-C10/bbc1a85c-a89d-4635-bf34-db14b56bfb0c
+KNOWN https://www.hagerty.com/marketplace/classified/1977-Chevrolet-K10-shortbed/e19291a7-c8f8-4a51-ac31-b8aa27aba652
+OLD   https://www.hagerty.com/marketplace/classified/1978-Chevrolet-K10-Blazer/fd7ffe37-b940-4551-9c32-721223fa8834
+OLD   https://www.hagerty.com/marketplace/classified/1979-Chevrolet-K10-Blazer/1b8a445a-ade6-4d5a-8079-580deef1e412
+OLD   https://www.hagerty.com/marketplace/classified/1984-Chevrolet-C10/19edf1e6-8b44-4095-aa36-76243bed6000
+KNOWN https://www.hagerty.com/marketplace/classified/1984-Chevrolet-K10/b54881a7-c07f-4aa9-a43c-0fc15505e917
+KNOWN https://www.hagerty.com/marketplace/classified/1985-GMC-K1500/111175f9-b852-405b-ae51-f839b833d7b2

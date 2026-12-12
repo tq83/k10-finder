@@ -1,0 +1,125 @@
+K10 ALERT, PHASE 1 (web executor), Sat Dec 12 2026 MORNING, about 8:20-8:55 AM Arizona time (MST, box clock)
+Batch: new_dec12_exec.json (5 new + 5 tracked updates, 0 comps). NOT merged, NOT published, seen list NOT edited. Scratch: dec12/ (seen-list additions in dec12/seen_add.txt)
+
+== DRY RUN (read-only; listings.json unchanged) ==
+python3 merge_listings.py new_dec12_exec.json --dry-run
+added 5: k10-332, k10-333, k10-334, k10-335, k10-336
+updated 5: k10-295(price,notes), k10-311(notes), k10-312(price,notes), k10-318(price,notes), k10-323(notes)
+removed 2: k10-295 [auction ended], k10-311 [auction ended]
+now 206 active listings, 41 comps
+dry run: nothing written
+
+Dry run WITH the planned args (also read-only):
+added 5: k10-332, k10-333, k10-334, k10-335, k10-336
+updated 5: (same as above)
+removed 3: k10-124 [removed (gone/sold elsewhere)], k10-295 [sold $32500], k10-311 [auction ended]
+now 205 active listings, 42 comps
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_dec12_exec.json \
+  --remove "https://www.davisautosales.com/windowsticker/vehicle/1248565/1982_CHEVROLET_C/K_10" \
+  --sold https://bringatrailer.com/listing/1977-chevrolet-k10-pickup-21/=32500
+# k10-311 eBay '85 GMC ended unsold; the merge moves it to removed automatically as "auction ended" (no --sold).
+# Planned ids: k10-332 BaT '87 V10, k10-333 BaT '71 K20, k10-334 Fourbie '70 GMC K2500, k10-335 Fourbie '75 K20, k10-336 BJ '87 GMC V1500.
+
+== --remove ==
+- k10-124 Davis '82 K10 (stock 82C2568, $39,995): it's gone from the davisautosales square-body list (davis.py shows GONE vs yesterday) AND from davis4x4 (WebFetch). Its window-sticker URL now redirects to the general /inventory page, the same pattern k10-123 showed when it sold on Dec 9. Treat it as sold or pulled.
+
+== --sold ==
+- k10-295 BaT '77 K10 Silverado 400/auto (Griot's consignment): SOLD for $32,500 on Fri Dec 11 (GriotsMotors to MEA720, 939 watchers, ended about 11:47 AM AZ). It becomes a comp. That's above the $28,500 '77 K10 comp from 11/29.
+
+== NEW FINDS (in batch) ==
+1) k10-332 1987 Chevrolet V10 Silverado Fleetside 4x4, 4-speed (BaT, dealer, has a reserve). Stigler, OK.
+   - 5.7L 350 V8 / 4-speed manual, dual-range transfer case, manual hubs
+   - Current bid $20,255 (513 watchers). Ends Fri Dec 18 at 1:59 PM AZ.
+   - Mileage: 18k shown on the 5-digit odometer (about 1,500 added by the dealer). Total unknown (TMU), and the OK title says "Exempt".
+   - https://bringatrailer.com/listing/1987-chevrolet-c-k-v10-pickup-44/
+   - Condition: Nevada history, bought by the dealer from the reported second owner in 2026. Recent white repaint over Saddle Tan cloth. Spray-in liner, factory A/C, cassette, dual tanks, 15in Rally wheels with new 31in Grabber X3s, clean Carfax. Chassis 1GCEV14K7HJ142893 (V = 4WD).
+   - Red flags: the OK title has a "Classic" brand plus the exempt odometer, so ask what was under the fresh repaint. The voltage gauge reads inaccurately. Has a reserve; $0 doc fee.
+   - Fair price take: BaT '87 V10 Silverado SB $46,000 (11/28), BaT '87 V10 Custom Deluxe 4-spd $10,000 (11/18, Canadian-market), BaT '87 GMC V1500 $29,524 (8/12), BJ '87 V10 lifted $42,900 (1/2025). For a stock repainted long-bed 4-speed, about $22-30k is fair, and over about $32k is pricey. valueRating fair.
+2) k10-333 1971 Chevrolet "K20" pickup 4x4, 6.0 Vortec swap (BaT, dealer, has a reserve). Lomira, WI.
+   - 6.0L Vortec (installed 2026) / 4L80E, dual-range transfer case
+   - Current bid $11,000 (544 watchers). Ends Fri Dec 18 at 11:42 AM AZ.
+   - Mileage: 180 shown on replacement Dakota Digital gauges (about 108 since the swap). TMU.
+   - https://bringatrailer.com/listing/1971-chevrolet-k20-pickup-9/
+   - Condition: blue/white repaint, suspension lift with 37in Baja Legends on 17in Mickey Thompsons, hydroboost 4-wheel discs, spray-in liner, Wisconsin title.
+   - Red flags: chassis KE141Z645896 is a factory K, but under the standard 1967-72 decode the "14" series means half-ton (K10), not K20, so ask what axles and springs it has. BaT pictures bubbling in the lower passenger door jamb. The swap is fresh.
+   - Fair price take: BaT '73 K20 lifted $49,000 (12/3), '72 K10 454 4-spd $25,250 (11/6), '70 K10 modified $45,750 (11/20). With the VIN question and the rust, about $20-30k is fair. valueRating fair.
+3) k10-334 1970 GMC K2500 3/4-ton 4x4, 396 big block (Fourbie Exchange, dealer Dover Speed Shop). Stow, MA.
+   - 396 V8 / original TH400 automatic
+   - $34,900 asking
+   - Mileage: 4,633 shown (TMU)
+   - https://www.fourbieexchange.com/listing/1970-gmc-k2500-44-34-ton
+   - Condition (seller's claims): spent its life in Oregon and is rust-free, with solid floors, frame, cab corners and bed. Original White/Medium Blue, black vinyl bench, PS/PB, HD springs, 2in Rough Country lift, factory steel wheels, new Kenda A/Ts, clean OR title.
+   - Red flags: VIN is "upon request", so the 4x4, series and engine aren't verified. Condition is seller-reported only. It's an East Coast truck that would need shipping.
+   - Fair price take: Hagerty asks are '70 K20 $33,995 (k10-176) and '72 K20 $39,500 OBO (k10-177). BaT '73 K20 sold $49,000 (12/3) and '78 K20 Scottsdale $24,000 (10/30). Fair in the low-to-mid $30s. valueRating fair.
+4) k10-335 1975 Chevrolet K20 Scottsdale 3/4-ton 4x4, one owner, original paint (Dover Speed Shop). Stow, MA. ALSO ON ClassicCars.com CC-2136434 (Holliston, MA).
+   - Original 350 V8 / original 4-speed manual
+   - $28,900 on Fourbie. The ClassicCars details say $28,500, while its description says $28,900.
+   - Mileage: 33,388 "original miles" per the seller (the CC copy lists odometer 0)
+   - https://www.fourbieexchange.com/listing/1975-chevrolet-k20-scottsdale-4x4
+   - Condition (seller's claims): one owner from new, original Moss Gold/Frost White paint and metal, SoCal life with no salt, factory A/C that blows cold, power discs, original brown cloth bench, new Power King tires, original CA title from new.
+   - Red flags: every claim comes from the seller, and the VIN is on request. Ask for the CA title and records. It's a long-bed 3/4-ton at stock height.
+   - Fair price take: BaT '78 K20 Scottsdale lifted $24,000 (10/30), '85 K20 Scottsdale $17,155 (11/5), '86 K20 ZZ4 $21,750 (11/3), '76 K10 Scottsdale $23,500 (10/21). If the one-owner, original-paint story checks out, about $24-30k is fair. valueRating fair.
+5) k10-336 1987 GMC V1500 short bed 4x4, LS3, 12in lift (Barrett-Jackson Scottsdale 2027, No Reserve, BJ ID 306200). ARIZONA (WestWorld).
+   - Rebuilt LS3 (from a 2012 Camaro) / 700R4 with FTI 3,600 stall. Rebuilt 1-ton axles with 5.13s and lockers.
+   - No price: it's an auction lot (Jan 23-31, 2027; day and lot number not posted yet). No Reserve; add the buyer's premium.
+   - Mileage: not stated (TMU)
+   - https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1987-gmc-v1500-custom-pickup-306200
+   - Condition per BJ: 12in spring lift, high steer, 40in Toyo M/Ts on 22in Fuel wheels, two-tone paint, bed toolbox, black buckets and console, amp/sub audio. VIN 1GTEV14K9HF713481 (V = 4WD).
+   - Red flags: this is a heavily modified mud/show build, not a stock square body. There's no mileage, rust or builder info.
+   - Fair price take: BJ comps are '87 K10 lifted $42,900 (1/2025), '85 K10 lifted $35,200 (1/2026) and '86 GMC K1500 body-off $66,000 (1/2026). Expect about $35-55k with the premium. valueRating fair. It's local, so you can inspect it.
+
+== RELISTS / CROSS-POSTS ==
+- '75 K20 Scottsdale: Fourbie $28,900 = ClassicCars CC-2136434 ($28,500 in the details). Same dealer (Dover Speed Shop), same description. One listing in the batch (the Fourbie URL); the CC URL goes on the seen list.
+- k10-311 eBay '85 GMC: ended unsold, and eBay says "the seller has relisted this item or one like this". The new item number wasn't visible; the browser pass should find it and note it as a relist (same $39,990 / $49,990?).
+- BJ 303915 '83 GMC K1500 (VIN 1GTEK14H5DJ502377): this VIN appears in Duc Auto Collection's inventory page (where every K truck is marked Sold). The BJ page says "still under review", so there are no details or photos yet. This may be the ex-Duc truck being flipped at BJ. NOT added; recheck when the page publishes.
+- No other relists found. I checked the new BaT, Fourbie, BJ and CC items against listings.json listings, removed and comps, plus the seen list and the exec/dedupe logs (VIN, stock # and text greps).
+
+== TRACKED UPDATES (in batch) ==
+k10-295 BaT '77 K10 Silverado: SOLD $32,500 Dec 11 (price 19,000 -> 32,500, notes). Use --sold.
+k10-311 eBay '85 GMC Sierra: ENDED Dec 11 10:25 AM AZ, 0 bids at $39,990, NOT SOLD (notes). Auto-removed by the merge. VIN 1GTCC... is a 2WD VIN.
+k10-312 BaT '71 modified "K10" (No Reserve): bid $15,000 -> $16,500 (916 watchers). Ends Mon Dec 14 12:23 PM AZ.
+k10-318 BaT '84 K20 Camper Special diesel: bid $18,500 -> $20,000 (591 watchers, reserve). Ends Tue Dec 15 2:03 PM AZ.
+k10-323 BaT '70 C10 4x4 conversion: bid unchanged at $12,345 (577 watchers, reserve). Ends Wed Dec 16 12:19 PM AZ.
+
+== TRACKED, UNCHANGED & LIVE ==
+- Curl check of 126 tracked buy-now URLs (non-FB, non-eBay, non-CCD): 34 loaded and 92 returned 403. Every page that loaded shows its tracked price: B&B k10-72/73/81/102/103/104/137, Davis k10-125/136/146/249/270/288, Fourbie k10-143/144/145/167/182/189/218/298/299, Sparky's k10-193, DMG k10-28 $39,990, Rickie's k10-46 $19,995, CL k10-261 $39,995, k10-276 $21,000, k10-331 $30,990. Bird's list shows k10-126 $39,000 and k10-121 $49,000.
+- Hagerty (WebFetch): k10-176 '70 K20 is live at $33,995 ("if ad is up it is available"). k10-177 '72 K20 is live at $39,500 OBO.
+- Davis: davisautosales and davis4x4 show the SAME price for every overlapping stock # (86C7419 $43,995 = k10-314, 86G6999 $39,995, 77C7972 $29,995, 84C9792 $19,995). 79C7587C $97,500 is on davis4x4 only (over cap). k10-136 87C0988T is still $34,800 "4x4 COMING SOON". 78C9442 '78 K10 and 83C1087T are still "coming soon / call for price". 85C8859 '85 K10 is $55,000 (over cap; davis4x4 shows no price). Only 82C2568 (k10-124) dropped off.
+- GR (WebFetch full list): '86 K-10 (k10-290) and '72 K-10 Cheyenne (seen) are visible. No new GM 4x4 trucks.
+- ClassicCars lists show tracked prices: k10-157 $26,500, k10-21 $45,995, k10-240 $45,000, k10-98 $47,999, k10-262 $50,495, k10-171 $23,990, k10-47 $35,999, k10-27 $35,000, k10-282 $31,900, k10-290 $40,110, k10-278 $49,995.
+- Hemmings K10 list: every card matches tracked or seen trucks, or ones already noted as under range or over cap. The $14,995 New York Mills '79 is under range, and the $44,032 '67 = k10-173.
+
+== WATCH / NOT ADDED ==
+- WWV NEW on the list: CTP5816 '72 GMC K1500 "RARE K10 4x4 V8 4SPD PS PB DISC NEW $5K TIRES WHEELS COLLECTOR TRUCK" $38,900. I couldn't open the detail page (curl 403; WebFetch list has no links) and couldn't find a ClassicCars copy yet. Browser pass should open it and check the VIN. No match in tracked or removed data.
+- WWV MHM4417 '72 GMC 1500 4x4 $39,900 (likely the Mecum KC flip from yesterday) is still listed and still needs a browser.
+- BJ 303915 '83 GMC K1500 (possible ex-Duc truck): page under review.
+- Hemmings GMC Sierra: '85 Sierra 1500 Classic is now $22,495 (was $24,495 Dec 11). It still has no link and 4x4 isn't confirmed. '86 GMC Sierra 4x4 long bed $17,500 is under range.
+- BaT out of scope: '87 V10 is the only new pre-'88 K pickup besides the '71 K20. Others are '72 K5 Blazer CST $26,500, '72 K5 4-spd conversion $8,500, K5 buggy, '85 K5 6.0, '72 GMC C1500 LS3 (2WD), '71 C20 LS3 $31,000 (2WD) and '68 GMC C1500 (2WD). The seen '76 K20 crew cab ($15,000) ends TODAY 11:38 AM AZ (not tracked).
+- ClassicCars CC-2107884 '77 GMC Sierra Classic WWV $23,900: TCL VIN (2WD), lowered. Out.
+
+== SITES CHECKED, NOTHING ELSE NEW IN SCOPE ==
+BaT (1,119 live lots via the auctions JSON, plus tracked lot pages), Cars & Bids (0 live K10), Hagerty (13 searches + 7 model pages, 78 links; only new GM links are a '72 Camaro and a '79 Corvette), ClassicCars.com (Chevy K-10, K-20, GMC K1500, GMC Sierra 67-87, 1972/1977/1979/1987 GMC), Craigslist (28 areas x 11 queries at $15-55k, 4 short responses; the only new pre-'88 GM hits are 2WD: ABQ '71 C-10 CST flatbed $15,950 and Denver '67 C10 454 $23,495, both new URLs), Fourbie (60 pages + Squarebody search, 1,663 links; new pre-'88 GM = the two Dover Speed Shop trucks), Down South (only the SOLD '87 GMC, page unchanged), Sparky's (unchanged, only k10-193), Duc (unchanged; every K truck Sold), B&B (8 pages, 112 links, only a new 2022 Camry), Bird, PC Classic (one new non-truck VIN), GR, Davis (both sites), Worldwide Vintage (full list via WebFetch), Vanguard (only the '69 GMC 1500 4x4 $129,900), Volo (no trucks on the list), Streetside (q=k10: only the '72 K10 DFW $118,495), Canyon State via classic.com (20 for sale, no pre-'88 trucks), Barrett-Jackson (classic.com BJ 2027 page, k10 + gmc queries, 1,525 lots; plus BJ vehicle pages), Hemmings (K10 + GMC Sierra lists via WebFetch), Fast Lane (list stops at 1964 cars).
+
+== UNCHECKED / NEEDS BROWSER ==
+- Classic Car Deals (redesigned site; 28 tracked CCD listings still unverified), eBay (k10-320 '87 V10 bid and the other eBay items, plus the k10-311 relist), Facebook Marketplace and Mecum: browser pass.
+- WWV detail pages (403): CTP5816 and MHM4417.
+- Gateway incl. Scottsdale: the WebFetch ?q= search returns the generic inventory (no K trucks on page 1). Covered only through ClassicCars.com (k10-240 Gateway SA '76 K20 $45,000 is still listed there).
+- Unique Classic Cars: not fetched today (yesterday's WebFetch list stopped at 1949 cars). Covered through ClassicCars.com.
+- Barrett-Jackson.com direct (curl 403); used classic.com plus BJ vehicle pages via WebFetch.
+
+== SEEN-LIST URLS TO ADD (phase 2) ==
+# new finds (in batch)
+https://bringatrailer.com/listing/1987-chevrolet-c-k-v10-pickup-44/
+https://bringatrailer.com/listing/1971-chevrolet-k20-pickup-9/
+https://www.fourbieexchange.com/listing/1970-gmc-k2500-44-34-ton
+https://www.fourbieexchange.com/listing/1975-chevrolet-k20-scottsdale-4x4
+https://www.barrett-jackson.com/2027-scottsdale/docket/vehicle/1987-gmc-v1500-custom-pickup-306200
+# cross-post of the '75 K20 (Dover Speed Shop)
+https://classiccars.com/listings/view/2136434
+# out of scope: 2WD lowered '77 GMC (WWV CTP5699)
+https://classiccars.com/listings/view/2107884
+# CL search results only, 2WD, out of scope
+https://www.craigslist.org/view/d/albuquerque-1971-chevrolet-10-cst/WK33etns8RGfQ-fhn_UPOQ
+https://www.craigslist.org/view/d/denver-1967-chevrolet-c10-chevy-step/5PIjFIHv8RGkNahcmIX_RQ
