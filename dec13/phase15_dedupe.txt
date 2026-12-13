@@ -1,0 +1,8 @@
+PHASE 1.5 dedupe of browser_dedupe_dec13.txt (Sun Dec 13 ~8:35 AM AZ). Nothing merged/published; seen list untouched.
+eBay item pages DID load via WebFetch today (curl 403); 267869018803 timed out x2.
+NEW (flagged): 147725228359 '87 V10 SB 4x4 red $28,500 OBO Garland TX private libertym_48, VIN 1GCEV14K4HJ125632, 82,857 mi = SAME miles/color/trim as Classic Auto Mall $60k '87 (VIN 1GCEV14K2HF382484, eBay 128240857755 / Hemmings 2972117) -> possible clone/scam.
+NEW (flagged, under range): 117566816731 '87 K10 CD SB 4x4 white/blue manual $18,500 OBO Bushnell FL, VIN 1GCEV14K8HF367486, 84,369 mi = SAME miles/colors as k10-320 (VIN 1GCEV14H3HS145708) -> possible clone/scam.
+OUT: 237231386926 '87 R20 VIN 1GCGR24K5HF369389 (R=2WD despite 4WD title), Rockville MD, bid $100 / BIN $44,990, ends ~9:24 AM AZ today. 336921563923 Blazer. FB 4177958569173298 / 1236509552277133 / 1191909793240698 all 2WD C10s. Mecum K287 (1186745) est $100-125k; J68 (1183353) SEMA 800hp build.
+RELISTS: 820473438667 = k10-278 (VIN 1GCEK14H8DF356415, $49,995 same). 147723710933 = k10-223 (VIN 1GCEK14H1FS195464, $23,900 same, GR stock B6788 B). 168877053679 = k10-286 (VIN 1GCEV14K3HF379478, $49,000 same). 267869018803 = k10-166 likely ($48,997, 24,245 mi; page not loaded).
+TRACKED UPDATES: k10-320 bid $2,550 -> $12,100 (24 bids). Mecum k10-284 lot V529 -> F101 (Fri Jan 15); k10-297 lot R496 -> T332 (Thu Jan 14). k10-328 L239 estimate $35-45k confirmed.
+SEEN-LIST ADDS: ebay 820473438667 147725228359 237231386926 117566816731 267869018803 168877053679 336921563923; FB 4177958569173298 1236509552277133 1191909793240698.

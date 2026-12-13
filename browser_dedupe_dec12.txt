@@ -1,0 +1,21 @@
+K10 browser pass, Dec 12 2026 (morning, Arizona time). Saved by phase 2 executor. Status: partial.
+Blockers: eBay 403 (Akamai error page, twice), classic.com search 500 and /m/chevrolet/k10/ timed out, Mecum lots page erroring (site search used instead). User's computer went offline mid-run, so later browsing used the box's own network.
+
+1) Facebook Marketplace (Phoenix, 250 mi, newest first). Searches: "K10 4x4", "square body 4x4", "GMC K15" (thin, no usable cards), "Chevy 4x4 pickup 1980", "K10". Nothing new in scope.
+ - 2647324135772171: 1982 Silverado $25,000 Prescott Valley AZ, 49,181 mi, rebuilt 350/700R, lowered on 20s, candy green. No 4x4 -> 2WD, out.
+ - 1178757698019448: 1985 Silverado "C10" $23,000 Queen Creek AZ, 1,111 mi listed, 350/700R4, yellow. 2WD, out.
+ - 2093714024609820: 1985 GMC Sierra 2500 HD $20,999 Albuquerque NM: "listing isn't available anymore".
+ - Today's picks: 1986 Silverado 4x4 $30,000 El Centro CA (= tracked k10-109, see follow-up); 1986 Chevy 3/4-ton 4x4 HD $9,800 Sedona AZ (under floor).
+2) eBay Motors: unchecked (403). k10-320 '87 V10 bid and '85 GMC Sierra result not checked.
+3) Mecum Kissimmee 2027: site search "K10" shows 4 upcoming lots, all already reported: 1186745 ('72 K10, F101), 1185488 ('83 K10, J280), 1181996 ('84 K10 Custom, J142), 1181937 ('72 K10, K287).
+4) Classic Car Deals: new URL pattern https://www.classiccardeals.com/vehicles/<stock#>/<slug>. Partial inventory scan. 4WD trucks seen: cbl02091 1970 C/K10 $71,995 (2,094 mi, UT; over budget); ams49308 1977 GMC Sierra $45,995 (70k, UT); cbl02292 1968 C/K20 $34,900 (TX, 0 mi field); cbl02309 1979 C/K20 LB $24,900 (72k, TX; text reads like a G20 van); jjb4618 1976 C/K10 $21,495 (92,456, IN). Others: pickups ams49354, cbl02058, cbl02296; V10s listed RWD cbl02621, ams49399, ams48816; RWD out: cbl02623, ams48994, ams48861, ams49016, ams49181, ams49295, cbl02337; Blazer cbl02236.
+5) Worldwide Vintage Autos 22693 (MHM4417): 1972 GMC 1500, orange, black/plaid, 92,519 mi, VIN TKE142S504762 (matches Mecum KC sale), 350/auto, factory A/C, 4x4, PS/PB, newer paint, PTO winch. Other WVA: 22695 (CTP5816 '72 GMC K1500 black 34,596 mi VIN TKE142B503878) and 22667 (WWVA1976.JF '69 GMC K10 red) -> both 404 on follow-up.
+6) classic.com: unchecked (500 / timeout).
+
+FOLLOW-UP
+a) FB 1634620551771204 = tracked k10-109: 1986 Silverado 4X4, $30,000 ("30K OBO"), El Centro CA (seller says Holtville), listed 10 weeks ago, 11,111 mi (implausible), automatic, "6.0 LS 4L65 TRANY", white/black, 2 owners, paid off, clean title, AC. Seller Samuel Aguilar, 10 ratings, joined FB 2024. Verbatim: "SILVERADO 1500 4X4 1986 AC 6.0 LS 4L65 TRANY CLEAN TITLE MANY EXTRAS 30K OBO. HOLTVILLE CA." Red flags: implausible miles, undocumented swap, new account, 10 weeks listed, no VIN. ~11 photos + video; 3 full-size fbcdn URLs captured (signed, expiring; oe=6B232DCD / 6B2339AC / 6B232511). Not shown by "1986 silverado 4x4" newest-first search; found via "silverado" $29k-31k price filter.
+b) WWV 22693 asking $39,900 (est. $613/mo), photo https://cdn.dealeraccelerate.com/worldwide/1/11158/698075/1920x1440/w/1972-gmc-1500 (also 790x1024). 22695 and 22667: 404.
+c) eBay: retry 403 "Error Page | eBay"; left.
+Screenshot (Prescott Valley truck): file:///cursor/stores/user/grok-bot/agents/a90d5682-b7fb-459e-975b-d97f2a366439/assets/646933591c0e48da2b20fda6ec3a0f36a915417eea87514da24439d5c009d587.png
+
+PHASE 2 ACTIONS (executor): merged new_dec12_exec.json (17 added k10-332..348, 6 updated, 11 removed incl. 8 CCD re-points), added Mecum KC comp for VIN TKE142S504762 ($31,900, Dec 4 2026). See exec_dec12.txt / dec12/merge_args_ph2.txt.

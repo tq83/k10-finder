@@ -123,3 +123,10 @@ https://classiccars.com/listings/view/2107884
 # CL search results only, 2WD, out of scope
 https://www.craigslist.org/view/d/albuquerque-1971-chevrolet-10-cst/WK33etns8RGfQ-fhn_UPOQ
 https://www.craigslist.org/view/d/denver-1967-chevrolet-c10-chevy-step/5PIjFIHv8RGkNahcmIX_RQ
+
+== PHASE 2 (Dec 12 ~9:00-9:40 AM AZ) ==
+Batch new_dec12_exec.json extended (phase-1 copy in dec12/new_dec12_exec.phase1_backup.json; builder dec12/build_ph2.py). Merge args in dec12/merge_args_ph2.txt.
+added 17: k10-332..336 (phase 1), k10-337 WWV '72 GMC K1500 flip $39,900, k10-338..345 CCD re-points (old k10-21,45,52,100,203,239,250,289), k10-346 CCD '85 K10 6.2D $34,900 (relist of k10-233), k10-347 CCD '76 K20 camper $27,495 (relist of k10-210), k10-348 CCD '67 K10 $27,000 (relist of k10-11).
+updated 6 incl. k10-109 (FB El Centro, still $30k OBO; kept the 7 locally saved photos, merge won't swap to fbcdn).
+removed 11 (k10-124 Davis, 8 old CCD /Listing/ URLs, k10-295 sold $32,500, k10-311 ended). Comp added: Mecum KC Dec 4 '72 GMC K1500 VIN TKE142S504762 $31,900.
+publish.sh exit 3 -> Render trigger_deploy dep-dcemkpl9fdbs73fk3i6g -> publish.sh --wait exit 0 (LIVE, 209 listings, 43 comps). Seen list +21 URLs.

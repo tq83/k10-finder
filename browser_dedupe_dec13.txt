@@ -1,0 +1,118 @@
+K10 browser pass, Dec 13 2026 morning (AZ). Raw report from browser subagent:
+
+Status: partial. I couldn't open the Facebook listings' photos, and I didn't pull per-lot URLs for Mecum.
+
+Some of the earlier browsing may have run through your computer, which is now offline. The later checks, including Classic Car Deals, ran over this box's own network.
+
+Several sites showed price-like numbers that look wrong (Classic.com $9,270, Hemmings $12,550). I've flagged them below. No sign-ins and no messages to sellers. No captcha appeared on any site.
+
+**1) Facebook Marketplace (Phoenix, newest first, $15k–55k, radius set to 250 mi)**
+The page header showed "Within 155 mi", so the radius may not have applied. I ran all five searches: "K10 4x4", "square body 4x4", "K10", "GMC K15", "Chevy 4x4 1980". There were no 4x4 square-body listings in range. The only square-body trucks were these three, and none is a 4x4:
+- 1984 Chevrolet C10, $43,000, Phoenix AZ. https://www.facebook.com/marketplace/item/4177958569173298/
+  - Listed 13 hours ago.
+  - It is a short bed with a rebuilt 5.3 LS and 4L60E, lowered 4/6, 3,800 miles.
+  - It has custom interior, mags, and a bed cover. The text doesn't say 4x4, so it is probably 2WD.
+  - Photo URLs for this listing:
+    - https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/937591957_2095452948082413_665584991517876884_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&ccb=1-7&_nc_sid=92e707
+    - https://scontent-iad3-1.xx.fbcdn.net/v/t45.5328-4/958114892_2068568307150437_484797324242802380_n.jpg
+    - https://scontent-iad3-1.xx.fbcdn.net/v/t45.5328-4/951315639_1603163301907150_6972465916762260899_n.jpg
+    - https://scontent-iad3-1.xx.fbcdn.net/v/t45.5328-4/958114817_1510142441212913_2500536612844637680_n.jpg
+  - The first link is trimmed. The second through fourth are cut off before their query strings. The full links carry signed `oh=`/`oe=` tokens that expire. The first image is a 720px version.
+  - The extra images I pulled may include "related listing" thumbnails, so confirm they belong to this truck.
+- 1973 Chevrolet C10, $28,000, Running Springs CA. https://www.facebook.com/marketplace/item/1236509552277133/
+  - Listed 7 hours ago, 5,000 miles, 350 with automatic.
+  - Air bags, 22" IROC wheels, raised bed. The text doesn't say 4x4.
+- 1983 Chevrolet C10, $20,000, Las Vegas NV. https://www.facebook.com/marketplace/item/1191909793240698/
+  - Listed 8 hours ago, 60,000 miles, LT1 with 8L90 automatic.
+  - Described as an unfinished project and "Rear-wheel drive".
+- Also seen but out of range or not a match:
+  - 1976 Chevrolet K10, $3,500, Hurricane UT.
+  - K10 Squarebody 4x4 dog dish hubcaps listing, $125, Tucson AZ. The price looks like a placeholder.
+  - 1983 GMC Sierra 1500, $6,000, in "Az Square Body Chevys" (a Facebook group, not the Marketplace search).
+
+**2) eBay Motors** (the searches were filtered to $15k–55k, sorted newest). Locations show only "United States" in the results.
+- 1967 Chevrolet K10, $47,999 or Best Offer, 62,385 mi. https://www.ebay.com/itm/257892388566
+- 1969 Chevrolet K10 4x4, $42,495 or Best Offer. https://www.ebay.com/itm/900153365172
+- 1971 Chevrolet K-10 4X4, $39,995 or Best Offer, 97,158 mi. https://www.ebay.com/itm/147710537337
+- 1978 Chevrolet K-10 Custom Deluxe Stepside, $16,500 or Best Offer. https://www.ebay.com/itm/128240848856
+- 1980 Chevrolet K-20 Squarebody 4x4, $29,500 Buy It Now, 25,852 mi. https://www.ebay.com/itm/307280953935
+- 1981 Chevrolet K10 Silverado 4WD, $26,900 or Best Offer. https://www.ebay.com/itm/147718974277
+- 1983 Chevrolet K10, $49,995 or Best Offer, 391 mi. https://www.ebay.com/itm/820473438667
+- 1984 Chevrolet K10 Silverado 4x4, $30,900, classified ad, 108,315 mi. https://www.ebay.com/itm/227652936675
+- 1985 Chevrolet K10 4WD, $23,900 or Best Offer. https://www.ebay.com/itm/147723710933
+- 1985 Chevrolet K-10 Squarebody 4x4, $55,000 Buy It Now, 130,220 mi. https://www.ebay.com/itm/307280953952
+- 1986 Chevrolet K10 4WD, $34,900 or Best Offer. https://www.ebay.com/itm/147722035509
+- 1986 Chevrolet K10 4WD, $39,900 or Best Offer. https://www.ebay.com/itm/147720854515
+- 1987 Chevrolet V10 Silverado Short Bed 4x4, $28,500 or Best Offer, 82,857 mi. https://www.ebay.com/itm/147725228359
+- 1987 Chevrolet V10 Silverado 4x4, $60,000 or Best Offer. https://www.ebay.com/itm/128240857755
+- 1987 Chevrolet R/V 20 Silverado 4WD, $44,990 Buy It Now (current bid $100, 1 bid), 72,449 mi. https://www.ebay.com/itm/237231386926
+- 1987 Chevrolet C/K 1500 4WD, $12,100 current bid, 24 bids, 123 pictures. https://www.ebay.com/itm/840204365468. The bid is below your range and I did not record the end time.
+- 1987 Chevrolet C/K 1500 4WD manual, $18,500 or Best Offer, 84,369 mi. https://www.ebay.com/itm/117566816731
+- Listed as 1987 "V10" but not confirmed 4x4 (these may be RWD, K5 or Suburban):
+  - $48,997, 24,245 mi. https://www.ebay.com/itm/267869018803
+  - $49,000, 13,721 mi. https://www.ebay.com/itm/168877053679
+  - 1987 Blazer V10 4WD, $20,000. https://www.ebay.com/itm/336921563923
+- Possible 4x4 but listed as RWD: 1980 C/K 1500 Squarebody Stepside "4x4 Lifted", $47,995. https://www.ebay.com/itm/307325396677
+- I didn't record end times.
+
+**3) Mecum Kissimmee 2027.** I found no "K5" lots. URLs per lot weren't captured. Lots from the site's `?q=` search, other than your four known lot IDs. I can't match lot numbers to your four known IDs.
+- K10 search:
+  - K287: 1972 K10 Pickup, 402 V-8 automatic
+  - J280: 1983 K10 Pickup, 502/510 hp automatic
+  - J142: 1984 K10 Custom Pickup (JB Conversions build)
+  - F101: 1972 K10 Pickup, 350 automatic, Vintage Air
+  - L239: 1979 K10 Pickup, 383/479 hp, 4-speed
+  - L200: 1983 K10 Pickup, 540 CI automatic
+  - K318: 1970 K10 CST Pickup
+  - K112: 1983 K10 Silverado Pickup
+  - J127: 1982 K10 Silverado Pickup, 9,825 miles
+- K20 search: J68, 1967 GMC K20 Custom Pickup (800 hp, SEMA Best of Show truck).
+- K15/K1500 search:
+  - T332: 1986 GMC Sierra K1500 Custom Pickup, ZZ502 crate engine
+  - G213: 1991 GMC K1500 (out of year range)
+  - W327: 1998 K1500 (out of year range)
+- The first batch above may overlap your four known lots. Search results are not pre-filtered against them.
+
+**4) Classic.com.** `/m/chevrolet/k10/` and the GMC page returned 404, so I used `https://www.classic.com/search?q=chevrolet+k10` (2,336 related listings). The first 24 results are listed below. Prices carry a "*" on the page, so I assume they are not final. 4x4 status is not shown on these cards.
+- 1986 K10 Long Bed, Commerce Twp MI, $35,110, GR Auto Gallery, Dec 8. /veh/1986-chevrolet-k10-long-bed-pickup-2gcek14hxg11899-nKyL8Dp/
+- 1986 K10 Long Bed, Plainfield IN, $40,110, GR Auto Gallery, Dec 4. /veh/1986-chevrolet-k10-long-bed-pickup-2gcek14h6g11983-WqQV3bW/
+- 1985 K10, Grand Rapids MI, $24,110, GR Auto Gallery, Dec 2. /veh/1985-chevrolet-k10-customdeluxe-short-bed-pickup-1-nO7GXEn/
+- 1981 K10, Grand Rapids MI, $27,110, GR Auto Gallery, Dec 2. /veh/1981-chevrolet-k10-short-bed-pickup-1gcek14h2bf350-pgwYVOp/
+- 1984 K10, Mankato MN, $26,900, Unique Classic Cars, Dec 9. /veh/1984-chevrolet-k10-long-bed-pickup-1gcek14h2ef3064-pJbwDgp/
+- 1977 K10 Scottsdale, Salem Lakes WI, $12,995 (below range), Salem Autosports. /veh/1977-chevrolet-k10-scottsdale-long-bed-pickup-ckl1-nXDJl1n/
+- 1977 K10 Short Bed, Grand Rapids MI, $30,110, GR Auto Gallery, Oct 31.
+- 1978 K10 Step Side, Morgantown PA, $16,500, Classic Auto Mall, Nov 17.
+- 1986 K10 Short Bed, Brookings SD, $13,550 (below range), B & B Auto Sales.
+- 1984 K10, Fort Wayne IN, $9,270 (below range), KBZ Motorwerks.
+- Out of range: 1972 K10 ($118,495, $144,900, $165,180) and a 1972 B & B stepside at $35,950 (an early-gen truck).
+
+**5) Cars & Bids and Hemmings**
+- Cars & Bids has no live auctions. The four results are all ended and sold:
+  - 1986 K5 Blazer 4x4, $5,850, ended 9/3/26.
+  - 1985 K10 Silverado 4x4, $18,000, ended 7/23/24.
+  - 1984 K10 4x4, $20,750, ended 12/4/23.
+  - 1984 K10 4x4, $19,250, ended 9/26/23.
+- Hemmings K10 listings, all classified ads. Locations are in the URLs. The `/classifieds/listing/...` links are below.
+  - 1979 K10 Bonanza Short Bed 4x4 Pickup, Morgantown PA, $36,500. 1979-chevrolet-k10-morgantown-pa-2976738
+  - 1979 K10 Silverado 4x4 with 350 V8, $13,900 (below range, no location seen).
+  - 1979 K10 Pickup, $40,995 (no location seen).
+  - 1987 K10 Silverado Short Bed 4x4, Morgantown PA, $60,000. 1987-chevrolet-k10-morgantown-pa-2972117
+  - 1986 K10 4x4, Mankato MN, $30,175. 1986-chevrolet-k10-mankato-mn-2973426
+  - 1984 K10, Mankato MN, $26,900. 1984-chevrolet-k10-mankato-mn-2982393
+  - 1986 K10, Plainfield IN, $40,110. 1986-chevrolet-k10-plainfield-in-2982497
+  - 1980 K10, Denver CO, $31,900. 1980-chevrolet-k10-denver-co-2980985
+  - 1981 K10, Denver CO, $22,900. 1981-chevrolet-k10-denver-co-2972096
+  - 1983 K10, St Charles MO, $49,995. 1983-chevrolet-k10-st-charles-mo-2980787
+  - 1985 K10, Grand Rapids MI, $24,110, and 1985 K10, Runnemede NJ, $26,000.
+  - 1977 K10, Grand Rapids MI, $30,110.
+  - 1971 K10 4x4, Concord NC, $50,495, and 1971 K10 Brookings SD, $12,550 (both early-gen, not square body).
+- 4x4 status isn't shown on most Hemmings cards.
+- Hemmings showed background 401/403 errors, but the page loaded fine.
+
+**6) Classic Car Deals.** I scanned New Arrivals and Our Showroom. No 4WD Chevy/GMC pickups from 1967–87 were listed. I did not check the In Auction page or use the site's inventory filters.
+- 1977 Chevrolet C/K 10 Silverado RWD, $24,900, Texas. This is rear-wheel drive.
+- 1987 Chevrolet R/V 10 RWD, $24,900, Michigan. This is rear-wheel drive.
+- 1972 GMC Jimmy 4WD, $84,500, Michigan. It is an SUV and out of range.
+- Stock numbers appear in the URL pattern, but I didn't record them for the two RWD trucks above.
+
+Blocker: other. Facebook gave no 4x4 matches in range, and Mecum lot URLs weren't captured.
