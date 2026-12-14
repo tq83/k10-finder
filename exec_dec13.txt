@@ -73,3 +73,21 @@ BaT (1,138 live lots via the auctions JSON, plus lot pages), Cars & Bids (0 live
 - Gateway incl. Scottsdale (the ?q= search ignores the query), Unique Classic Cars (curl 403, WebFetch ?search 404), Fast Lane (list stops at 1964): covered only via ClassicCars.com.
 - Barrett-Jackson.com direct (curl 403); used classic.com plus BJ vehicle pages via WebFetch.
 - WWV detail pages (403).
+
+== PHASE 2 (merge + publish + seen list), Sun Dec 13 2026, about 8:34-8:45 AM Arizona time (MST) ==
+Batch new_dec13_exec.json: phase 1 (1 new + 4 updates) plus 7 tracked updates from phase 1.5. Phase-1 copy saved as dec13/new_dec13_exec.phase1.json; pre-merge listings.json saved as dec13/listings.pre_merge.json.
+  k10-320 eBay '87 C/K 1500: bid $2,550 -> $12,100 (24 bids), ends Tue Dec 15 ~5:40 PM AZ; note warns about scam copy 117566816731
+  k10-284 Mecum '72 K10: lot V529 -> F101, Fri Jan 15 (/lots/1181937/)
+  k10-297 Mecum '86 GMC K1500: lot R496 -> T332, Thu Jan 14 (/lots/1183334/)
+  k10-278: eBay relist 820473438667, same $49,995
+  k10-223: eBay relist 147723710933 (GR stock B6788 B), same $23,900; note on complaints in GR's eBay feedback (specific complaints not re-fetched: eBay page timed out twice / curl 403)
+  k10-286: eBay cross-post 168877053679, same $49,000
+  k10-166: likely eBay cross-post 267869018803, $48,997 (VIN not confirmed)
+Not added as listings: suspected scam copies 147725228359 and 117566816731 (seen list only). k10-06/k10-224 duplicate left as-is.
+python3 merge_listings.py new_dec13_exec.json
+  added 1: k10-349; updated 11: k10-312, k10-276, k10-146, k10-345, k10-320, k10-284, k10-297, k10-278, k10-223, k10-286, k10-166; removed 0; now 210 active listings, 43 comps
+./publish.sh "Alert run Dec 13 8AM" -> commit 4df7ee6 pushed, EXIT 3 (DEPLOY_NEEDED)
+Render trigger_deploy srv-db9fuhqjnfac73c5i370 -> dep-dcfbn4gm7kps73ds85h0 (commit 4df7ee6)
+./publish.sh --wait -> EXIT 0. "LIVE: https://k10-finder.onrender.com serving 210 listings, updated 2026-12-13T08:34:37-07:00"
+Live check: 210 listings, 43 comps; k10-349 present, k10-320 at $12,100, k10-284 notes say F101.
+Seen list: added 15 new URLs (5 from dec13/seen_add.txt, 7 eBay + 3 FB from phase 1.5), no duplicates; 861 -> 876 lines. Backup: dec13/seen_backup_ph2.txt; the added URLs are in dec13/seen_added_ph2.txt.

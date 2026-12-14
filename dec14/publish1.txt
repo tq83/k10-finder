@@ -1,0 +1,4 @@
+k10-350 (Craigslist (Bakersfield, by owner)): 8 volatile photo(s)
+  -> 8 photo(s) 
+done: 1 listing(s) updated
+index.html updated: 214 listings, 43 comps

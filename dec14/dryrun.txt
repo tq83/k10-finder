@@ -1,0 +1,5 @@
+added 2: k10-350, k10-351
+updated 3: k10-312(price,notes), k10-318(price,notes), k10-349(price,notes)
+removed 0: -
+now 212 active listings, 43 comps
+dry run: nothing written

@@ -1,0 +1,81 @@
+K10 ALERT, PHASE 1 (web executor), Mon Dec 14 2026 MORNING, about 8:25-8:35 AM Arizona time (MST, box clock)
+Batch: new_dec14_exec.json (2 new + 3 tracked updates, 0 comps). NOT merged, NOT published, seen list NOT edited. Scratch: dec14/ (seen-list additions in dec14/seen_add.txt)
+
+== DRY RUN (read-only; listings.json unchanged) ==
+python3 merge_listings.py new_dec14_exec.json --dry-run
+added 2: k10-350, k10-351
+updated 3: k10-312(price,notes), k10-318(price,notes), k10-349(price,notes)
+removed 0: -
+now 212 active listings, 43 comps
+dry run: nothing written
+(No --remove / --sold args planned, so the dry run with planned args is identical.)
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_dec14_exec.json
+# Planned ids: k10-350 CL '74 K10 Cheyenne Lamont CA; k10-351 WWV '72 GMC K1500 4-spd.
+# If k10-312 has ended by phase 2 (ends 12:23 PM AZ today), add --sold https://bringatrailer.com/listing/1971-chevrolet-k10-pickup-29/=<hammer> (No Reserve, so it will sell).
+
+== NEW FINDS (in batch) ==
+1) k10-350 1974 Chevrolet K10 Cheyenne short-bed 4x4 (Craigslist Bakersfield, by owner). Lamont/Bakersfield, CA 93307.
+   - 350 V8 / 700R4 automatic (swap), 4WD
+   - Asking $25,000 ("serious buyers only, no trades", cash or cashier's check at seller's bank). Posted Sun Dec 13 1:55 PM AZ, post id 8015620113.
+   - Mileage: 90,000 per seller (5-digit odometer era, unverified)
+   - https://www.craigslist.org/view/d/lamont-1974-chevrolet-k10-cheyenne-4x4/5DycZTL9kwCnmY7h6RfXab
+   - Condition (seller + photos): black (photos look like a satin/flat respray), mild lift on aluminum slot wheels + mud tires, chrome bumpers, blue buckets with console (likely from a later truck). Seller: straight rust-free body, good paint, all-new Painless wiring, A/C rebuilt and cold, PS. Clean CA title; on non-op registration. 1974 = pre-smog in CA.
+   - Red flags: new ad, 8 photos, no VIN; trans swap and non-original interior; respray may hide bodywork; non-op means the buyer pays back fees.
+   - Fair price take: BaT '74 K10 CD $13,750 (11/6), '73 K10 Cheyenne $27,000 (10/29), '75 K10 $22,500 (9/22) / $35,250 (10/3), '79 K10 $13,500 (12/11) / $18,000 (11/19), '77 K10 lifted $28,500 (11/29). Tracked k10-276 '75 K10 Silverado 4-spd asks $19,000 OBO. Fair is about $18-24k, so $25k is the top of fair. valueRating fair. About 5.5 hours from Phoenix.
+2) k10-351 1972 GMC K1500 long-bed 4x4, 4-speed (Worldwide Vintage Autos, Denver CO, stock CTP5816).
+   - V8 (size not stated) / 4-speed manual, PS, PB, front discs
+   - Asking $38,900
+   - Mileage: 34,596 shown, mileage exempt (TMU)
+   - https://www.worldwidevintageautos.com/vehicles/22695/1972-gmc-k1500
+   - Condition: black/black repaint (dealer: not original color), lifted, about $5k of new wheels/tires, a few paint chips. Description is thin: no engine size, rust or title info. WWV doesn't inspect frames or floors.
+   - Background: on WWV's list since ~Dec 11-12, but the detail page 404'd on the Dec 12 browser follow-up, so it was never added. Today the page loads (WebFetch). Dec 12 browser pass read VIN TKE142B503878 (GMC, 4WD, V8, 1/2-ton, '72); this run didn't confirm it. Only one photo URL could be pulled (gallery 403s to curl).
+   - Fair price take: Mecum KC '72 GMC K1500 $31,900 (12/4), BaT '72 K10 454 4-spd $25,250 (11/6), Hagerty '72 K10 4-spd $25,025 (11/25), BaT '72 K10 $19,500 (10/23), BaT '73 K10 Cheyenne $27,000 (10/29). Fair is about $27-33k, so $38,900 is pricey. valueRating pricey.
+
+No other new in-scope trucks today.
+
+== RELISTS / CROSS-POSTS / PRICE CHANGES ==
+- None. Neither new truck matches anything in listings/removed/comps (checked year, color, location and description; the closest are k10-325, a red '74 Super Cheyenne in Tucson, and k10-337 / k10-341, an orange '72 GMC and a white '72 GMC). Neither URL is on the seen list.
+- No price changes on any tracked buy-now page that loaded.
+- ClassicCars.com 1987 GMC Sierra $30,180 = GR Auto Gallery B6920 J (VIN 1GTDR14H7HS505725), an R1500 (2WD), so it's out. The ClassicCars '72 GMC Sierra $39,500 (West Coast Classics) is a C20, VIN TCE242Z514993 (2WD), also out.
+
+== TRACKED UPDATES ==
+k10-312 BaT '71 modified "K10" (NR): $21,000 -> $26,500 (1,037 watchers). Ends TODAY 12:23 PM AZ, NOT ended when checked (~8:30 AM). Phase 2 should record the hammer with --sold. (in batch)
+k10-318 BaT '84 K20 Camper Special diesel: $20,000 -> $25,000 (622 watchers). Ends Tue Dec 15 2:03 PM AZ. (in batch)
+k10-349 BaT '84 K10 Scottsdale (NR): $5,000 -> $8,000 (389 watchers). Ends Sun Dec 20 11:10 AM AZ. (in batch)
+k10-323 BaT '70 C10 4x4 conv: $12,345 unchanged, ends Wed Dec 16 12:19 PM AZ.
+k10-332 BaT '87 V10 4-spd: $20,255 unchanged (679 watchers), ends Fri Dec 18 1:59 PM AZ.
+k10-333 BaT '71 K20 6.0: $11,000 unchanged, ends Fri Dec 18 11:42 AM AZ.
+k10-320 eBay '87 V10 (ends Tue Dec 15 5:40 PM AZ): not checked (eBay is in the browser pass).
+No tracked auction ended since yesterday's run, so no --sold. No buy-now listing confirmed gone, so no --remove.
+
+== TRACKED, UNCHANGED & LIVE ==
+- Curl check of 129 tracked buy-now URLs (excluding FB/eBay/CCD): 35 loaded, 94 returned 403. Every page that loaded shows its tracked price: B&B k10-72/73/81/102/103/104/137; Davis k10-125/136/146/249/270/288 (k10-142's tracked URL is the generic inventory page); Fourbie k10-143/144/145/167/182/189/218/298/299/334/335; Sparky's k10-193 $29,900; DMG k10-28 $39,990; Rickie's k10-46 $19,995; CL k10-261 $39,995, k10-276 $19,000, k10-331 $30,990; Bird k10-121 $49,000 / k10-126 $39,000. The "sold" hits are boilerplate text ("sold with a clean title", etc.).
+- Hagerty (WebFetch): k10-176 '70 K20 $33,995 ("if ad is up it is available") and k10-177 '72 K20 $39,500 OBO are both live.
+- Davis: davisautosales list is the same as Dec 13 (19 stock #s, no price changes, no new trucks). davis4x4 (WebFetch) prices match davisautosales on every overlapping truck: '79 K-20 $48,995, '86 K10 $43,995, '86 GMC K1500 $39,995, '77 K-20 $29,995, '85 K-10 $55,000 (over cap), '84 C-20 $25,000, '84 C-30 $19,995. davis4x4 also shows the '80 K-20 at $29,500 (k10-249, labeled "Sedan"), a '79 K-10 $97,500 (over cap), and a '72 C-10 $49,995 (2WD). '78 K10 78C9442 and '83 C/K10 83C1087T are still "coming soon / call for price". '87 R10 87C0988T (k10-136) is still $34,800 "4x4 COMING SOON". No price mismatches between the two sites.
+- GR Auto Gallery (WebFetch, pages 1-3): '86 K-10 LS Metro Detroit $34,900 (k10-31), '86 K-10 $39,900 (k10-290), '85 K-10 $23,900 (k10-30/223), '81 K-10 $26,900 (k10-06/224), '72 K-10 Cheyenne $164,900 (over cap). The '87 GMC High Sierra $29,900 is an R1500 (2WD).
+
+== WATCH / NOT ADDED ==
+- ClassicCars '83 K-20 $12,500 ("full text coming soon") is under the range and a buy-now, so not opened.
+- BJ 2027 docket: nothing new. classic.com BJ page now shows 1,532 lots. The k10 query shows the same 24 cards (all known; 305904 is a K10 Blazer). The gmc query lots are all known or out of scope: V1500 306200 = k10-336, 305489 seen, Lot 2060 = 304945, Lot 2493 = 305199, Lot 1886 = 304601. '83 GMC K1500 303915 not re-checked.
+- BaT out of scope: K5 buggy (ends today 1:49 PM AZ), '85 K5 6.0, '72 K5 CST $26,500, '72 C20 427 "4x4" (seen), '76 K20 Cheyenne (seen), '72 GMC C1500 LS3, '71 C20 LS3 $31,500, '68 GMC C1500 $20,000, '72 C10 $15,000, and a newly listed '71 C10 6.0 ($34,000, ends Dec 21, 2WD).
+- WWV: besides CTP5816 (now added), the K pickups on the list are all tracked or seen: '81 K10 BTD001, '80 K20 WWVA1958.JF, '80 K10 LQ9 MHM4400 (k10-282), '72 GMC 1500 MHM4417 (k10-337), '70 K10 LS LCC1978 $59,900 (over cap). The '86 GMC LS swap $33,900 (LCC2055) is still not confirmed 4x4.
+- CCD newest-first (WebFetch /vehicles?sort=newest): the only pre-'88 GM truck is a '77 C/K 10 Silverado RWD (CBL02623), which is out.
+
+== SEEN-LIST URLS TO ADD (phase 2; also in dec14/seen_add.txt) ==
+https://www.craigslist.org/view/d/lamont-1974-chevrolet-k10-cheyenne-4x4/5DycZTL9kwCnmY7h6RfXab
+https://www.worldwidevintageautos.com/vehicles/22695/1972-gmc-k1500
+
+== SITES CHECKED, NOTHING ELSE NEW IN SCOPE ==
+BaT (1,151 live lots via the auctions JSON, plus 4 tracked lot pages), Cars & Bids (0 live K10), Hagerty (13 searches + 7 model pages via curl, no NEW links; 2 tracked classifieds via WebFetch), ClassicCars.com (WebFetch: Chevy K-10 67-87, K-20 67-87, C/K 10 73-87, GMC K1500 67-87, GMC Sierra 67-87, plus 1972 and 1987 GMC Sierra), Craigslist (28 areas x 11 queries at $15-55k, no short responses; the only new pre-'88 GM 4x4 is the Lamont '74 K10), Fourbie (60 pages + squarebody search, 1,652 links; the only new link is a '92 Bronco), Down South (unchanged; only the SOLD '87 GMC), Sparky's (unchanged; only k10-193), Duc (page byte-identical), B&B (8 pages, 112 links, nothing new), Bird (links unchanged), PC Classic (one VIN dropped, none added), GR (pages 1-3), Davis (both sites), Worldwide Vintage (full list + CTP5816 detail), Vanguard (no GM 4x4 in range), Volo (only the K10 with no price), Streetside (only the '72 K10 DFW $118,495), Gateway (full-inventory first page via WebFetch; ?q= is ignored; no K trucks among new arrivals), Canyon State via classic.com (21 for sale, no pre-'88 trucks), Barrett-Jackson (classic.com BJ 2027 page, k10 + gmc queries), Classic Car Deals (newest-first page via WebFetch).
+
+== UNCHECKED / NEEDS BROWSER ==
+- Hemmings, eBay (k10-320 bid and the other eBay items), Facebook Marketplace, Mecum, classic.com general search: covered by the browser pass.
+- Unique Classic Cars: curl 403 and WebFetch 404 on /inventory. Covered only via ClassicCars.com.
+- Fast Lane: the WebFetch list stops at 1964 (curl 403). Covered only via ClassicCars.com.
+- Gateway incl. Scottsdale: the ?q= search ignores the query, so only the first page of the full inventory was seen. Covered via ClassicCars.com.
+- Classic Car Deals: direct curl is 403 (no UA spoofing), so only the newest-first page was seen via WebFetch. The tracked CCD listings are still unverified. Did NOT use dec12/ccdnew/parse.py (it spoofs "-A Mozilla/5.0").
+- Barrett-Jackson.com direct (curl 403).
+- ClassicCars.com: curl 403. WebFetch list pages carry no listing IDs, so the cards were matched to tracked listings by price, year and description.
+- WWV detail-page photos: curl 403 on the gallery, so only the one og:image URL is in the batch.
