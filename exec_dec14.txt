@@ -79,3 +79,30 @@ BaT (1,151 live lots via the auctions JSON, plus 4 tracked lot pages), Cars & Bi
 - Barrett-Jackson.com direct (curl 403).
 - ClassicCars.com: curl 403. WebFetch list pages carry no listing IDs, so the cards were matched to tracked listings by price, year and description.
 - WWV detail-page photos: curl 403 on the gallery, so only the one og:image URL is in the batch.
+
+== PHASE 1.5 dedupe of browser_dedupe_dec14.txt (Mon Dec 14, about 8:37-8:41 AM Arizona time, MST) ==
+eBay item pages loaded via WebFetch today (168914140423 needed a retry). Hemmings 2982195 page came back empty (title only). Mecum L200 loaded via WebFetch (curl 403). No FB page fetched.
+Dedupe vs seen list + listings/removed/comps (URL, item id, VIN, price/year/mileage/location):
+- FB D 1642257374368869 = CROSS-POST of k10-350 (same $25k, 90k, 350/700R, Bakersfield, same wording). CL has 8 good photos vs FB's 4, so the CL photos were kept; FB URL added to k10-350 notes.
+- eBay 840204365468 IS k10-320 (tracked URL). Bid $12,100 -> $12,300 (25 bids), reserve not met; ends ~Tue Dec 15 6:26 PM AZ (page "1d 9h" at ~8:45 AM).
+- Cross-posts/relists, same price: 257892447358 = k10-105/k10-138 (VIN CKL149S163724, eBay $39,999 vs $41,499/$40,995); 377723272649 = k10-47 ($35,999, 892 mi); 147725312179 = k10-170 (GR B6865 K, $29,900); 147728770624 = k10-290 (GR, $39,900 vs $40,110 CC); 128249499259 = k10-29 (Classic Auto Mall, $16,500).
+- RELIST w/ price drop: 227654782789 = removed k10-150 (Beverly Hills Car Club '72 GMC K2500, same main photo nuAAAeSw8Z9qTPMn), now $26,500 OBO (was $29,950). Re-added as k10-352.
+- RELIST, out: 336940955877 = yesterday's 237231386926 ('87 R20, VIN 1GCGR24K5HF369389 = 2WD; Rockville MD, $100 start / BIN $44,990, 72,449 mi, same seller).
+- Mecum: all lots already known. L200 1184853 ('83 K10 540, seen Dec 1, held because 4x4 unconfirmed): browser VIN 2GCEK14H... = 4WD -> added as k10-353. J142 = k10-281 (C10 cab known). Other lot numbers unchanged vs notes.
+- Known, unchanged: 147723710933, 147718974277, 168877626284, 147725228359 (scam copy, kept out), 227652936675, 147722035509, 267862463245, 147710537337, 900153365172, 307325396677, 257892388566, 267869018803, 168877631525, 168912813525, 820473438667, 168883616700, 198854068260; all 12 Hemmings classified slugs + Louisburg 974838. Unslugged Hemmings/classic.com cards matched tracked trucks by year/price/dealer (k10-188, 138, 262, 134, 173, 135, 229, 87, 292, 285, 290, 30/223, 06/224, 99, 29, 31).
+- OUT: FB A Laveen $15k (under range, suspect 11,111 mi, 305); FB B Wickenburg '81/'82 K15/K10 Silverado $18,500 (under $20k; fair, not an unusually strong deal -> not added, flagged to Tarry as a local near-miss); FB C Henderson $18k project; FB F Nogales $15k (likely 2WD, LS swap). Hemmings 273372 $14,995 (under), 534193 $74,995 (over), 301890 K3500 1-ton, 2982546 = GR R1500 2WD, 395533 C1500 2WD. Mecum 1186343 C1500 2WD. eBay Blazers/Suburbans, R10, S-10.
+- WATCH (not added, NOT on seen list so a later pass can confirm): FB E 1207640925052744 '87 Silverado West Haven UT $48k, 170k mi, 8in lift/37s, 4x4 not stated; eBay 267868691937 Skyway '80 GMC Sierra 1500HD $39,997, 4-spd, no drive type; eBay 168914140423 '73 GMC C/K 1500 Santa Rosa Beach FL auction, $16,000 opening, 0 bids, reserve, ends ~Tue Dec 15 2:45 PM AZ, 8,808 mi, 4x4 not stated; Hemmings 2982195 '73 GMC K1500 White SD "auction" (page empty via fetch); Hemmings '87 GMC 2500 High Sierra Lehigh Acres FL $25k (no URL, 4x4 not stated).
+- Comps: none added (C&B results are 2023 or undated).
+
+== PHASE 2 (merge + publish + seen list), Mon Dec 14 2026, about 8:41-8:50 AM Arizona time (MST) ==
+Phase-1 batch saved as dec14/new_dec14_exec.phase1.json; pre-merge listings.json saved as dec14/listings.pre_merge.json; builder dec14/build_ph2.py.
+python3 merge_listings.py new_dec14_exec.json   (no --remove; no --sold: k10-312 ends 12:23 PM AZ today, not ended at merge time 8:41 AM)
+  added 4: k10-350 (CL '74 K10 Lamont, FB cross-post noted), k10-351 (WWV '72 GMC K1500), k10-352 (BHCC '72 GMC K2500 relist of k10-150), k10-353 (Mecum L200 '83 K10 540)
+  updated 9: k10-312, k10-318, k10-349, k10-320(price,auctionEnd,notes), k10-105, k10-47, k10-170, k10-290, k10-29 (notes)
+  removed 0; now 214 active listings, 43 comps
+./publish.sh "Alert run Dec 14 8AM" -> fetch_photos saved k10-350's 8 CL photos; commit f61b17b pushed, EXIT 3 (DEPLOY_NEEDED)
+Render trigger_deploy srv-db9fuhqjnfac73c5i370 -> dep-dcg0tdegekts73emmovg (commit f61b17b)
+./publish.sh --wait -> EXIT 0. "LIVE: https://k10-finder.onrender.com serving 214 listings, updated 2026-12-14T08:41:25-07:00"
+Live check: 214 listings, 43 comps; k10-350..353 present; k10-320 $12,300 ends 6:26 PM Tue; k10-350 notes include the FB URL; local photo serves 200.
+Seen list: backed up to dec14/seen_backup_ph2.txt; added 28 URLs (2 from dec14/seen_add.txt + 26 browser URLs, incl. FB D), no duplicates; 876 -> 904 lines. Added URLs in dec14/seen_added_ph2.txt.
+Still unchecked: FB queries other than "k10 4x4" (page hung), eBay page 2, Hemmings beyond ~30 K10 cards and GMC detail pages, classic.com only ~12 of 24 cards, Mecum other terms; plus phase-1 gaps (Unique, Fast Lane, Gateway, CCD tracked pages, BJ direct).

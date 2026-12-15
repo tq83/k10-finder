@@ -1,0 +1,5 @@
+K10 scan Tue Dec 15 2026 morning (non-browser executor), ~8:27-9:00 AM AZ. Read-only; seen file & dashboard untouched.
+NEW in-scope: none.
+Watch: BJ 2027 Scottsdale placeholder 1978 Chevrolet K10 (classic.com https://www.classic.com/veh/1978-chevrolet-k10-nl7RAJ4/), no lot#/VIN/details yet; not on seen list.
+Tracked: k10-312 BaT SOLD $37,350 (Dec 14). k10-318 $25,000 ends today 2:03 PM AZ. k10-323 $12,345->$23,333 ends Wed 12:19 PM. k10-333 $11,000->$11,250 Fri 11:42 AM. k10-332 $20,255 Fri 1:59 PM. k10-349 $8,000->$8,700 Sun 11:10 AM.
+Gone: k10-288 Davis '77 K-20 $29,995 (off both Davis lists; windowsticker 301 -> /inventory). Likely gone: k10-176 Hagerty '70 K20 (page data listing:null; WebFetch timed out).

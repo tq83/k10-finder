@@ -1,0 +1,8 @@
+k10-354 (Facebook Marketplace (private seller)): 2 volatile photo(s)
+  -> 2 photo(s) 
+k10-355 (Facebook Marketplace (private seller)): 1 volatile photo(s)
+  -> 1 photo(s) 
+k10-356 (Facebook Marketplace (private seller)): 1 volatile photo(s)
+  -> 1 photo(s) 
+done: 3 listing(s) updated
+index.html updated: 216 listings, 44 comps
