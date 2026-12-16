@@ -1,0 +1,74 @@
+k10-15 24000 200 https://www.facebook.com/marketplace/item/4469633756641975/ | 1977 Chevrolet k10 · Custom - Cars &amp; Trucks - Prescott, Arizona | Facebook Marketplace | [] | set()
+k10-16 38000 200 https://www.facebook.com/marketplace/item/1087090410873322/ | 1984 Chevy K10 Silverado - Commercial Vehicles - Litchfield Park, Arizona | Facebook Marke | [] | set()
+k10-17 22000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-22 22000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-28 39990 200 https://dmgautoabq.com/vdp/23249222/Used-1981-GMC-CK-1500-Regular-Cab-4WD-for-sale-in-Albuquerque-NM-87123 | 1981 GMC C/K 1500 Regular Cab 4WD | ['$39,990', '$39,990'] | set()
+k10-37 28000 200 https://www.facebook.com/marketplace/item/1086189924209177/ | 1970 Chevy K10 4x4 - Commercial Vehicles - Los Angeles, California | Facebook Marketplace | [] | set()
+k10-46 19995 200 https://www.rickiesautollc.com/details/used-1983-chevrolet-ck-10-series/131311949 | 1983 Chevrolet C/K 10 Series For Sale in Portland, OR - RICKIES AUTO, LLC. | ['$19,995'] | set()
+k10-55 31000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-57 29500 200 https://www.facebook.com/marketplace/item/29014812801486365/ | 1987 Chevrolet Silverado (Classic) 1500 Regular Cab · LS Pickup 2D 8 ft - Cars &amp; Truck | [] | set()
+k10-72 31950 200 https://www.bnbautosales.com/inventory/used-1985-gmc-k1500-4x4-1gtek14h2fj504641-in-brookings-sd |  | ['$31,950', '$32,000', '$31,950', '$31,950', '$32,000', '$31,950'] | {'sold'}
+k10-73 31600 200 https://www.bnbautosales.com/inventory/used-1979-gmc-k1500-shortbox-4x4-tkl149j516709-in-brookings-sd |  | ['$30,950', '$34,500', '$3,600', '$30,950', '$30,950', '$34,500'] | {'sold'}
+k10-78 29500 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-81 27050 200 https://www.bnbautosales.com/inventory/used-1978-chevrolet-k10-ckl148f385044-in-brookings-sd |  | ['$27,050', '$28,000', '$1,000', '$27,050', '$27,050', '$28,000'] | {'sold'}
+k10-90 39999 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-91 30000 200 https://www.facebook.com/marketplace/item/964234882904088/ | 1983 Chevrolet k10 - Commercial Vehicles - Overton, Nevada | Facebook Marketplace | [] | set()
+k10-92 26500 200 https://www.facebook.com/marketplace/item/2336200690460524/ | 1974 Chevrolet Silverado - Commercial Vehicles - Douglas, Arizona | Facebook Marketplace | [] | set()
+k10-93 40000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-96 25000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-102 35950 200 https://www.bnbautosales.com/inventory/used-1970-chevrolet-k10-ke140j140403-in-brookings-sd |  | ['$35,950', '$44,500', '$8,600', '$35,950', '$35,950', '$44,500'] | {'sold'}
+k10-103 35950 200 https://www.bnbautosales.com/inventory/used-1972-chevrolet-k10-cke142s107176-in-brookings-sd |  | ['$35,950', '$44,500', '$8,600', '$35,950', '$35,950', '$44,500'] | {'sold'}
+k10-104 47550 200 https://www.bnbautosales.com/inventory/used-1971-gmc-k15-shortbox-4x4-ke134z121881-in-brookings-sd |  | ['$47,550', '$49,500', '$2,000', '$47,550', '$47,550', '$49,500'] | {'sold'}
+k10-107 16000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-109 30000 200 https://www.facebook.com/marketplace/item/1634620551771204/ | 1986 Chevrolet Silverado · 4X4 - Cars &amp; Trucks - El Centro, California | Facebook Mark | [] | set()
+k10-115 40000 200 https://www.facebook.com/marketplace/item/1360806895477473/ | 1986 GMC Sierra Classic - Commercial Vehicles - Mesa, Arizona | Facebook Marketplace | [] | set()
+k10-116 20000 200 https://www.facebook.com/marketplace/item/1655018779045577/ | 1978 Chevrolet Silverado 1500 · Short Bed - Cars &amp; Trucks - Tucson, Arizona | Facebook | [] | set()
+k10-117 19999 200 https://www.facebook.com/marketplace/item/1624246849319401/ | 1970 Chevy k 10 - Commercial Vehicles - Summit, Arizona | Facebook Marketplace | [] | set()
+k10-121 49000 200 https://www.birdimportstx.com/vehicle-details/used-1976-gmc-k15-truck-boerne-tx-id-63942549 | 1976 GMC K15 TRUCK Boerne TX 63942549 | ['$10,000', '$10,000', '$15,000', '$15,000', '$20,000', '$20,000'] | set()
+k10-125 47995 200 https://www.davisautosales.com/windowsticker/vehicle/1238494/1980_CHEVROLET_C/K_PICKUP_1500 | Buy A 1980 CHEVROLET C/K PICKUP 1500 At Davis Auto Sales In VA! | ['$47,995', '$29,500', '$69,995', '$7,995', '$34,800', '$24,995'] | {'sold'}
+k10-126 39000 200 https://www.birdimportstx.com/vehicle-details/used-1973-chevrolet-k10-truck-boerne-tx-id-62526795 | 1973 CHEVROLET K10 TRUCK Boerne TX 62526795 | ['$10,000', '$10,000', '$15,000', '$15,000', '$20,000', '$20,000'] | set()
+k10-131 39900 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-136 34800 200 https://www.davisautosales.com/windowsticker/vehicle/1265261/1987_CHEVROLET_R10 | Buy A 1987 CHEVROLET R10 At Davis Auto Sales In VA! | ['$34,800', '$17,995', '$59,995', '$7,995', '$10,995', '$24,500'] | {'sold'}
+k10-137 25950 200 https://www.bnbautosales.com/inventory/used-1973-chevrolet-k20-cheyenne-4x4-cky243j150151-in-brookings-sd |  | ['$25,950', '$27,500', '$1,600', '$25,950', '$25,950', '$27,500'] | {'sold'}
+k10-142 None 200 https://www.davisautosales.com/inventory | Shop Our One Of A Kind Inventory At Davis Auto Sales In VA! | ['$295,000', '$48,500', '$15,000', '$3,500', '$26,995', '$28,995'] | {'sold'}
+k10-143 39000 200 https://www.fourbieexchange.com/listing/1979-chevrolet-k10-scottsdale | 1979 Chevrolet K10 Scottsdale for sale in Cedartown, GA - Fourbie Exchange - Fourbie Excha | ['$39,000'] | set()
+k10-144 33000 200 https://www.fourbieexchange.com/listing/custom-1973-chevrolet-k10-4x4 | Custom 1973 Chevrolet K10 4×4 for sale in Kauai, HI - Fourbie Exchange - Fourbie Exchange | ['$33,000'] | set()
+k10-145 35000 200 https://www.fourbieexchange.com/listing/1972-chevrolet-k20-4x4 | 1972 Chevrolet K20 4x4 for sale in St. Petersburg, FL - Fourbie Exchange - Fourbie Exchang | ['$35,000'] | {'sold'}
+k10-146 48995 200 https://www.davisautosales.com/windowsticker/vehicle/1253826/1979_CHEVROLET_C/K_PICKUP_2500 | Buy A 1979 CHEVROLET C/K PICKUP 2500 At Davis Auto Sales In VA! | ['$100,000', '$48,995', '$100,000', '$97,500', '$85,000', '$57,995'] | {'sold'}
+k10-163 20000 200 https://www.facebook.com/marketplace/item/28772839099049421/ | 1976 Chevrolet Shortbed Truck - Commercial Vehicles - Mesa, Arizona | Facebook Marketplace | [] | set()
+k10-167 19995 200 https://www.fourbieexchange.com/listing/1978-gmc-k2500-high-sierra-camper-special | 1978 GMC K2500 High Sierra Camper Special for sale in Trevor, WI - Fourbie Exchange - Four | ['$19,995', '$34,900', '$26,500', '$33,500', '$62,500'] | set()
+k10-174 39900 200 https://www.facebook.com/marketplace/item/2879203792413750/ | 1985 Chevrolet K10 · SILVERADO - Cars &amp; Trucks - Las Cruces, New Mexico | Facebook Mar | [] | set()
+k10-176 33995 200 https://www.hagerty.com/marketplace/classified/1970-Chevrolet-K20/0e78d508-6ca6-4eca-9c80-ac9eb173273d |  | [] | set()
+k10-177 39500 200 https://www.hagerty.com/marketplace/classified/1972-Chevrolet-K20/14ba6807-54a4-4ab0-9b5b-8936c4ee3073 |  | [] | set()
+k10-182 16995 200 https://www.fourbieexchange.com/listing/1979-gmc-k2500-sierra-grande | 1979 GMC K2500 Sierra Grande for sale in Trevor, WI - Fourbie Exchange - Fourbie Exchange | ['$16,995', '$34,900', '$89,999', '$33,500', '$62,500'] | set()
+k10-189 46500 200 https://www.fourbieexchange.com/listing/1985-chevrolet-k10-Silverado | 1985 Chevrolet K10 Silverado for sale in Marianna, FL - Fourbie Exchange - Fourbie Exchang | ['$46,500'] | set()
+k10-193 29900 200 https://sparkysmachines.com/our-cars/1984-chevrolet-k10/ | 1984 Chevrolet K10 - Sparky&#039;s Machines | ['$29,900'] | set()
+k10-218 19900 200 https://www.fourbieexchange.com/listing/1976-chevrolet-k-series-1 | 1976 Chevrolet K10 Custom Deluxe for sale in El Paso, TX - Fourbie Exchange - Fourbie Exch | ['$19,900', '$19,900', '$39,000', '$33,000', '$46,500', '$28,900'] | set()
+k10-236 19500 200 https://www.facebook.com/marketplace/item/1142964134993766/ | 1979 Chevrolet k10 · Custom deluxe - Commercial Vehicles - Glendale, Arizona | Facebook Ma | [] | set()
+k10-242 36000 200 https://www.facebook.com/marketplace/item/936549639389056/ | 1985 Chevrolet Silverado 1500 Regular Cab · Short Bed - Cars &amp; Trucks - Fountain Hills | [] | set()
+k10-243 20000 200 https://www.facebook.com/marketplace/item/1095151700165442/ | 1976 Chevy K10 lifted 4x4 - Commercial Vehicles - Rimrock, Arizona | Facebook Marketplace | [] | set()
+k10-247 45000 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-249 29500 200 https://www.davisautosales.com/windowsticker/vehicle/1271812/1980_CHEVROLET_K-20 | Buy A 1980 CHEVROLET K-20 At Davis Auto Sales In VA! | ['$29,500', '$47,995', '$19,995', '$25,000', '$23,995', '$74,995'] | {'sold'}
+k10-254 20000 200 https://www.facebook.com/marketplace/item/29946723918268547/ | 1981 Chevy k10 - Commercial Vehicles - Goodyear, Arizona | Facebook Marketplace | [] | set()
+k10-260 42500 200 https://www.facebook.com/marketplace/item/1991347678969909/ | 1983 GMC Sierra · Pickup 2D 6 1/2 ft - Commercial Vehicles - Litchfield Park, Arizona | Fa | [] | set()
+k10-261 39995 200 https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/xgqk1erl8RGv1KZ8AoT0_Q | 1985 Chevrolet CK 10 Series K10 for sale - Houston, TX - craigslist | ['$39,995', '$39,995'] | set()
+k10-266 35000 200 https://www.facebook.com/marketplace/item/1755903148835705/ | 1980 Chevrolet K10 - Commercial Vehicles - Yuma, Arizona | Facebook Marketplace | [] | set()
+k10-269 39999 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-270 39995 200 https://www.davisautosales.com/windowsticker/vehicle/1272967/1986_GMC_K1500_SQUAREBODY_4X4 | Buy A 1986 GMC K1500 SQUAREBODY 4X4 At Davis Auto Sales In VA! | ['$100,000', '$39,995', '$100,000', '$19,000', '$39,995', '$12,995'] | {'sold'}
+k10-276 19000 200 https://www.craigslist.org/view/d/colorado-springs-1975-chevy-silverado/qDNW89snePPhL1hwjgLWDi | 1975 chevrolet silverado for sale by owner - Woodland Park, CO - craigslist | ['$19,000', '$19000', '$19000'] | set()
+k10-279 50000 200 https://www.facebook.com/marketplace/item/1441391664368531/ | 1970 Chevrolet k10 - Cars &amp; Trucks - La Mesa, California | Facebook Marketplace | [] | set()
+k10-280 18500 200 https://www.facebook.com/marketplace/item/4601145220206502/ | 1986 Chevy Short Bed Square Body - Cars &amp; Trucks - Kingman, Arizona | Facebook Marketp | [] | set()
+k10-293 21500 200 https://www.facebook.com/login/?next=%2Fmarketplace%2F | Log into Facebook | [] | set()
+k10-298 48997 200 https://www.fourbieexchange.com/listing/1987-chevrolet-v-10 | 1987 Chevrolet V-10 for sale in Bradenton, FL - Fourbie Exchange - Fourbie Exchange | ['$48,997', '$60,000', '$46,500', '$29,995', '$57,495'] | set()
+k10-299 19995 200 https://www.fourbieexchange.com/listing/1980-chevrolet-k10-custom-deluxe | 1980 Chevrolet K10 Custom Deluxe for sale in Trevor, WI - Fourbie Exchange - Fourbie Excha | ['$19,995', '$46,500', '$39,000', '$33,000', '$28,900'] | set()
+k10-319 44900 200 https://www.facebook.com/marketplace/item/1154407720847715/ | 1984 Chevy K10 Silverado 4x4 — Sequoia Special, 64,586 Original Miles, Rust-Free Survivor, | [] | set()
+k10-325 37500 200 https://www.facebook.com/marketplace/item/1714795353319723/ | 1974 Chevrolet Super cheyenne - Commercial Vehicles - Tucson, Arizona | Facebook Marketpla | [] | set()
+k10-326 30000 200 https://www.facebook.com/marketplace/item/1189198633648484/ | 1981 GMC Shortbed stepside - Commercial Vehicles - Phoenix, Arizona | Facebook Marketplace | [] | set()
+k10-327 28500 200 https://www.facebook.com/marketplace/item/1074552849023214/ | 1979 Chevrolet 1500 Regular Cab · Short Bed - Commercial Trucks - Las Vegas, Nevada | Face | [] | set()
+k10-331 30990 200 https://www.craigslist.org/view/d/hays-1976-gmc-sierra-k1500-4x4-short/3cdmxR6ibrrrqWdQGw3avK | 1976 gmc sierra 1500 for sale - Hays, KS - craigslist | ['$30,990', '$30990'] | {'sold'}
+k10-334 34900 200 https://www.fourbieexchange.com/listing/1970-gmc-k2500-44-34-ton | 1970 GMC K2500 4×4 3/4 Ton for sale in Stow, MA - Fourbie Exchange - Fourbie Exchange | ['$34,900'] | set()
+k10-335 28900 200 https://www.fourbieexchange.com/listing/1975-chevrolet-k20-scottsdale-4x4 | 1975 Chevrolet K20 Scottsdale 4x4 for sale in Stow, MA - Fourbie Exchange - Fourbie Exchan | ['$28,900'] | set()
+k10-350 25000 200 https://www.craigslist.org/view/d/lamont-1974-chevrolet-k10-cheyenne-4x4/5DycZTL9kwCnmY7h6RfXab | 1974 Chevrolet K10 Cheyenne for sale by owner - Lamont, CA - craigslist | ['$25,000', '$25,000'] | set()
+k10-354 29000 200 https://www.facebook.com/marketplace/item/1037288272763099/ | 1981 GMC 1500 Regular Cab · Short Bed - Commercial Vehicles - Phoenix, Arizona | Facebook  | [] | set()
+k10-355 48000 200 https://www.facebook.com/marketplace/item/1207640925052744/ | 1987 Chevrolet Silverado - Commercial Vehicles - West Haven, Utah | Facebook Marketplace | [] | set()
+k10-356 16500 200 https://www.facebook.com/marketplace/item/1680968150344143/ | 1972 Chevrolet 4x4 truck - Commercial Vehicles - Sanger, California | Facebook Marketplace | [] | set()

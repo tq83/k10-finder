@@ -1,0 +1,10 @@
+k10-358 (Facebook Marketplace): 8 volatile photo(s)
+  -> 8 photo(s) 
+k10-359 (Facebook Marketplace): 7 volatile photo(s)
+    failed: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/960725648_4628718564063841_575797676582... (HTTP Error 403: Forbidden)
+    failed: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961465029_4628718697397161_510082150069... (HTTP Error 403: Forbidden)
+    failed: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961465624_4628718774063820_733687843181... (HTTP Error 403: Forbidden)
+    failed: https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/961466618_4628718777397153_766409656268... (HTTP Error 403: Forbidden)
+  -> 3 photo(s) 
+done: 2 listing(s) updated
+index.html updated: 216 listings, 44 comps

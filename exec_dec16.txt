@@ -1,0 +1,68 @@
+K10 ALERT, PHASE 1 (web executor), Wed Dec 16 2026 MORNING, about 8:23-8:32 AM Arizona time (MST, box clock)
+Batch: new_dec16_exec.json (0 new + 4 tracked updates, 0 comps). NOT merged, NOT published, seen list NOT edited. Scratch: dec16/ (seen-list additions in dec16/seen_add.txt)
+
+== DRY RUN (read-only; listings.json unchanged) ==
+python3 merge_listings.py new_dec16_exec.json --dry-run
+added 0: -
+updated 4: k10-318(price,notes), k10-320(price,notes), k10-323(price,notes), k10-333(price,notes)
+removed 2: k10-318 [auction ended], k10-320 [auction ended]
+now 214 active listings, 44 comps
+dry run: nothing written
+With the planned --remove:
+python3 merge_listings.py new_dec16_exec.json --dry-run --remove https://www.hagerty.com/marketplace/classified/1970-Chevrolet-K20/0e78d508-6ca6-4eca-9c80-ac9eb173273d
+removed 3: k10-176 [removed (gone/sold elsewhere)], k10-318 [auction ended], k10-320 [auction ended]
+now 213 active listings, 44 comps
+
+== PLANNED MERGE COMMAND (phase 2) ==
+python3 merge_listings.py new_dec16_exec.json --remove https://www.hagerty.com/marketplace/classified/1970-Chevrolet-K20/0e78d508-6ca6-4eca-9c80-ac9eb173273d
+# No --sold: k10-318 and k10-320 both ended with reserve NOT met (no sale, not comps); the merge drops them automatically as "auction ended".
+# If phase 2 runs after 12:19 PM AZ today, refresh k10-323 first: if BaT shows "Sold for", add --sold https://bringatrailer.com/listing/1970-chevrolet-k10-pickup-29/=<hammer>; if it shows "Bid to", leave it alone and the merge drops it after 2:19 PM.
+
+== NEW FINDS (in batch) ==
+None. No new in-scope truck (1967-87 GM K-series 4x4 pickup, $20-50k) on any source checked.
+
+== RELISTS / CROSS-POSTS / PRICE CHANGES ==
+- k10-320 eBay '87 V10: eBay says "The seller has relisted this item or one like this," but the relist URL wasn't visible (seller items page empty via web fetch). The browser pass should look for babyjordan007's new listing (Portland OR, white/blue '87 K10 SB, 84,369 mi, 350/manual).
+- No price changes on any tracked buy-now page that loaded.
+- ClassicCars.com list cards all matched tracked trucks by year/price/dealer (GR adds $210 on CC: '77 $30,110 = k10-170 $29,900; '86 $35,110 = k10-31 $34,900; '86 $40,110 = k10-290). The '72 K10 Gateway Philadelphia $49,000 (stock 2140-PHY) is already seen (Fourbie 1972-chevrolet-k10-1 + eBay 168912813525). Note: its VIN CCE242J143718 decodes as a C (2WD) truck even though it's sold as a "K10 4x4", so treat it as a conversion. The '67 K10 $44,032 is most likely k10-173 (Hemmings NE PA $43,991).
+
+== TRACKED UPDATES ==
+k10-318 BaT '84 K20 Camper Special diesel: ENDED Tue Dec 15 2:03 PM AZ, "Bid to $25,750", reserve NOT met, NOT SOLD. (Same truck sold on BaT for $37,250 in 3/2023.) (in batch; merge drops it)
+k10-320 eBay '87 V10 Custom Deluxe 4x4: ENDED Tue Dec 15 6:26 PM AZ (5:26 PM PST) at $15,000 with 30 bids, reserve NOT met, NOT SOLD; seller relisted (see above). (in batch; merge drops it)
+k10-323 BaT '70 C10 4x4 conversion: $23,333 -> $24,444. Ends TODAY Wed 12:19 PM AZ (reserve). Now above the ~$15-22k fair range for a 2WD-born conversion. (in batch)
+k10-333 BaT '71 K20 6.0: $11,250 -> $15,000. Ends Fri Dec 18 11:42 AM AZ. (in batch)
+k10-332 BaT '87 V10 4-spd: $20,255 unchanged, ends Fri Dec 18 1:59 PM AZ.
+k10-349 BaT '84 K10 Scottsdale (No Reserve): $8,700 unchanged, ends Sun Dec 20 11:10 AM AZ.
+GONE: k10-176 Hagerty '70 K20 $33,995 (Pederson's). The Hagerty page data shows listing:null for the 2nd day in a row (the vehicle is now just a garage entry; the old ad text is still embedded), while k10-177 on the same site shows a live listing object. WebFetch timed out again. -> --remove.
+
+== TRACKED, UNCHANGED & LIVE ==
+- Curl check of 210 tracked buy-now URLs: 74 loaded, 136 returned 403. Every non-FB page that loaded shows its tracked price: B&B k10-72/73/81/102/103/104/137; Davis k10-125/136/146/249/270; Fourbie k10-143/144/145/167/182/189/218/298/299/334/335; Sparky's k10-193 $29,900; DMG k10-28 $39,990; Rickie's k10-46 $19,995; CL k10-261 $39,995, k10-276 $19,000, k10-331 $30,990, k10-350 $25,000; Bird k10-121 $49,000 / k10-126 $39,000. "sold" hits are boilerplate. FB public titles loaded for many FB items, but FB is left to the browser pass.
+- k10-142's tracked URL is still the generic Davis /inventory page, and stock 87C0736C is on neither Davis list. Left as-is (same as prior runs); phase 2 could consider removing it.
+- Hagerty k10-177 '72 K20 $39,500 OBO: live (listing object present, $39,500 in page).
+- GR (WebFetch, pages 1-4): '86 K-10 $34,900 (k10-31), '86 K-10 $39,900 (k10-290), '85 K-10 $23,900 (k10-30/223), '81 K-10 $26,900 (k10-06/224), '72 K-10 Cheyenne $164,900 (over cap); '87 GMC High Sierra $29,900 is the R1500 (2WD). k10-170 '77 K-10 B6865 K detail page is live at $29,900 (white/blue, 350/4-spd, 33,621 mi).
+- Davis: davisautosales list is the same 19 stock #s as Dec 15 with no price changes. davis4x4 (WebFetch) prices match on every overlapping truck: '86 K10 $43,995, '86 GMC K1500 $39,995, '79 K-20 $48,995, '85 K-10 $55,000 (over cap), '84 C-20 $25,000, '84 C-30 $19,995, '80 K-20 $29,500 (k10-249, "Sedan"), '79 K-10 $97,500 (over cap), '72 C-10 $49,995 (2WD), '86 C10 $48,500 (2WD). '78 K10 78C9442 and '83 C/K10 83C1087T are still "coming soon / call for price"; '87 R10 87C0988T (k10-136) is still $34,800 "4x4 COMING SOON". No price mismatches.
+
+== WATCH / NOT ADDED ==
+- Hagerty '76 K20 long-bed 4x4 (MaxximumMotors, Ocala FL), listed Tue Dec 15: frame-off, Holley EFI 350/TH350, lime green/white, 36,584 mi, $100,000 -> over the cap. Not added.
+- Hagerty '69 C10 chassis-cab (Billings MT / Saskatoon SK, $75,550 CAD; LM7/4L60E): 2WD, out.
+- CCD new arrival '86 C/K10 Silverado 4WD SB (stock AMS49816, Georgia): 6.0 LS/4L65E, white, 1,987 mi shown, $59,900 -> over cap. Not added (detail URL not captured).
+- ClassicCars "Dealership" cards: '82 GMC High Sierra $44,900 = CCD CBL0480 (RWD, out); '83 and '84 GMC Sierras = CCD pages already on the seen list.
+- Barrett-Jackson 2027 (via classic.com + web search): the 1978 K10 placeholder (nl7RAJ4) still has no VIN/details/lot. classic.com also shows a 1971 "K10" VIN KE241S605083 = known BJ lot 303879 (titled K20, No Reserve) and 1972 K10s VIN CKE142Z130488 (brown interior, modified) and UTP08331 (blue). The last two weren't mapped to lot numbers this run, but earlier runs counted all 24 k10 cards as known. 1972 CKE142B170733 = known lot 306266.
+- BaT out of scope: '76 K20 "Cheyenne" C20 conversion $5,100 (seen, ends today 2:57 PM AZ), '85 K5 6.0 $7,600 (ends today 1:52 PM), '72 K5 CST $27,500, '72 K5 350 $30,000, '74 K5 $10,000, '72 GMC C1500 LS3, '71 C20 LS3 $35,000, '68 GMC C1500 $20,000, '72 C10 $15,000, '71 C10 6.0 $60,000, '87 R10 $12,000 (2WD).
+- Vanguard: '69 GMC 1500 4x4 $129,900; Volo: K10 (no price), '87 Silverado 4x4 $109,900, '85 K-20 $99,900, '72 GMC C/K 4x4 $279,900 -> all over cap / known.
+
+== SEEN-LIST URLS TO ADD (phase 2; also in dec16/seen_add.txt) ==
+https://www.hagerty.com/marketplace/classified/1976-Chevrolet-K20/ffcdb533-6362-4ebd-be37-c5c10580a8db
+https://www.hagerty.com/marketplace/classified/1969-Chevrolet-C10/c4efc27b-c2d6-4834-a6ba-945bab1543bc
+(Both are out of scope. Adding them only stops them being re-opened.)
+
+== SITES CHECKED, NOTHING ELSE NEW IN SCOPE ==
+BaT (1,230 live lots via the auctions JSON, plus the k10-318 result page), Cars & Bids (0 live K10), Hagerty (13 searches + 7 model pages via curl; 2 new pre-'88 GM links opened, both out), ClassicCars.com (WebFetch: Chevy K-10 67-87, K-20 67-87, C/K 10 73-87, GMC K1500 67-87, GMC Sierra 67-87), Craigslist (28 areas x 11 queries at $15-55k, no short responses; no new pre-'88 GM 4x4), Fourbie (60 pages + squarebody search, 1,648 links; the only new links are a 2006 Land Cruiser, 2008 G500 and 2008 FJ), Down South (unchanged), Sparky's (unchanged; only k10-193), Duc (page byte-identical), B&B (8 pages, 112 links, nothing new), Bird (unchanged), PC Classic (2 VINs added, both non-GM; 2 dropped), GR (pages 1-4), Davis (both sites), Worldwide Vintage (full list via WebFetch; all K pickups tracked/seen), Vanguard, Volo, Streetside (only the '72 K10 DFW $118,495), Canyon State via classic.com (20 for sale, no pre-'88 trucks), Barrett-Jackson (classic.com search + BJ lot 303879 page via WebFetch), Classic Car Deals (newest-first page via WebFetch), eBay k10-320 item page (WebFetch).
+
+== UNCHECKED / NEEDS BROWSER ==
+- Hemmings, eBay search (incl. the k10-320 relist), Facebook Marketplace, Mecum, classic.com general search: covered by the browser pass.
+- Gateway incl. Scottsdale: make/model params are ignored, so only the first page of the full inventory was seen (no K trucks among new arrivals). Covered via ClassicCars.com.
+- Unique Classic Cars and Fast Lane: not reached directly (curl 403; prior WebFetch attempts 404 / list stops at 1964). Covered only via ClassicCars.com.
+- Classic Car Deals: direct curl 403 (no UA spoofing); only the newest-first page was seen via WebFetch. Tracked CCD pages are still unverified.
+- Barrett-Jackson.com docket search (curl 403); 1972 BJ VINs CKE142Z130488 / UTP08331 not mapped to lot #s.
+- ClassicCars.com: curl 403; WebFetch cards have no listing IDs, so they were matched by year/price/description.
