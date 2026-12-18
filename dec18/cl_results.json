@@ -1,0 +1,53 @@
+{
+  "errors": [],
+  "items": [
+    {
+      "sub": "lasvegas",
+      "q": "k10",
+      "title": "1978 Chevrolet C/K 10 classic",
+      "url": "https://www.craigslist.org/view/d/roseville-1978-chevrolet-k-10-classic/Kv_DRNHl8RGeraWEXRA9ZQ",
+      "price": "$50,108",
+      "seen": true
+    },
+    {
+      "sub": "albuquerque",
+      "q": "k10",
+      "title": "1985 CHEVROLET CHEVY SILVERADO C/K 10 4X4",
+      "url": "https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/_IKjN8Dn8RGf_Ni9VEPkTg",
+      "price": "$39,995",
+      "seen": true
+    },
+    {
+      "sub": "losangeles",
+      "q": "k1500",
+      "title": "1971 Chevrolet Corvette",
+      "url": "https://www.craigslist.org/view/d/el-cajon-1971-chevrolet-corvette/iJC8eSDeyFViZTWN3W1dFt",
+      "price": "$27,500",
+      "seen": false
+    },
+    {
+      "sub": "losangeles",
+      "q": "k20",
+      "title": "1977 Chevy K20",
+      "url": "https://www.craigslist.org/view/d/los-angeles-1977-chevy-k20/d4DYv2uugQReK1WSoq4TKr",
+      "price": "$17,500",
+      "seen": false
+    },
+    {
+      "sub": "sandiego",
+      "q": "k10",
+      "title": "1973 Chevrolet K10 4x4",
+      "url": "https://www.craigslist.org/view/d/ramona-1973-chevrolet-k10-4x4/vXNwGovb719Q7nEvUHY21t",
+      "price": "$33,000",
+      "seen": false
+    },
+    {
+      "sub": "bakersfield",
+      "q": "k10",
+      "title": "1974 Chevrolet K10 Cheyenne 4x4 Short Bed 350 V8 Pre-Smog, Clean Title",
+      "url": "https://www.craigslist.org/view/d/lamont-1974-chevrolet-k10-cheyenne-4x4/5DycZTL9kwCnmY7h6RfXab",
+      "price": "$25,000",
+      "seen": true
+    }
+  ]
+}
