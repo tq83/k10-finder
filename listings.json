@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:40:24-07:00",
+  "updated": "2026-12-18T08:41:14-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -3904,42 +3904,6 @@
       "id": "k10-163"
     },
     {
-      "year": 1976,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Stepside short bed 4x4",
-      "engine": "350 V8, Flowmaster exhaust",
-      "transmission": "700R4 4-speed automatic",
-      "price": 48495,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "Odometer 3,915, listed as unknown (TMU)",
-      "location": "Lithia Springs, GA (Atlanta)",
-      "state": "GA",
-      "lat": 33.794,
-      "lng": -84.6605,
-      "source": "Streetside Classics (Atlanta)",
-      "url": "https://www.streetsideclassics.com/vehicles/9501-atl/1976-chevrolet-k10-stepside-4x4",
-      "imageUrl": "https://cdn.dealeraccelerate.com/streetside/1/53294/5026398/790x1024/1976-chevrolet-k10-stepside-4x4",
-      "imageUrls": [
-        "https://cdn.dealeraccelerate.com/streetside/1/53294/5026398/790x1024/1976-chevrolet-k10-stepside-4x4"
-      ],
-      "condition": [
-        "dealer",
-        "stepside short bed",
-        "A/C",
-        "power steering",
-        "front disc brakes",
-        "32x11.50x15 tires"
-      ],
-      "redFlags": "Mileage unknown (3,915 shown). 700R4 swap (not original). Full repaint and new bed panels, so check for filler and rust under the paint. Tires showing light aging. Still priced near the top of the market for a driver-grade stepside.",
-      "notes": "Nov 28: Streetside cut the ask $50,495 -> $48,495 (price includes doc fee). Listing now has a full write-up: 350 with center-bolt heads, MSD ignition, Proform 4bbl, long-tube headers, Flowmaster, 700R4, Dana 44 / 12-bolt, power steering, front discs, A/C, cloth bench, 32x11.50 tires, free 1-month/250-mile warranty. Same truck as Hemmings k10-220 (check that ask in the browser run). Nov 15: $49,995 -> $50,495. Dec 2: Streetside still $48,495. The Fourbie cross-post (fourbieexchange.com/listing/1976-chevrolet-k10-stepside-4x4) still shows the old $50,495.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-10-30T08:31:19-07:00",
-      "id": "k10-165"
-    },
-    {
       "year": 1987,
       "make": "Chevrolet",
       "model": "V10",
@@ -4904,40 +4868,6 @@
       "valueRating": "fair",
       "firstSeen": "2026-11-09T08:25:17-07:00",
       "id": "k10-218"
-    },
-    {
-      "year": 1976,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Stepside 4x4 (red)",
-      "engine": "350 V8",
-      "transmission": "4-speed automatic",
-      "price": 48495,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "3,915 listed; 5-digit odometer era, so likely since rebuild/rollover, not verified",
-      "location": "Lithia Springs, GA",
-      "state": "GA",
-      "lat": 33.794,
-      "lng": -84.6605,
-      "source": "Hemmings",
-      "url": "https://www.hemmings.com/classifieds/listing/1976-chevrolet-k10-lithia-springs-ga-2977185",
-      "imageUrl": "https://image.hmn.com/2kjYKCTNJxAwZq999_RNk7kWfco=/820x545/filters:format(webp)/uimage/162118484.jpg",
-      "imageUrls": [
-        "https://image.hmn.com/2kjYKCTNJxAwZq999_RNk7kWfco=/820x545/filters:format(webp)/uimage/162118484.jpg"
-      ],
-      "condition": [
-        "stepside",
-        "red",
-        "350 V8",
-        "4-speed automatic (likely an overdrive swap)"
-      ],
-      "redFlags": "Asking is slightly over the $50k budget. A 4-speed automatic isn't original equipment for a 1976, so ask what transmission it is and what other work was done.",
-      "notes": "Same truck as Streetside k10-165, which cut its ask to $48,495 on Nov 28; Hemmings still showed $50,495 (per Classic.com card) on Nov 28. Expect the Hemmings ad to follow the cut. Nov 30: Hemmings search now shows $48,495, down from $50,495, matching Streetside k10-165.",
-      "valueRating": "pricey",
-      "firstSeen": "2026-11-09T08:25:17-07:00",
-      "id": "k10-220"
     },
     {
       "year": 1985,
@@ -11782,6 +11712,28 @@
       "url": "https://www.worldwidevintageautos.com/vehicles/22406/1980-chevrolet-k20",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-18T08:40:24-07:00"
+    },
+    {
+      "id": "k10-165",
+      "year": 1976,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Stepside short bed 4x4",
+      "lastPrice": 48495,
+      "url": "https://www.streetsideclassics.com/vehicles/9501-atl/1976-chevrolet-k10-stepside-4x4",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-18T08:41:14-07:00"
+    },
+    {
+      "id": "k10-220",
+      "year": 1976,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Stepside 4x4 (red)",
+      "lastPrice": 48495,
+      "url": "https://www.hemmings.com/classifieds/listing/1976-chevrolet-k10-lithia-springs-ga-2977185",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-18T08:41:14-07:00"
     }
   ]
 }
