@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:40:46-07:00",
+  "updated": "2026-12-23T08:33:41-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -8685,48 +8685,6 @@
       "id": "k10-359"
     },
     {
-      "year": 1983,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "4x4, custom paint and interior (Dreamsicle Orange / Carmel), RELIST of k10-256 as a reserve auction",
-      "engine": "5.0L (305) V8, rebuilt (seller)",
-      "transmission": "Automatic",
-      "price": 34999,
-      "priceType": "bid",
-      "auctionEnd": "2026-12-22T19:06:00-07:00",
-      "mileage": null,
-      "mileageNote": "eBay field says 38 (likely since the engine rebuild); an earlier search card said 35,000. True miles unknown",
-      "location": "Randleman, NC",
-      "state": "NC",
-      "lat": 35.8176,
-      "lng": -79.8031,
-      "source": "eBay Motors",
-      "url": "https://www.ebay.com/itm/940165128744",
-      "imageUrl": "https://i.ebayimg.com/images/g/-mIAAeSwF9Fq6-g5/s-l1600.webp",
-      "imageUrls": [
-        "https://i.ebayimg.com/images/g/-mIAAeSwF9Fq6-g5/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/uDoAAeSwgqhqhGcd/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/b9sAAeSw9uxq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/~gwAAeSwKJZq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/AjgAAeSwZbpq6-gi/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/5hkAAeSwMqBq6-gO/s-l1600.webp",
-        "https://i.ebayimg.com/images/g/5e8AAeSw-hpq6-gP/s-l1600.webp"
-      ],
-      "condition": [
-        "custom paint",
-        "custom interior",
-        "rebuilt V8",
-        "new stereo",
-        "clean title (per listing)",
-        "VIN 1GCEK14H5DS159502 (from k10-256)"
-      ],
-      "redFlags": "AutoCheck score 3 (similar trucks 55-72), 25 owners, title check 'Minor Issue'. Mileage field unreliable. Seller is a sports-card dealer (private seller listing). $1,500 deposit. Starting bid $34,999 with a reserve on top; no bids yet. Already failed to sell at $48,500 and $44,999 asks.",
-      "notes": "Dec 16 ~8:40 AM AZ: RELIST of k10-256 (https://www.ebay.com/itm/940073502357, $48,500 -> $44,999 OBO, removed Dec 9). Same seller (Farm Boy Sports Cards), same Dreamsicle Orange/Carmel, same Randleman NC, same lead photo. Now a reserve auction: $34,999 start, 0 bids, reserve not met; ends about Tue Dec 22 ~7:06 PM AZ (extended bidding). Comps: BaT '84 K10 Silverado $29,500 (10/2/26); BJ 2026 '85 K10 350 lifted $35,200; BaT '84 GMC K1500 High Sierra $18,000 (7/2/26). With the AutoCheck/title flags, fair is about $18-27k, so even the opening bid is high. Dec 17 ~8:50 AM AZ (eBay via web fetch): still $34,999 opening bid, 0 bids, reserve not met, 'Ends in 5d 10h' (about Tue Dec 22 ~7 PM AZ).",
-      "valueRating": "pricey",
-      "firstSeen": "2026-12-16T08:36:48-07:00",
-      "id": "k10-360"
-    },
-    {
       "year": 1972,
       "make": "GMC",
       "model": "K1500",
@@ -9561,6 +9519,50 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-22T08:40:46-07:00",
       "id": "k10-381"
+    },
+    {
+      "year": 1976,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom Deluxe 4x4 Long Bed",
+      "engine": "V8 (replaced)",
+      "transmission": "4-speed manual (granny gear)",
+      "price": 21000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Listed as 79,850 mi (5-digit odometer; engine replaced)",
+      "location": "Mammoth Lakes, CA",
+      "state": "CA",
+      "lat": 37.65,
+      "lng": -118.97,
+      "source": "ClassicCars.com",
+      "url": "https://classiccars.com/listings/view/2145972/1976-chevrolet-k-10-for-sale-in-mammoth-lakes-california-93546",
+      "imageUrl": "https://photos.classiccars.com/cc-temp/listing/214/5972/62878499-1976-chevrolet-k-10-std.jpg",
+      "imageUrls": [
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878499-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878500-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62887197-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62887198-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878497-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878494-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878498-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878495-1976-chevrolet-k-10-std.jpg",
+        "https://photos.classiccars.com/cc-temp/listing/214/5972/62878496-1976-chevrolet-k-10-std.jpg"
+      ],
+      "condition": [
+        "partially restored",
+        "clear title",
+        "3/4-ton upgrade",
+        "aux fuel tank",
+        "power steering/brakes",
+        "locking hubs"
+      ],
+      "redFlags": "Located in Mammoth Lakes, CA (high-Sierra snow country) — inspect cab corners, rockers, floor pans, and frame carefully for rust. Replaced V8 with 5-digit odometer (TMU). Seller calls it a 'work horse' for a mechanically minded buyer; verify 3/4-ton upgrade details.",
+      "notes": "VIN CKL146F383770. Gray/tan vinyl, long bed, $21,000 OBO. Formerly owned by 'Flyin' Brian Jones' (featured in Trailer Life magazine). Upgraded to 3/4-ton running gear, granny-gear 4-speed, locking hubs, auxiliary fuel tank, aftermarket wheels.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-23T08:33:41-07:00",
+      "id": "k10-382"
     }
   ],
   "comps": [
@@ -11768,6 +11770,17 @@
       "url": "https://bringatrailer.com/listing/1984-chevrolet-k10-pickup-25/",
       "reason": "sold $17000",
       "removedAt": "2026-12-21T08:52:01-07:00"
+    },
+    {
+      "id": "k10-360",
+      "year": 1983,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "4x4, custom paint and interior (Dreamsicle Orange / Carmel), RELIST of k10-256 as a reserve auction",
+      "lastPrice": 34999,
+      "url": "https://www.ebay.com/itm/940165128744",
+      "reason": "auction ended",
+      "removedAt": "2026-12-23T08:33:41-07:00"
     }
   ]
 }
