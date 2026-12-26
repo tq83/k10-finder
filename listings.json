@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:38:04-07:00",
+  "updated": "2026-12-26T09:04:21-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -170,50 +170,6 @@
       "notes": "Broker listing. One owner, loaded, with A/C and documentation. Nov 27: CCD ask $39,895 -> $39,900.",
       "valueRating": "fair",
       "firstSeen": "2026-10-16T21:30:00-07:00"
-    },
-    {
-      "year": 1981,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Stepside Short Bed 4x4",
-      "engine": "350 V8 (per dealer)",
-      "transmission": "Manual",
-      "price": 22900,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "28,917 shown, sold mileage-exempt",
-      "location": "Denver, CO",
-      "state": "CO",
-      "lat": 39.7392,
-      "lng": -104.9903,
-      "source": "Worldwide Vintage Autos",
-      "url": "https://www.worldwidevintageautos.com/vehicles/22273/1981-chevrolet-k10",
-      "imageUrl": "https://cdn.dealeraccelerate.com/worldwide/1/10999/687653/1920x1440/w/1981-chevrolet-k10",
-      "imageUrls": [
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687653/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687650/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687663/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687668/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687677/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687681/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687662/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687667/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687666/1920x1440/w/1981-chevrolet-k10",
-        "https://cdn.dealeraccelerate.com/worldwide/1/10999/687665/1920x1440/w/1981-chevrolet-k10"
-      ],
-      "condition": [
-        "short bed stepside",
-        "manual",
-        "repaint",
-        "wood bed",
-        "dealer"
-      ],
-      "redFlags": "Black paint is not original (dealer notes some chips). The front clip has the later 1985-87 style grille. The VIN listed on Hypercars (1GCEK14D2BF339135) carries engine code D, which normally means the 250 I6, while the dealer says 350 V8 and the photos show a V8, so it is likely a swap; verify. The dealer does not inspect frames or floors, and the underside shows surface rust. Plus a $499 processing fee.",
-      "notes": "PENDING SALE as of Dec 20, 2026. Denver, CO Worldwide Vintage Autos (stock BTD001).",
-      "valueRating": "great",
-      "firstSeen": "2026-10-17T08:08:26-07:00",
-      "id": "k10-13"
     },
     {
       "year": 1977,
@@ -5824,7 +5780,7 @@
       "trim": "Fleetside short bed 4x4 (frame-off resto ~90% done)",
       "engine": "Rebuilt 350 V8 (headers, mild cam, Edelbrock carb/intake; ~1,500 mi since rebuild)",
       "transmission": "Turbo 350 automatic",
-      "price": 50000,
+      "price": 48500,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": null,
@@ -9820,6 +9776,143 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-25T08:38:04-07:00",
       "id": "k10-389"
+    },
+    {
+      "year": 1986,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Stepside 4x4 (Lot K27)",
+      "engine": "350 CI V8",
+      "transmission": "4-speed manual",
+      "price": null,
+      "priceType": "bid",
+      "auctionEnd": "2027-01-09T17:00:00-07:00",
+      "mileage": null,
+      "mileageNote": "Not listed on Mecum lot page",
+      "location": "Kissimmee, FL (Mecum auction)",
+      "state": "FL",
+      "lat": 28.29,
+      "lng": -81.41,
+      "source": "Mecum Auctions (Kissimmee 2027)",
+      "url": "https://www.mecum.com/lots/1181612/1986-chevrolet-k-10-pickup/",
+      "imageUrl": "https://res.cloudinary.com/mecum/image/upload/v1798060282/auctions/FL27/1181612/313069.jpg",
+      "imageUrls": [
+        "https://res.cloudinary.com/mecum/image/upload/v1798060282/auctions/FL27/1181612/313069.jpg"
+      ],
+      "condition": [
+        "stepside bed",
+        "wood bed floor",
+        "4-speed manual",
+        "sunroof",
+        "power steering & brakes",
+        "Rally wheels"
+      ],
+      "redFlags": "Aftermarket sunroof (check for roof leaks/rust around seal). No A/C mentioned, no mileage listed. Auction estimate $20k–$30k plus buyer premium.",
+      "notes": "Mecum Kissimmee 2027 Lot K27, crosses the block Saturday Jan 9, 2027. Blue over Gray, 350 V8 / 4-speed stepside. Estimate $20,000–$30,000.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-26T09:04:21-07:00",
+      "id": "k10-390"
+    },
+    {
+      "year": 1969,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "4x4 (LS Swap)",
+      "engine": "6.0L V8 (LS swap)",
+      "transmission": "4L80E automatic",
+      "price": 28000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "No mileage listed in ad",
+      "location": "Albuquerque, NM",
+      "state": "NM",
+      "lat": 35.08,
+      "lng": -106.65,
+      "source": "Facebook Marketplace (private seller)",
+      "url": "https://www.facebook.com/marketplace/item/1646801244122321/",
+      "imageUrl": null,
+      "imageUrls": [],
+      "condition": [
+        "6.0L LS swap",
+        "4L80E auto",
+        "Southwest truck",
+        "price dropped from $32k"
+      ],
+      "redFlags": "No mileage listed and sparse description. Verify swap wiring/cooling, A/C, rust, and clean title in person.",
+      "notes": "Notable 1967–72 K10 in Albuquerque, NM. Dropped from $32,000 to $28,000; seller states great mechanical condition.",
+      "valueRating": "fair",
+      "firstSeen": "2026-12-26T09:04:21-07:00",
+      "id": "k10-391"
+    },
+    {
+      "year": 1970,
+      "make": "GMC",
+      "model": "K10",
+      "trim": "Short Bed 4x4 (LS Swap)",
+      "engine": "5.3L V8 (LS swap)",
+      "transmission": "Original transmission",
+      "price": 22000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 200000,
+      "mileageNote": "200k mi listed on ad (chassis)",
+      "location": "Riverside, CA",
+      "state": "CA",
+      "lat": 33.98,
+      "lng": -117.38,
+      "source": "Facebook Marketplace (private seller)",
+      "url": "https://www.facebook.com/marketplace/item/1670144101398494/",
+      "imageUrl": null,
+      "imageUrls": [],
+      "condition": [
+        "short bed",
+        "5.3L LS swap",
+        "disc brakes",
+        "3.73 gears",
+        "Eaton locker",
+        "OBO"
+      ],
+      "redFlags": "Listed 11 weeks ago (been sitting — room to negotiate, or inspect closely for hidden issues). 200k chassis miles; verify title and LS swap quality.",
+      "notes": "Notable 1967–72 short-bed GMC 4x4 in Riverside, CA. $22,000 OBO with 5.3 LS, original trans/transfer case, disc brakes, and Eaton locker.",
+      "valueRating": "great",
+      "firstSeen": "2026-12-26T09:04:21-07:00",
+      "id": "k10-392"
+    },
+    {
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado Long Bed 4x4 (Relist)",
+      "engine": "LS swap V8",
+      "transmission": "Automatic",
+      "price": 39995,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Odometer listed as 1 (dealer placeholder)",
+      "location": "Houston, TX",
+      "state": "TX",
+      "lat": 29.76,
+      "lng": -95.37,
+      "source": "Craigslist (Diesel of Houston, dealer)",
+      "url": "https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/69nUy1jvLLTdE9zoyk2TXt",
+      "imageUrl": "photos/k10-393/0036f3714079.jpg",
+      "imageUrls": [
+        "photos/k10-393/0036f3714079.jpg"
+      ],
+      "condition": [
+        "LS swap",
+        "lifted",
+        "new BFG KO3 tires",
+        "long bed",
+        "relist of k10-261"
+      ],
+      "redFlags": "Relist of removed k10-261 (VIN 1GCEK14H0FS182284) at the same $39,995 ask. Placeholder odometer (1 mi). Only first 11 of 24 ad photos are this truck. Pricey for a long-bed dealer truck.",
+      "notes": "Relisted Dec 25, 2026 by Diesel of Houston at $39,995 (same price as earlier listing k10-261).",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-26T09:04:21-07:00",
+      "id": "k10-393"
     }
   ],
   "comps": [
@@ -12049,6 +12142,17 @@
       "url": "https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/xgqk1erl8RGv1KZ8AoT0_Q",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-24T08:41:46-07:00"
+    },
+    {
+      "id": "k10-13",
+      "year": 1981,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Stepside Short Bed 4x4",
+      "lastPrice": 22900,
+      "url": "https://www.worldwidevintageautos.com/vehicles/22273/1981-chevrolet-k10",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-26T09:04:21-07:00"
     }
   ]
 }

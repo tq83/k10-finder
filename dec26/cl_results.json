@@ -1,0 +1,519 @@
+{
+  "errors": [],
+  "status": {
+    "phoenix": [
+      [
+        "k10",
+        200,
+        9042,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9042,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9162,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9042,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9060,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9105,
+        0
+      ]
+    ],
+    "tucson": [
+      [
+        "k10",
+        200,
+        9025,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9025,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9145,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9025,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9043,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9088,
+        0
+      ]
+    ],
+    "flagstaff": [
+      [
+        "k10",
+        200,
+        9087,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9087,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9207,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9087,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9105,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9150,
+        0
+      ]
+    ],
+    "prescott": [
+      [
+        "k10",
+        200,
+        9060,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9060,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9180,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9060,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9078,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9123,
+        0
+      ]
+    ],
+    "mohave": [
+      [
+        "k10",
+        200,
+        9047,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9047,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9167,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9047,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9065,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9110,
+        0
+      ]
+    ],
+    "lasvegas": [
+      [
+        "k10",
+        200,
+        9058,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9058,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9178,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9058,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9076,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9121,
+        0
+      ]
+    ],
+    "albuquerque": [
+      [
+        "k10",
+        200,
+        11781,
+        1
+      ],
+      [
+        "v10",
+        200,
+        9102,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        10280,
+        1
+      ],
+      [
+        "k15",
+        200,
+        9102,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9120,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9165,
+        0
+      ]
+    ],
+    "sandiego": [
+      [
+        "k10",
+        200,
+        10663,
+        1
+      ],
+      [
+        "v10",
+        200,
+        9057,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9177,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9057,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9075,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9120,
+        0
+      ]
+    ],
+    "inlandempire": [
+      [
+        "k10",
+        200,
+        9135,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9135,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9255,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9135,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9153,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9198,
+        0
+      ]
+    ],
+    "losangeles": [
+      [
+        "k10",
+        200,
+        9091,
+        0
+      ],
+      [
+        "v10",
+        200,
+        9091,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9211,
+        0
+      ],
+      [
+        "k15",
+        200,
+        9091,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        11167,
+        1
+      ],
+      [
+        "squarebody",
+        200,
+        9154,
+        0
+      ]
+    ],
+    "bakersfield": [
+      [
+        "k10",
+        200,
+        10764,
+        1
+      ],
+      [
+        "v10",
+        200,
+        9110,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        10884,
+        1
+      ],
+      [
+        "k15",
+        200,
+        9110,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9128,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9173,
+        0
+      ]
+    ],
+    "reno": [
+      [
+        "k10",
+        200,
+        8999,
+        0
+      ],
+      [
+        "v10",
+        200,
+        8999,
+        0
+      ],
+      [
+        "square body 4x4",
+        200,
+        9119,
+        0
+      ],
+      [
+        "k15",
+        200,
+        8999,
+        0
+      ],
+      [
+        "k1500",
+        200,
+        9017,
+        0
+      ],
+      [
+        "squarebody",
+        200,
+        9062,
+        0
+      ]
+    ]
+  },
+  "items": [
+    {
+      "sub": "albuquerque",
+      "qs": [
+        "k10"
+      ],
+      "title": "1985 CHEVROLET CHEVY SILVERADO C/K 10 4X4",
+      "url": "https://www.craigslist.org/view/d/houston-1985-chevrolet-chevy-silverado/69nUy1jvLLTdE9zoyk2TXt",
+      "price": "$39,995",
+      "seen": false,
+      "known": false
+    },
+    {
+      "sub": "albuquerque",
+      "qs": [
+        "square body 4x4"
+      ],
+      "title": "\ud83d\udea8 1977 Chevrolet C-10 \ud83d\udea8 PIM0362A",
+      "url": "https://www.craigslist.org/view/d/albuquerque-chevrolet-10-pim0362a/jsvVpmn3Zq7T1FNWn7cbup",
+      "price": "$35,000",
+      "seen": true,
+      "known": false
+    },
+    {
+      "sub": "sandiego",
+      "qs": [
+        "k10"
+      ],
+      "title": "1973 Chevrolet K10 4x4 Short Bed",
+      "url": "https://www.craigslist.org/view/d/ramona-1973-chevrolet-k10-4x4-short-bed/vXNwGovb719Q7nEvUHY21t",
+      "price": "$33,000",
+      "seen": true,
+      "known": true
+    },
+    {
+      "sub": "losangeles",
+      "qs": [
+        "k1500"
+      ],
+      "title": "1971 Chevrolet Corvette",
+      "url": "https://www.craigslist.org/view/d/el-cajon-1971-chevrolet-corvette/iJC8eSDeyFViZTWN3W1dFt",
+      "price": "$27,500",
+      "seen": false,
+      "known": false
+    },
+    {
+      "sub": "bakersfield",
+      "qs": [
+        "k10",
+        "square body 4x4"
+      ],
+      "title": "1974 Chevrolet K10 Cheyenne 4x4 Short Bed 350 V8 Pre-Smog, Clean Title",
+      "url": "https://www.craigslist.org/view/d/lamont-1974-chevrolet-k10-cheyenne-4x4/5DycZTL9kwCnmY7h6RfXab",
+      "price": "$25,000",
+      "seen": true,
+      "known": true
+    }
+  ]
+}
