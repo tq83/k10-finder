@@ -1,0 +1,106 @@
+{
+  "gateway": [
+    "https://www.gatewayclassiccars.com/vehicles/kcm/1470/1987-gmc-1500-sierra-classic",
+    "https://www.gatewayclassiccars.com/vehicles/hou/3073/1984-chevrolet-c-k-pickup",
+    "https://www.gatewayclassiccars.com/vehicles/mwk/1745/1971-chevrolet-c-k-cheyenne",
+    "https://www.gatewayclassiccars.com/vehicles/tul/556/1977-chevrolet-silverado",
+    "https://www.gatewayclassiccars.com/vehicles/tul/813/1983-chevrolet-1500",
+    "https://www.gatewayclassiccars.com/vehicles/stl/10160/1984-gmc-sierra",
+    "https://www.gatewayclassiccars.com/vehicles/det/2540/1971-chevrolet-cheyenne",
+    "https://www.gatewayclassiccars.com/vehicles/san/1153/1978-gmc-1500-heavy-half"
+  ],
+  "da_top": {
+    "streetside": [
+      "https://www.streetsideclassics.com/vehicles/2174-phx/1969-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/1673-phx/1984-chevrolet-k10",
+      "https://www.streetsideclassics.com/vehicles/1622-phx/1987-chevrolet-silverado",
+      "https://www.streetsideclassics.com/vehicles/1580-phx/1978-chevrolet-silverado-4x4",
+      "https://www.streetsideclassics.com/vehicles/1572-phx/1987-gmc-sierra-1500-stepside",
+      "https://www.streetsideclassics.com/vehicles/1530-phx/1970-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/1403-phx/1987-chevrolet-k10-silverado-4x4",
+      "https://www.streetsideclassics.com/vehicles/1383-phx/1978-chevrolet-k10-silverado-4x4",
+      "https://www.streetsideclassics.com/vehicles/10440-cha/1986-gmc-sierra-classic-1500",
+      "https://www.streetsideclassics.com/vehicles/9487-atl/1972-gmc-sierra-grande",
+      "https://www.streetsideclassics.com/vehicles/9138-atl/1986-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/8679-dfw/1972-chevrolet-k10-4x4-custom",
+      "https://www.streetsideclassics.com/vehicles/6931-cha/1970-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/6927-cha/1972-chevrolet-k10-4x4-custom-deluxe",
+      "https://www.streetsideclassics.com/vehicles/6740-cha/1986-chevrolet-silverado-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/6688-cha/1970-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/6632-cha/1984-chevrolet-k10-4x4",
+      "https://www.streetsideclassics.com/vehicles/6523-cha/1985-chevrolet-k10-4x4"
+    ],
+    "volo": [
+      "https://www.volocars.com/vehicles/19398/1972-chevrolet-k10",
+      "https://www.volocars.com/vehicles/19148/1985-chevrolet-silverado-k-10",
+      "https://www.volocars.com/vehicles/18689/1970-gmc-1500",
+      "https://www.volocars.com/vehicles/18581/1985-chevrolet-silverado",
+      "https://www.volocars.com/vehicles/18365/1970-chevrolet-c-k-1500-restomod",
+      "https://www.volocars.com/vehicles/18272/1971-chevrolet-cheyenne-super",
+      "https://www.volocars.com/vehicles/18051/1972-chevrolet-k10-deluxe",
+      "https://www.volocars.com/vehicles/17999/1972-chevrolet-cheyenne-super",
+      "https://www.volocars.com/vehicles/17217/1970-chevrolet-cheyenne-super",
+      "https://www.volocars.com/vehicles/16988/1973-chevrolet-k10-cheyenne"
+    ],
+    "ccd": [
+      "https://www.classiccardeals.com/vehicles/ams41302000000000/1985-gmc-k1500",
+      "https://www.classiccardeals.com/vehicles/ams422294/1984-gmc-sierra-pickup",
+      "https://www.classiccardeals.com/vehicles/ams49876/1978-chevrolet-c-k-10-silverado-4wd",
+      "https://www.classiccardeals.com/vehicles/ams49816/1986-chevrolet-c-k-10-silverado-4wd",
+      "https://www.classiccardeals.com/vehicles/ams49658/1968-chevrolet-c-k-10-4wd",
+      "https://www.classiccardeals.com/vehicles/ams49608/1984-gmc-vandura-g1500",
+      "https://www.classiccardeals.com/vehicles/ams49354/1985-gmc-sierra-pickup",
+      "https://www.classiccardeals.com/vehicles/ams49186/1973-gmc-c-k-1500-series-panel-truck",
+      "https://www.classiccardeals.com/vehicles/ams49150/1972-chevrolet-c-k-10-4wd",
+      "https://www.classiccardeals.com/vehicles/ams49136/1984-chevrolet-c-k-10-pickup"
+    ],
+    "fastlane": [
+      "https://www.fastlanecars.com/vehicles/4507/1968-chevrolet-k-10-4x4",
+      "https://www.fastlanecars.com/vehicles/4068/1976-chevrolet-silverado-454",
+      "https://www.fastlanecars.com/vehicles/3716/1984-gmc-sierra-classic",
+      "https://www.fastlanecars.com/vehicles/3478/1980-chevrolet-k-10",
+      "https://www.fastlanecars.com/vehicles/3474/1970-chevrolet-k-10",
+      "https://www.fastlanecars.com/vehicles/3331/1981-gmc-sierra",
+      "https://www.fastlanecars.com/vehicles/3309/1987-chevrolet-k-10",
+      "https://www.fastlanecars.com/vehicles/3264/1978-gmc-1500",
+      "https://www.fastlanecars.com/vehicles/3201/1987-chevrolet-k-10",
+      "https://www.fastlanecars.com/vehicles/3156/1987-gmc-1500-sierra-classic"
+    ],
+    "unique": [
+      "https://www.uniquemankato.com/vehicles/7497/1984-chevrolet-k10-scottsdale-4x4",
+      "https://www.uniquemankato.com/vehicles/7366/1986-chevrolet-k10-4x4",
+      "https://www.uniquemankato.com/vehicles/7140/1971-chevrolet-k10",
+      "https://www.uniquemankato.com/vehicles/6838/1972-chevrolet-cheyenne-k10-custom",
+      "https://www.uniquemankato.com/vehicles/6605/1987-chevrolet-k10",
+      "https://www.uniquemankato.com/vehicles/6577/1987-gmc-sierra-1500-regular-cab-shortbox",
+      "https://www.uniquemankato.com/vehicles/6114/1986-chevrolet-k10-regular-cab",
+      "https://www.uniquemankato.com/vehicles/6113/1984-chevrolet-k10-scottsdale-regular-cab-shortbox",
+      "https://www.uniquemankato.com/vehicles/5947/1979-chevrolet-scottsdale-k10-4x4",
+      "https://www.uniquemankato.com/vehicles/5780/1977-chevrolet-k10-4x4-reg-cab-short-box"
+    ],
+    "vanguard": [
+      "https://www.vanguardmotorsales.com/vehicles/5881/1969-gmc-1500-pickup-4x4",
+      "https://www.vanguardmotorsales.com/vehicles/5877/1972-gmc-c-k-pickup-4x4-restomod",
+      "https://www.vanguardmotorsales.com/vehicles/5803/1969-gmc-1500-pickup-restomod",
+      "https://www.vanguardmotorsales.com/vehicles/5749/1987-chevrolet-silverado-4x4-pickup",
+      "https://www.vanguardmotorsales.com/vehicles/5728/1987-chevrolet-silverado-4x4-pickup",
+      "https://www.vanguardmotorsales.com/vehicles/5618/1971-chevrolet-c-k-pickup-4x4",
+      "https://www.vanguardmotorsales.com/vehicles/5544/1970-chevrolet-c-k-pickup-4x4-restomod",
+      "https://www.vanguardmotorsales.com/vehicles/5520/1986-chevrolet-k-10-4x4-pickup-restomod",
+      "https://www.vanguardmotorsales.com/vehicles/5511/1970-chevrolet-k-10-4x4-pickup",
+      "https://www.vanguardmotorsales.com/vehicles/5507/1972-gmc-k1500-pickup-4x4-restomod"
+    ],
+    "grauto": [
+      "https://grautogallery.com/vehicles/b6920-j/1987-gmc-high-sierra-1500",
+      "https://grautogallery.com/vehicles/p6837-k/1983-chevrolet-k-10-silverado",
+      "https://grautogallery.com/vehicles/b6726-j/1984-chevrolet-k-10-silverado",
+      "https://grautogallery.com/vehicles/p6592a-b/1970-chevrolet-k-10",
+      "https://grautogallery.com/vehicles/b6471-b/1979-chevrolet-k-10-silverado",
+      "https://grautogallery.com/vehicles/b6454-k/1986-chevrolet-k-10",
+      "https://grautogallery.com/vehicles/p6408-b/1979-chevrolet-k-10-bonanza-4x4",
+      "https://grautogallery.com/vehicles/p6395-b/1981-chevrolet-k-10-silverado",
+      "https://grautogallery.com/vehicles/b6390-j/1987-gmc-sierra-1500-classic",
+      "https://grautogallery.com/vehicles/b6322-j/1978-gmc-sierra-grande-15"
+    ]
+  }
+}
