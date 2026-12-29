@@ -1,0 +1,1192 @@
+{
+  "cl_boulder": {
+    "name": "cl_boulder",
+    "url": "https://www.craigslist.org/view/d/boulder-city-1968-chevy-pickup-obo/hE2jZe6wcr8mh2pF5txBma",
+    "status": 200,
+    "final": "https://www.craigslist.org/view/d/boulder-city-1968-chevy-pickup-obo/hE2jZe6wcr8mh2pF5txBma",
+    "title": "1968 chevy pickup for sale by owner - Boulder City, NV - craigslist",
+    "ld": [
+      {
+        "itemListElement": [
+          {
+            "name": "craigslist: las vegas",
+            "item": "https://www.craigslist.org/area/lasvegas",
+            "@type": "ListItem",
+            "position": 1
+          },
+          {
+            "@type": "ListItem",
+            "name": "for sale",
+            "item": "https://www.craigslist.org/search/area/lasvegas?cat=sss",
+            "position": 2
+          },
+          {
+            "@type": "ListItem",
+            "name": "cars+trucks",
+            "item": "https://www.craigslist.org/search/area/lasvegas?cat=cta&purveyor=owner",
+            "position": 3
+          },
+          {
+            "position": 4,
+            "@type": "ListItem",
+            "item": "https://www.craigslist.org/view/d/boulder-city-1968-chevy-pickup-obo/hE2jZe6wcr8mh2pF5txBma",
+            "name": "1968 Chevy Pickup - $18,000 OBO"
+          }
+        ],
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList"
+      },
+      {
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "18000.00",
+          "availableAtOrFrom": {
+            "@type": "Place",
+            "geo": {
+              "latitude": "35.972700",
+              "@type": "GeoCoordinates",
+              "longitude": "-114.834400"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Boulder City",
+              "addressRegion": "NV",
+              "addressCountry": "US",
+              "postalCode": "89006",
+              "streetAddress": ""
+            }
+          }
+        },
+        "image": [
+          "https://images.craigslist.org/00D0D_3Ghur2v5Rwh_0x20oM_600x450.jpg",
+          "https://images.craigslist.org/01717_7GopMwOkVsa_0x20oM_600x450.jpg",
+          "https://images.craigslist.org/00L0L_4iaC173umIh_0x20oM_600x450.jpg",
+          "https://images.craigslist.org/00404_1xBmP3QhSHq_0x20oM_600x450.jpg"
+        ],
+        "name": "1968 Chevy Pickup - $18,000 OBO",
+        "@type": "Product",
+        "@context": "http://schema.org",
+        "description": "Everything but the paint has been redone. It has a 327 small-block Chevy V8 bored .040 over, with 2.02 heads, an aftermarket cam, and less than 4,000 miles on the engine. It\u2019s paired with a TH350 automatic transmission with a shift kit and a 12-bolt rear end with 3.73 gears. Serious Inquiries only. "
+      }
+    ]
+  },
+  "cl_fountain": {
+    "name": "cl_fountain",
+    "url": "https://www.craigslist.org/view/d/fountain-hills-1981-chevrolet-short-bed/w8PcJxDazWWA1E9maFsDZr",
+    "status": 200,
+    "final": "https://www.craigslist.org/view/d/fountain-hills-1981-chevrolet-short-bed/w8PcJxDazWWA1E9maFsDZr",
+    "title": "1981 chevrolet scottsdale 1500 for sale by owner - Fountain Hills, AZ - craigslist",
+    "ld": [
+      {
+        "itemListElement": [
+          {
+            "item": "https://www.craigslist.org/area/phoenix",
+            "position": 1,
+            "@type": "ListItem",
+            "name": "craigslist: phoenix"
+          },
+          {
+            "position": 2,
+            "@type": "ListItem",
+            "name": "east valley",
+            "item": "https://www.craigslist.org/subarea/evl"
+          },
+          {
+            "item": "https://www.craigslist.org/search/subarea/evl?cat=sss",
+            "position": 3,
+            "@type": "ListItem",
+            "name": "for sale"
+          },
+          {
+            "item": "https://www.craigslist.org/search/subarea/evl?cat=cta&purveyor=owner",
+            "name": "cars+trucks",
+            "@type": "ListItem",
+            "position": 4
+          },
+          {
+            "@type": "ListItem",
+            "name": "1981 Chevrolet Short Bed Pickup Square body V8 Cold AC",
+            "position": 5,
+            "item": "https://www.craigslist.org/view/d/fountain-hills-1981-chevrolet-short-bed/w8PcJxDazWWA1E9maFsDZr"
+          }
+        ],
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList"
+      },
+      {
+        "description": "CALLS ONLY...... NO TEXTING ..... CALL 586 292 242four .......NOTHING OUT THERE CHEAPER WITH THIS QUALITY OF TRUCK.... DELIVERED NEW IN ARIZONA ....1981 Chevrolet Square Body Pickup V8 Cold AC ,UNMOLESTED TRUCK, NEW INTERIOR, NO RUST EVER, Patina Paint,.... LOWERED, LOTS OF NEW PARTS, CALL FOR DETAILS....... $ 20700.00  ",
+        "image": [
+          "https://images.craigslist.org/00707_apHcSgYgPsT_0pN0ew_600x450.jpg",
+          "https://images.craigslist.org/00303_hkRmd7K6ezh_0pN0ew_600x450.jpg",
+          "https://images.craigslist.org/00c0c_eWxm3f6MG0Q_0pN0ew_600x450.jpg",
+          "https://images.craigslist.org/00F0F_4HDKyEOdQt0_0pN0ew_600x450.jpg",
+          "https://images.craigslist.org/01616_hKcvojTkSxp_0pN0ew_600x450.jpg"
+        ],
+        "offers": {
+          "availableAtOrFrom": {
+            "address": {
+              "addressCountry": "US",
+              "@type": "PostalAddress",
+              "addressLocality": "Fountain Hills",
+              "postalCode": "85268",
+              "addressRegion": "AZ",
+              "streetAddress": ""
+            },
+            "@type": "Place",
+            "geo": {
+              "latitude": "33.608500",
+              "@type": "GeoCoordinates",
+              "longitude": "-111.723700"
+            }
+          },
+          "priceCurrency": "USD",
+          "price": "20700.00",
+          "@type": "Offer"
+        },
+        "@type": "Product",
+        "@context": "http://schema.org",
+        "name": "1981 Chevrolet Short Bed Pickup Square body V8 Cold AC"
+      }
+    ]
+  },
+  "cl_roseville": {
+    "name": "cl_roseville",
+    "url": "https://www.craigslist.org/view/d/roseville-1978-chevrolet-k-10-classic/aeRVW8sbaTRvsy2atMwLYU",
+    "status": 200,
+    "final": "https://www.craigslist.org/view/d/roseville-1978-chevrolet-k-10-classic/aeRVW8sbaTRvsy2atMwLYU",
+    "title": "1978 Chevrolet C/K 10 for sale - Roseville, CA - craigslist",
+    "ld": [
+      {
+        "@type": "BreadcrumbList",
+        "@context": "https://schema.org",
+        "itemListElement": [
+          {
+            "name": "craigslist: las vegas",
+            "position": 1,
+            "@type": "ListItem",
+            "item": "https://www.craigslist.org/area/lasvegas"
+          },
+          {
+            "item": "https://www.craigslist.org/search/area/lasvegas?cat=sss",
+            "@type": "ListItem",
+            "position": 2,
+            "name": "for sale"
+          },
+          {
+            "name": "cars+trucks",
+            "@type": "ListItem",
+            "position": 3,
+            "item": "https://www.craigslist.org/search/area/lasvegas?cat=cta&purveyor=dealer"
+          },
+          {
+            "item": "https://www.craigslist.org/view/d/roseville-1978-chevrolet-k-10-classic/aeRVW8sbaTRvsy2atMwLYU",
+            "name": "1978 Chevrolet C/K 10 classic",
+            "@type": "ListItem",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@type": "Product",
+        "image": [
+          "https://images.craigslist.org/00909_b1MhEMltVMo_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00m0m_gSiIYK5JCYj_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00E0E_j9av4pswWDp_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00J0J_5CLonWfdnGC_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00z0z_j85NJ0diJfp_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00G0G_4JOlaXcklq5_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00x0x_Z13Uy4YIBc_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00p0p_jQXeIJ7LM5i_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00L0L_70lgMbosDwa_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00j0j_g6DfMbYtmH7_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00B0B_d2ciRQPlHh2_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00Y0Y_2baFPuAaFJi_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00g0g_aK2Zwvg3ewt_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00v0v_iVjF8tryiIU_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/01010_1VYTu8ORn7q_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00I0I_6M4sxkfBvvB_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00202_dN8mMc4vYLG_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00J0J_90tuqGFNIsh_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/01717_hbi53KVgKno_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00u0u_3WT0ear1NZ6_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00B0B_1AJ6H18G4fh_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00Z0Z_a4eRiEhyRSu_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00101_iCyn6Wh7ImD_0eI0b0_600x450.jpg",
+          "https://images.craigslist.org/00K0K_hkLxFMuJpZt_0eI0b0_600x450.jpg"
+        ],
+        "name": "1978 Chevrolet C/K 10 classic",
+        "description": "  1978 Chevrolet C/K 10 classic -- $50,108          \u260e Call: (916) 333-7057  ext 10044      Vehicle Information:     1978 Chevrolet C/K 10 classic     Price:   $50,108      Year:   1978*        Make:   *Chevrolet**        Model:   *C/K 10**        Series:   *classic**        Body Style:   Coupe*      Stock Number:   19271      VIN:   0000CCS448Z208717      Mileage:   1      Engine:         Transmission:         Exterior Color:   Tan*      Interior Color:   Tan*  For Sale by Hayes Auto Sales Deale...",
+        "offers": {
+          "priceCurrency": "USD",
+          "price": "50108.00",
+          "availableAtOrFrom": {
+            "address": {
+              "addressCountry": "US",
+              "postalCode": "95678",
+              "@type": "PostalAddress",
+              "addressRegion": "CA",
+              "streetAddress": "119 Riverside Ave",
+              "addressLocality": "Roseville"
+            },
+            "@type": "Place",
+            "geo": {
+              "latitude": "38.743329",
+              "@type": "GeoCoordinates",
+              "longitude": "-121.290192"
+            }
+          },
+          "@type": "Offer"
+        }
+      }
+    ]
+  },
+  "ww_11606": {
+    "name": "ww_11606",
+    "url": "https://www.worldwidevintageautos.com/vehicles/11606/1980-chevrolet-silverado-k10",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/vehicles/11606/1980-chevrolet-silverado-k10",
+    "title": "1980 Chevrolet Silverado K10 | Worldwide Vintage Autos",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AutoDealer",
+            "@id": "https://www.worldwidevintageautos.com/#dealer",
+            "name": "Worldwide Vintage Autos",
+            "description": "Worldwide Vintage Autos is one of the largest classic automobile consignment dealerships in the world. With over 300 vehicles in stock spanning over 80,000 square feet.",
+            "url": "https://www.worldwidevintageautos.com/",
+            "logo": "https://www.worldwidevintageautos.com/images/wwva-logo.png",
+            "image": "https://www.worldwidevintageautos.com/images/wwva-hero-img.webp",
+            "telephone": "(877) 630-4153",
+            "email": "sales@worldwidevintageautos.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4001 Forest St",
+              "addressLocality": "Denver",
+              "addressRegion": "CO",
+              "postalCode": "80216",
+              "addressCountry": "US"
+            },
+            "hasMap": "https://www.google.com/maps/search/Worldwide+Vintage+Autos+4001+Forest+St+Denver+CO+80216",
+            "sameAs": [
+              "https://www.facebook.com/Worldwide-Vintage-Autos-324003677743009/",
+              "https://www.youtube.com/user/WWvintageautos",
+              "https://www.instagram.com/worldwidevintageautos/",
+              "https://buy.motorious.com/inventory/dealer/Worldwide+Vintage+Autos"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.worldwidevintageautos.com/#website",
+            "url": "https://www.worldwidevintageautos.com/",
+            "name": "Worldwide Vintage Autos",
+            "publisher": {
+              "@id": "https://www.worldwidevintageautos.com/#dealer"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.worldwidevintageautos.com/vehicles/11606/1980-chevrolet-silverado-k10#vehicle",
+        "name": "1980 Chevrolet Silverado K10",
+        "url": "https://www.worldwidevintageautos.com/vehicles/11606/1980-chevrolet-silverado-k10",
+        "description": "6.0L LQ9 V8 VORTEC ENGINE 4L60E AUTO SHORT BED 4X4 LIFT KIT COLD AC PS PB PW",
+        "image": [
+          "https://www.worldwidevintageautos.com/photos/full/6d086944a15a9db511403aa8fecf9b85/WWVA/MHM4400/1980_chevrolet_silverado_k10_001.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/daeb1534391198dbcb77d5dc8dc27854/WWVA/MHM4400/1980_chevrolet_silverado_k10_002.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/5fe1d38a8124262c6475f1b09bcb5e9d/WWVA/MHM4400/1980_chevrolet_silverado_k10_003.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/48b1ec7eb3a2676c045ee4e981688140/WWVA/MHM4400/1980_chevrolet_silverado_k10_004.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/84b1adc41682c0daf684c9a8f8115f18/WWVA/MHM4400/1980_chevrolet_silverado_k10_005.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/7bda104355a80d5f122f40dfcbbcff42/WWVA/MHM4400/1980_chevrolet_silverado_k10_006.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/491a80364edea668e107a1fab7ae9849/WWVA/MHM4400/1980_chevrolet_silverado_k10_007.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/ef7a655ea70e87f6fce0106e4f8dd09b/WWVA/MHM4400/1980_chevrolet_silverado_k10_008.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/f858d66e1d70f4d80649caf8f5ccef61/WWVA/MHM4400/1980_chevrolet_silverado_k10_009.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/22a5d09c094d3d1745aad5d02e5e9c46/WWVA/MHM4400/1980_chevrolet_silverado_k10_010.jpg"
+        ],
+        "brand": {
+          "@type": "Brand",
+          "name": "Chevrolet"
+        },
+        "manufacturer": "Chevrolet",
+        "model": "Silverado K10",
+        "vehicleModelDate": "1980",
+        "productionDate": "1980",
+        "vehicleIdentificationNumber": "CKL14AS154810",
+        "sku": "MHM4400",
+        "color": "Drk Red",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "V8"
+        },
+        "vehicleTransmission": "Automatic",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.worldwidevintageautos.com/vehicles/11606/1980-chevrolet-silverado-k10",
+          "price": "31900.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "seller": {
+            "@id": "https://www.worldwidevintageautos.com/#dealer"
+          }
+        }
+      }
+    ]
+  },
+  "ww_11718": {
+    "name": "ww_11718",
+    "url": "https://www.worldwidevintageautos.com/vehicles/11718/1972-gmc-k1500",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/vehicles/11718/1972-gmc-k1500",
+    "title": "1972 GMC K1500 | Worldwide Vintage Autos",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AutoDealer",
+            "@id": "https://www.worldwidevintageautos.com/#dealer",
+            "name": "Worldwide Vintage Autos",
+            "description": "Worldwide Vintage Autos is one of the largest classic automobile consignment dealerships in the world. With over 300 vehicles in stock spanning over 80,000 square feet.",
+            "url": "https://www.worldwidevintageautos.com/",
+            "logo": "https://www.worldwidevintageautos.com/images/wwva-logo.png",
+            "image": "https://www.worldwidevintageautos.com/images/wwva-hero-img.webp",
+            "telephone": "(877) 630-4153",
+            "email": "sales@worldwidevintageautos.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4001 Forest St",
+              "addressLocality": "Denver",
+              "addressRegion": "CO",
+              "postalCode": "80216",
+              "addressCountry": "US"
+            },
+            "hasMap": "https://www.google.com/maps/search/Worldwide+Vintage+Autos+4001+Forest+St+Denver+CO+80216",
+            "sameAs": [
+              "https://www.facebook.com/Worldwide-Vintage-Autos-324003677743009/",
+              "https://www.youtube.com/user/WWvintageautos",
+              "https://www.instagram.com/worldwidevintageautos/",
+              "https://buy.motorious.com/inventory/dealer/Worldwide+Vintage+Autos"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.worldwidevintageautos.com/#website",
+            "url": "https://www.worldwidevintageautos.com/",
+            "name": "Worldwide Vintage Autos",
+            "publisher": {
+              "@id": "https://www.worldwidevintageautos.com/#dealer"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.worldwidevintageautos.com/vehicles/11718/1972-gmc-k1500#vehicle",
+        "name": "1972 GMC K1500",
+        "url": "https://www.worldwidevintageautos.com/vehicles/11718/1972-gmc-k1500",
+        "description": "RARE K10 4x4 V8 4SPD PS PB DISC NEW $5K TIRES AND WHEELS COLLECTOR TRUCK",
+        "image": [
+          "https://www.worldwidevintageautos.com/photos/full/7d83867051832be227adc80eb23dbf29/WWVA/CTP5816/1972_gmc_k1500_001.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/d7c984afe452687099ed6cd1ab43d39e/WWVA/CTP5816/1972_gmc_k1500_002.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/ee1c0b298d0ec2eee2f7de2479c04304/WWVA/CTP5816/1972_gmc_k1500_003.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/7d295769d3de986a4381cc54aabe2315/WWVA/CTP5816/1972_gmc_k1500_004.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/ce303acd3092fa12422ca26eec31b84e/WWVA/CTP5816/1972_gmc_k1500_005.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/49201490f70a265c22c3292dda7bd127/WWVA/CTP5816/1972_gmc_k1500_006.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/b0adf9483756c6f3f288012acf204e6a/WWVA/CTP5816/1972_gmc_k1500_007.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/44c60b6026ad6738bf83c4b64483fd2f/WWVA/CTP5816/1972_gmc_k1500_008.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/f2fcc101faad6e2a4b6236c5500ddbed/WWVA/CTP5816/1972_gmc_k1500_009.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/baf8c741968202132f4420873959b7c3/WWVA/CTP5816/1972_gmc_k1500_010.jpg"
+        ],
+        "brand": {
+          "@type": "Brand",
+          "name": "GMC"
+        },
+        "manufacturer": "GMC",
+        "model": "K1500",
+        "vehicleModelDate": "1972",
+        "productionDate": "1972",
+        "vehicleIdentificationNumber": "TKE142B503878",
+        "sku": "CTP5816",
+        "color": "Black",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "V8"
+        },
+        "vehicleTransmission": "Manual",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.worldwidevintageautos.com/vehicles/11718/1972-gmc-k1500",
+          "price": "39900.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "seller": {
+            "@id": "https://www.worldwidevintageautos.com/#dealer"
+          }
+        }
+      }
+    ]
+  },
+  "ww_11755": {
+    "name": "ww_11755",
+    "url": "https://www.worldwidevintageautos.com/vehicles/11755/1972-gmc-1500",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/vehicles/11755/1972-gmc-1500",
+    "title": "1972 GMC 1500 | Worldwide Vintage Autos",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AutoDealer",
+            "@id": "https://www.worldwidevintageautos.com/#dealer",
+            "name": "Worldwide Vintage Autos",
+            "description": "Worldwide Vintage Autos is one of the largest classic automobile consignment dealerships in the world. With over 300 vehicles in stock spanning over 80,000 square feet.",
+            "url": "https://www.worldwidevintageautos.com/",
+            "logo": "https://www.worldwidevintageautos.com/images/wwva-logo.png",
+            "image": "https://www.worldwidevintageautos.com/images/wwva-hero-img.webp",
+            "telephone": "(877) 630-4153",
+            "email": "sales@worldwidevintageautos.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4001 Forest St",
+              "addressLocality": "Denver",
+              "addressRegion": "CO",
+              "postalCode": "80216",
+              "addressCountry": "US"
+            },
+            "hasMap": "https://www.google.com/maps/search/Worldwide+Vintage+Autos+4001+Forest+St+Denver+CO+80216",
+            "sameAs": [
+              "https://www.facebook.com/Worldwide-Vintage-Autos-324003677743009/",
+              "https://www.youtube.com/user/WWvintageautos",
+              "https://www.instagram.com/worldwidevintageautos/",
+              "https://buy.motorious.com/inventory/dealer/Worldwide+Vintage+Autos"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.worldwidevintageautos.com/#website",
+            "url": "https://www.worldwidevintageautos.com/",
+            "name": "Worldwide Vintage Autos",
+            "publisher": {
+              "@id": "https://www.worldwidevintageautos.com/#dealer"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.worldwidevintageautos.com/vehicles/11755/1972-gmc-1500#vehicle",
+        "name": "1972 GMC 1500",
+        "url": "https://www.worldwidevintageautos.com/vehicles/11755/1972-gmc-1500",
+        "description": "350 V8 AUTOMATIC FACTORY AC 4X4 PS PB NEWER PAINT PTO WINCH LIFT KIT",
+        "image": [
+          "https://www.worldwidevintageautos.com/photos/full/00289019271b73cb90f46291709556a0/WWVA/MHM4417/1972_gmc_1500_001.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/31f80873a4bf59e109c77b571d108c31/WWVA/MHM4417/1972_gmc_1500_002.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/1f765fa9aab1a38d54f7bb652060ebb6/WWVA/MHM4417/1972_gmc_1500_003.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/c4f4378f68fbb698bbf3cb9c8f864d19/WWVA/MHM4417/1972_gmc_1500_004.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/0a0a124f7b835c42b92af8c476d8a839/WWVA/MHM4417/1972_gmc_1500_005.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/37bba0ab5e6af1329782cdf20d11c7c3/WWVA/MHM4417/1972_gmc_1500_006.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/7305e9d7f33014672421c34b241665ad/WWVA/MHM4417/1972_gmc_1500_007.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/b83d6ab0b2dafe643ad56d6e9a268765/WWVA/MHM4417/1972_gmc_1500_008.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/edf5d29e666841871a2bd84e079c5041/WWVA/MHM4417/1972_gmc_1500_009.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/c0005bb94ef4dc9bf741d70790c50d08/WWVA/MHM4417/1972_gmc_1500_010.jpg"
+        ],
+        "brand": {
+          "@type": "Brand",
+          "name": "GMC"
+        },
+        "manufacturer": "GMC",
+        "model": "1500",
+        "vehicleModelDate": "1972",
+        "productionDate": "1972",
+        "vehicleIdentificationNumber": "TKE142S504762",
+        "sku": "MHM4417",
+        "color": "Orange",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "V8"
+        },
+        "vehicleTransmission": "Automatic",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.worldwidevintageautos.com/vehicles/11755/1972-gmc-1500",
+          "price": "41900.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "seller": {
+            "@id": "https://www.worldwidevintageautos.com/#dealer"
+          }
+        }
+      }
+    ]
+  },
+  "ww_11633": {
+    "name": "ww_11633",
+    "url": "https://www.worldwidevintageautos.com/vehicles/11633/1969-gmc-k10",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/vehicles/11633/1969-gmc-k10",
+    "title": "1969 GMC K10 | Worldwide Vintage Autos",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AutoDealer",
+            "@id": "https://www.worldwidevintageautos.com/#dealer",
+            "name": "Worldwide Vintage Autos",
+            "description": "Worldwide Vintage Autos is one of the largest classic automobile consignment dealerships in the world. With over 300 vehicles in stock spanning over 80,000 square feet.",
+            "url": "https://www.worldwidevintageautos.com/",
+            "logo": "https://www.worldwidevintageautos.com/images/wwva-logo.png",
+            "image": "https://www.worldwidevintageautos.com/images/wwva-hero-img.webp",
+            "telephone": "(877) 630-4153",
+            "email": "sales@worldwidevintageautos.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4001 Forest St",
+              "addressLocality": "Denver",
+              "addressRegion": "CO",
+              "postalCode": "80216",
+              "addressCountry": "US"
+            },
+            "hasMap": "https://www.google.com/maps/search/Worldwide+Vintage+Autos+4001+Forest+St+Denver+CO+80216",
+            "sameAs": [
+              "https://www.facebook.com/Worldwide-Vintage-Autos-324003677743009/",
+              "https://www.youtube.com/user/WWvintageautos",
+              "https://www.instagram.com/worldwidevintageautos/",
+              "https://buy.motorious.com/inventory/dealer/Worldwide+Vintage+Autos"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.worldwidevintageautos.com/#website",
+            "url": "https://www.worldwidevintageautos.com/",
+            "name": "Worldwide Vintage Autos",
+            "publisher": {
+              "@id": "https://www.worldwidevintageautos.com/#dealer"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.worldwidevintageautos.com/vehicles/11633/1969-gmc-k10#vehicle",
+        "name": "1969 GMC K10",
+        "url": "https://www.worldwidevintageautos.com/vehicles/11633/1969-gmc-k10",
+        "description": "RARE 4X4 SHORTBOX STEPSIDE 350 V8 AUTO PS PB 3/4 TON LIFTED 40 INCH TIRES",
+        "image": [
+          "https://www.worldwidevintageautos.com/photos/full/c7ce1bd1fd64d51888ec05826e54557a/WWVA/WWVA1976.JF/1969_gmc_k10_001.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/8a948da71d99bb3288b219d66d990b70/WWVA/WWVA1976.JF/1969_gmc_k10_002.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/91dd59875edff9143bedd1be4d70a11c/WWVA/WWVA1976.JF/1969_gmc_k10_003.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/af9ec375bab254fb8086a6ad263087b6/WWVA/WWVA1976.JF/1969_gmc_k10_004.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/d6f8aa179081d0aee1a5e3c10abd374d/WWVA/WWVA1976.JF/1969_gmc_k10_005.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/b571c3319dc4148a30cada1391c0adf8/WWVA/WWVA1976.JF/1969_gmc_k10_006.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/ecb2a27710417cea5ea23f76e531d1c4/WWVA/WWVA1976.JF/1969_gmc_k10_007.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/c959f8108e5bb655cafb8dde2edd220b/WWVA/WWVA1976.JF/1969_gmc_k10_008.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/90b598b808ea53e47e58e0366be736a0/WWVA/WWVA1976.JF/1969_gmc_k10_009.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/9528f21f6628c354a82a08af07467a34/WWVA/WWVA1976.JF/1969_gmc_k10_010.jpg"
+        ],
+        "brand": {
+          "@type": "Brand",
+          "name": "GMC"
+        },
+        "manufacturer": "GMC",
+        "model": "K10",
+        "vehicleModelDate": "1969",
+        "productionDate": "1969",
+        "vehicleIdentificationNumber": "OR95143",
+        "sku": "WWVA1976.JF",
+        "color": "Red",
+        "vehicleInteriorColor": "Black",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "V8"
+        },
+        "vehicleTransmission": "Automatic",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.worldwidevintageautos.com/vehicles/11633/1969-gmc-k10",
+          "price": "25900.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "seller": {
+            "@id": "https://www.worldwidevintageautos.com/#dealer"
+          }
+        }
+      }
+    ]
+  },
+  "ww_11278": {
+    "name": "ww_11278",
+    "url": "https://www.worldwidevintageautos.com/vehicles/11278/1986-gmc-sierra",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/vehicles/11278/1986-gmc-sierra",
+    "title": "1986 GMC Sierra | Worldwide Vintage Autos",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "AutoDealer",
+            "@id": "https://www.worldwidevintageautos.com/#dealer",
+            "name": "Worldwide Vintage Autos",
+            "description": "Worldwide Vintage Autos is one of the largest classic automobile consignment dealerships in the world. With over 300 vehicles in stock spanning over 80,000 square feet.",
+            "url": "https://www.worldwidevintageautos.com/",
+            "logo": "https://www.worldwidevintageautos.com/images/wwva-logo.png",
+            "image": "https://www.worldwidevintageautos.com/images/wwva-hero-img.webp",
+            "telephone": "(877) 630-4153",
+            "email": "sales@worldwidevintageautos.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4001 Forest St",
+              "addressLocality": "Denver",
+              "addressRegion": "CO",
+              "postalCode": "80216",
+              "addressCountry": "US"
+            },
+            "hasMap": "https://www.google.com/maps/search/Worldwide+Vintage+Autos+4001+Forest+St+Denver+CO+80216",
+            "sameAs": [
+              "https://www.facebook.com/Worldwide-Vintage-Autos-324003677743009/",
+              "https://www.youtube.com/user/WWvintageautos",
+              "https://www.instagram.com/worldwidevintageautos/",
+              "https://buy.motorious.com/inventory/dealer/Worldwide+Vintage+Autos"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.worldwidevintageautos.com/#website",
+            "url": "https://www.worldwidevintageautos.com/",
+            "name": "Worldwide Vintage Autos",
+            "publisher": {
+              "@id": "https://www.worldwidevintageautos.com/#dealer"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "@id": "https://www.worldwidevintageautos.com/vehicles/11278/1986-gmc-sierra#vehicle",
+        "name": "1986 GMC Sierra",
+        "url": "https://www.worldwidevintageautos.com/vehicles/11278/1986-gmc-sierra",
+        "description": "LS SWAP AUTOMATIC PS PB PW DIGITAL DASH CUSTOM WHEELS AND TIRES SHORT BOX",
+        "image": [
+          "https://www.worldwidevintageautos.com/photos/full/9421b7a1577475502c2181c1f265c8c7/WWVA/LCC2055/1986_gmc_sierra_001.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/c18c590db16b0c1cc3e262709298e39d/WWVA/LCC2055/1986_gmc_sierra_002.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/469149ff34e020bb7fbe99f770a3ab4c/WWVA/LCC2055/1986_gmc_sierra_003.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/53b52865deab06b1a554535dc6cc3f19/WWVA/LCC2055/1986_gmc_sierra_004.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/83612416e1e9edc451722ab13e249eb7/WWVA/LCC2055/1986_gmc_sierra_005.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/2546dc9fb1b505ecac17df1986bc436c/WWVA/LCC2055/1986_gmc_sierra_006.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/4494fa05bc9747c405dec8ca9174689b/WWVA/LCC2055/1986_gmc_sierra_007.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/38c84ebc93f65fdb940abc0551d4ab0d/WWVA/LCC2055/1986_gmc_sierra_008.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/101bc4e5c6e38e4376013fa8f4e446f2/WWVA/LCC2055/1986_gmc_sierra_009.jpg",
+          "https://www.worldwidevintageautos.com/photos/full/ea8250e907af8b37b19bba418805f8ec/WWVA/LCC2055/1986_gmc_sierra_010.jpg"
+        ],
+        "brand": {
+          "@type": "Brand",
+          "name": "GMC"
+        },
+        "manufacturer": "GMC",
+        "model": "Sierra",
+        "vehicleModelDate": "1986",
+        "productionDate": "1986",
+        "vehicleIdentificationNumber": "1GTEC14H4GJ529474",
+        "sku": "LCC2055",
+        "color": "Red",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "V8"
+        },
+        "vehicleTransmission": "Automatic",
+        "itemCondition": "https://schema.org/UsedCondition",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.worldwidevintageautos.com/vehicles/11278/1986-gmc-sierra",
+          "price": "33900.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "seller": {
+            "@id": "https://www.worldwidevintageautos.com/#dealer"
+          }
+        }
+      }
+    ]
+  },
+  "fb_87gmc": {
+    "name": "fb_87gmc",
+    "url": "https://www.fourbieexchange.com/listing/1987-gmc-rv-1500-series-v1500",
+    "status": 200,
+    "final": "https://www.fourbieexchange.com/listing/1987-gmc-rv-1500-series-v1500",
+    "title": "1987 GMC V1500 for sale in Grand Rapids, MI - Fourbie Exchange - Fourbie Exchange",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "1987 GMC V1500",
+        "sku": "9470",
+        "offers": {
+          "@type": "Offer",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/UsedCondition",
+          "url": "https://www.fourbieexchange.com/listing/1987-gmc-rv-1500-series-v1500",
+          "seller": {
+            "@type": "Organization",
+            "name": "Garage Kept Motors"
+          },
+          "price": 37900,
+          "priceCurrency": "USD",
+          "availableAtOrFrom": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Grand Rapids",
+              "addressRegion": "MI",
+              "addressCountry": "US"
+            }
+          }
+        },
+        "brand": {
+          "@type": "Brand",
+          "name": "GMC"
+        },
+        "model": "Other",
+        "description": "5.7L V8700R4 Automatic Transmission4x4Red ExteriorRed InteriorThis 1987 GMC V1500 is a classic square-body pickup that combines timeless styling with the versatility and capability of a traditional four-wheel-drive truck. Part of GMC&#039;s highly regarded C/K truck lineup, the V1500 features the unmistakable square-body design, known for its rugged construction, distinctive front-end styling, and enduring popularity among classic truck enthusiasts.Power comes from a 5.7L V8 engine paired with a 700R4 automatic transmission, providing dependable V8 performance and smooth shifting. The four-wheel-drive drivetrain adds capability and versatility, making this GMC equally suited for cruising around town or venturing off the beaten path.The exterior is finished in eye-catching red, complemented by the truck&#039;s classic chrome grille, bumpers, and trim. Its lifted stance and aggressive off-road tires give it a commanding presence while maintaining the unmistakable character of an &#039;80s GMC pickup.Inside, the cabin features a matching red interior that carries the exterior color combination throughout. Combining classic truck character with V8 power, automatic transmission convenience, and four-wheel-drive capability, this 1987 GMC V1500 is a great opportunity to own an iconic American square-body pickup.",
+        "image": [
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-1.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-2.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-3.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-4.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-5.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-6.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-7.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-8.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-9.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-10.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-11.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-12.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-13.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-14.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-15.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-16.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-17.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-18.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-19.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-20.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-21.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-22.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-23.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-24.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-25.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-26.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-27.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-28.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-29.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-30.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-31.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-32.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-33.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-34.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-35.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-36.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-37.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-38.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-39.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-40.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-41.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-42.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-43.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-44.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-45.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-46.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-47.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-48.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-49.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-50.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-51.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-52.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-53.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-54.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-55.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-56.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-57.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-58.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-59.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-60.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-61.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-62.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-63.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-64.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-65.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-66.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-67.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-68.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-69.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-70.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-71.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-72.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-73.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-74.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-75.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-76.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-77.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-78.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-79.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-80.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-81.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-82.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-83.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-84.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-85.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-86.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-87.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-88.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-89.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-90.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-91.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-92.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-93.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-94.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-95.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-96.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-97.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-98.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-99.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-100.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-101.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-102.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-103.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-104.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-105.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-106.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-107.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-108.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-109.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-110.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-111.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-112.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-113.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-114.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-115.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-116.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-117.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-118.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-119.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-120.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-121.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-122.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-123.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-124.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-125.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-126.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-127.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-128.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-129.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-130.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-131.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-132.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-133.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-134.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-135.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-136.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-137.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-138.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-139.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-140.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-141.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-142.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-143.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-144.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-145.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-146.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-147.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-148.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-149.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-150.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-151.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-152.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-153.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-154.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-155.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-156.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-157.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-158.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-159.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-160.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-161.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-162.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-163.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-164.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-165.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-166.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-167.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-168.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-169.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-170.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-171.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-172.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-173.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-174.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-175.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-176.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-177.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-178.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-179.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-180.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-181.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-182.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-183.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-184.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-185.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-186.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-187.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-188.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-189.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-190.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-191.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-192.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-193.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-194.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-195.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-196.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-197.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-198.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-199.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-200.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-201.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-202.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-203.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-204.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-205.jpg",
+          "https://www.fourbieexchange.com/storage/uploads/9470/1987-gmc-rv-1500-series-v1500-206.jpg"
+        ],
+        "mpn": "1GTEV14K0HF717239",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Mileage",
+            "value": "81859"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Engine",
+            "value": "5.7L V8 OHV 16V FI Engine"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Transmission",
+            "value": "automatic"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Drivetrain",
+            "value": "4\u00d74"
+          }
+        ]
+      }
+    ]
+  },
+  "ccd_1978": {
+    "name": "ccd_1978",
+    "url": "https://www.classiccardeals.com/vehicles/ams49876/1978-chevrolet-c-k-10-silverado-4wd",
+    "status": 200,
+    "final": "https://www.classiccardeals.com/vehicles/ams49876/1978-chevrolet-c-k-10-silverado-4wd",
+    "title": "1978 Chevrolet C/K 10 | classiccardeals.com",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Car",
+            "name": "1978 Chevrolet C/K 10",
+            "brand": {
+              "@type": "Brand",
+              "name": "Chevrolet"
+            },
+            "model": "C/K 10",
+            "vehicleModelDate": "1978",
+            "mileageFromOdometer": {
+              "@type": "QuantitativeValue",
+              "value": 88888,
+              "unitCode": "SMI"
+            },
+            "image": "https://cdn.dealeraccelerate.com/classiccardeals/34/11629/179050/790x1024/1978-chevrolet-c-k-10-silverado-4wd",
+            "url": "https://www.classiccardeals.com/vehicles/ams49876/1978-chevrolet-c-k-10-silverado-4wd"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.classiccardeals.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Inventory",
+                "item": "https://www.classiccardeals.com/vehicles"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "1978 Chevrolet C/K 10",
+                "item": "https://www.classiccardeals.com/vehicles/ams49876/1978-chevrolet-c-k-10-silverado-4wd"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Car",
+        "name": "1972 Chevrolet C/K 10 RWD",
+        "image": "https://cdn.dealeraccelerate.com/classiccardeals/47/11575/172712/1920x1440/1972-chevrolet-c-k-10-rwd",
+        "color": "",
+        "description": "",
+        "url": "https://www.classiccardeals.com/vehicles/ams49843/1972-chevrolet-c-k-10-rwd",
+        "brand": {
+          "@type": "Brand",
+          "name": "Chevrolet"
+        },
+        "vehicleIdentificationNumber": "00000AMS498430000",
+        "vehicleInteriorColor": "",
+        "vehicleTransmission": "Automatic",
+        "bodyType": "Pickup Truck",
+        "vehicleInteriorType": "",
+        "numberOfDoors": "2",
+        "vehicleModelDate": "1972",
+        "vehicleEngine": {
+          "@type": "EngineSpecification",
+          "name": "350",
+          "engineType": "Gas",
+          "fuelType": "Gas"
+        },
+        "manufacturer": "Chevrolet",
+        "model": "C/K 10",
+        "vehicleConfiguration": "RWD",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.classiccardeals.com/vehicles/ams49843/1972-chevrolet-c-k-10-rwd",
+          "availability": "https://schema.org/InStock",
+          "price": "14900",
+          "priceCurrency": "USD"
+        },
+        "itemCondition": "https://schema.org/UsedCondition",
+        "mileageFromOdometer": {
+          "@type": "QuantitativeValue",
+          "value": "65000",
+          "unitCode": "SMI"
+        }
+      }
+    ]
+  },
+  "gr_bw4575": {
+    "name": "gr_bw4575",
+    "url": "https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10",
+    "status": 200,
+    "final": "https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10",
+    "title": "1986 Chevrolet K-10 | GR Auto Gallery",
+    "ld": []
+  },
+  "gr_b6920": {
+    "name": "gr_b6920",
+    "url": "https://www.grautogallery.com/vehicles/b6920-j/1987-gmc-high-sierra-1500",
+    "status": 200,
+    "final": "https://www.grautogallery.com/vehicles/b6920-j/1987-gmc-high-sierra-1500",
+    "title": "1987 GMC High Sierra | GR Auto Gallery",
+    "ld": []
+  },
+  "davis_87v10": {
+    "name": "davis_87v10",
+    "url": "https://www.davisautosales.com/windowsticker/vehicle/1275298/1987_CHEVROLET_V-10",
+    "status": 200,
+    "final": "https://www.davisautosales.com/windowsticker/vehicle/1275298/1987_CHEVROLET_V-10",
+    "title": "Buy A 1987 CHEVROLET V-10 At Davis Auto Sales In VA!",
+    "ld": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "Vehicle",
+            "name": "1987 CHEVROLET V-10",
+            "color": "White",
+            "manufacturer": "CHEVROLET",
+            "model": "V-10",
+            "sku": "87C2893",
+            "vehicleIdentificationNumber": "1GCEV14K7HJ142893",
+            "mpn": "1GCEV14K7HJ142893",
+            "image": "https://www.jtzimages.com/dealers/davisas/1GCEV14K7HJ142893A.jpg",
+            "description": "1987 Chevrolet V 10/K 10 4 x 4 Short Bed. This truck has had a lot of recent mechanical and cosmetic upgrades, 5.7 fuel injected TBI V8 recent items  include paint trim lots of updated interior LED interior light upgrade fresh service fresh inspection. 31 inch mud terrain, tires factory rally wheels with center caps and trim rings manual for speed transmission, power steering power, brakes AC even the factory radio, which does work still in the dash. This truck is fully stock and original height currently and would make an excellent Lift candidate of course with any Accesories or Upgrades you would like, but so many people have been requesting a nice clean proper stock style truck so here it is. Your one stop shop for all the upgrades that you would like, including some of our in-house patented parts whatever your desires will be happy to accommodate, but this will make somebody a great vehicle just the way currently sits",
+            "bodyType": "",
+            "mileageFromOdometer": "17605",
+            "fuelType": "Gasoline",
+            "productionDate": "1987",
+            "vehicleConfiguration": "V-10",
+            "vehicleEngine": "",
+            "vehicleInteriorColor": "Brown",
+            "vehicleTransmission": "4 Speed Manual",
+            "brand": {
+              "@type": "Organization",
+              "legalName": "Davis Auto Sales",
+              "name": "Davis Auto Sales",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "10016 Route 1",
+                "addressLocality": "North Chesterfield",
+                "addressRegion": "Virginia",
+                "postalCode": "23237"
+              }
+            },
+            "offers": {
+              "@type": "Offer",
+              "availability": "http://schema.org/InStock",
+              "price": "44995",
+              "priceCurrency": "USD",
+              "priceValidUntil": "2027-01-05",
+              "url": "https://www.davisautosales.com/windowsticker/vehicle/1275298/1987\\_CHEVROLET\\_V-10"
+            },
+            "additionalProperty": [
+              {
+                "@type": "PropertyValue",
+                "name": "Power brakes",
+                "value": true
+              },
+              {
+                "@type": "PropertyValue",
+                "name": " Power steering: hydraulic",
+                "value": true
+              },
+              {
+                "@type": "PropertyValue",
+                "name": " Front seat type: bench",
+                "value": true
+              },
+              {
+                "@type": "PropertyValue",
+                "name": " Upholstery: vinyl",
+                "value": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
