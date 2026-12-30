@@ -1,0 +1,29 @@
+GW subs 47
+grauto_inv.html | [] | ['/vehicles?page=1', '/vehicles?page=2', '/vehicles?page=3', '/vehicles?page=4', '/vehicles?page=5']
+fastlane_inv.html | [] | ['/vehicles?page=1', '/vehicles?page=2', '/vehicles?page=3', '/vehicles?page=4']
+unique_inv.html | [] | ['/vehicles?page=1', '/vehicles?page=2', '/vehicles?page=3', '/vehicles?page=4', '/vehicles?page=5', '/vehicles?page=6']
+vanguard_inv.html | [] | []
+streetside_inv.html | [] | ['/vehicles?page=1', '/vehicles?page=2', '/vehicles?page=3', '/vehicles?page=4', '/vehicles?page=5', '/vehicles?page=6', '/vehicles?page=7', '/vehicles?page=8']
+ccd_inv.html | ['7471 Vehicles', '35 vehicles'] | ['/vehicles?page=1', '/vehicles?page=2', '/vehicles?page=3', '/vehicles?page=4', '/vehicles?page=5', '/vehicles?page=6', '/vehicles?page=7', '/vehicles?page=8']
+volo_inv.html | [] | ['/vehicles?page=1', '/vehicles?page=2']
+bird.html | ['16 Results'] | []
+duc.html | [] | []
+pc.html | [] | []
+FETCH sparkys_cars.html 403 17
+FETCH canyon_chevy.html 202 0
+FETCH canyon_gmc.html 202 0
+FETCH canyon_p3.html 200 22358
+FETCH gw_sitemap-kansascity-vdp.xml 200 9557
+FETCH gw_sitemap-houston-vdp.xml 200 13731
+FETCH gw_sitemap-dallas-vdp.xml 200 10650
+FETCH gw_sitemap-chicago-vdp.xml 200 13114
+FETCH gw_sitemap-milwaukee-vdp.xml 200 16783
+FETCH gw_sitemap-orlando-vdp.xml 200 11625
+FETCH gw_sitemap-tulsa-vdp.xml 200 22670
+FETCH gw_sitemap-stlouis-vdp.xml 200 12473
+FETCH gw_sitemap-phoenix-vdp.xml 200 18431
+FETCH gw_sitemap-detroit-vdp.xml 200 12360
+FETCH gw_sitemap-philadelphia-vdp.xml 200 17528
+FETCH gw_sitemap-sanantonio-vdp.xml 200 11281
+FETCH gw_sitemap-lasvegas-vdp.xml 200 7476
+FETCH gw_sitemap-nashville-vdp.xml 200 9598

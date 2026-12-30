@@ -1,0 +1,1814 @@
+{
+  "bat_ck_73_91.html": {
+    "url": "https://bringatrailer.com/chevrolet/ck-1973-1991/",
+    "status": 200,
+    "final": "https://bringatrailer.com/chevrolet/ck-1973-1991/",
+    "len": 566366
+  },
+  "bat_ck_67_72.html": {
+    "url": "https://bringatrailer.com/chevrolet/ck-1967-1972/",
+    "status": 200,
+    "final": "https://bringatrailer.com/chevrolet/ck-1967-1972/",
+    "len": 645329
+  },
+  "bat_gmc_73_91.html": {
+    "url": "https://bringatrailer.com/gmc/ck-1973-1991/",
+    "status": 200,
+    "final": "https://bringatrailer.com/gmc/ck-1973-1991/",
+    "len": 196819
+  },
+  "bat_gmc_67_72.html": {
+    "url": "https://bringatrailer.com/gmc/ck-1967-1972/",
+    "status": 200,
+    "final": "https://bringatrailer.com/gmc/ck-1967-1972/",
+    "len": 182128
+  },
+  "bat_auctions.html": {
+    "url": "https://bringatrailer.com/auctions/",
+    "status": 200,
+    "final": "https://bringatrailer.com/auctions/",
+    "len": 969577
+  },
+  "cc_k10.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/chevrolet/k10?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/chevrolet/k10?sort=newest",
+    "len": 17
+  },
+  "cc_k10_6772.html": {
+    "url": "https://classiccars.com/listings/find/1967-1972/chevrolet/k10?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1967-1972/chevrolet/k10?sort=newest",
+    "len": 17
+  },
+  "cc_gmc.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/gmc/k1500?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/gmc/k1500?sort=newest",
+    "len": 17
+  },
+  "cc_v10.html": {
+    "url": "https://classiccars.com/listings/find/chevrolet/v10?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/chevrolet/v10?sort=newest",
+    "len": 17
+  },
+  "hag_k10.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=Chevrolet&model=K10",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=Chevrolet&model=K10",
+    "len": 158198
+  },
+  "hag_gmc.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=GMC&model=K1500",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=GMC&model=K1500",
+    "len": 151554
+  },
+  "bj_k10.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k10",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k10",
+    "len": 17
+  },
+  "bj_chevy.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=chevrolet%20pickup",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=chevrolet%20pickup",
+    "len": 17
+  },
+  "bj_gmc.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=gmc",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=gmc",
+    "len": 17
+  },
+  "grauto_inv.html": {
+    "url": "https://www.grautogallery.com/vehicles",
+    "status": 200,
+    "final": "https://www.grautogallery.com/vehicles",
+    "len": 229359
+  },
+  "fastlane_inv.html": {
+    "url": "https://www.fastlanecars.com/vehicles",
+    "status": 200,
+    "final": "https://www.fastlanecars.com/vehicles",
+    "len": 164386
+  },
+  "unique_inv.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles",
+    "status": 200,
+    "final": "https://www.uniqueclassiccars.com/vehicles",
+    "len": 112827
+  },
+  "vanguard_inv.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles",
+    "status": 200,
+    "final": "https://www.vanguardmotorsales.com/vehicles",
+    "len": 237612
+  },
+  "volo_inv.html": {
+    "url": "https://www.volocars.com/vehicles",
+    "status": 200,
+    "final": "https://www.volocars.com/vehicles",
+    "len": 976548
+  },
+  "streetside_inv.html": {
+    "url": "https://www.streetsideclassics.com/vehicles",
+    "status": 200,
+    "final": "https://www.streetsideclassics.com/vehicles",
+    "len": 124406
+  },
+  "ccd_inv.html": {
+    "url": "https://www.classiccardeals.com/vehicles",
+    "status": 200,
+    "final": "https://www.classiccardeals.com/vehicles",
+    "len": 819708
+  },
+  "bird.html": {
+    "url": "https://www.birdimportstx.com/used-vehicles-boerne-tx",
+    "status": 200,
+    "final": "https://www.birdimportstx.com/used-vehicles-boerne-tx",
+    "len": 873699
+  },
+  "bnb.html": {
+    "url": "https://www.bnbautosales.com/",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/",
+    "len": 167707
+  },
+  "davis_sq.html": {
+    "url": "https://www.davisautosales.com/square_body_inventory",
+    "status": 200,
+    "final": "https://www.davisautosales.com/square_body_inventory",
+    "len": 118300
+  },
+  "davis4x4.html": {
+    "url": "https://www.davis4x4.com/custom-11",
+    "status": 403,
+    "final": "https://www.davis4x4.com/custom-11",
+    "len": 58
+  },
+  "canyon.html": {
+    "url": "https://www.canyonstateclassics.com/",
+    "status": 200,
+    "final": "https://www.canyonstateclassics.com/",
+    "len": 21958
+  },
+  "pc.html": {
+    "url": "https://www.pcclassiccars.com/inventory",
+    "status": 200,
+    "final": "https://www.pcclassiccars.com/inventory",
+    "len": 196114
+  },
+  "downsouth.html": {
+    "url": "https://downsouthindustriesllc.com/showroom/",
+    "status": 403,
+    "final": "https://downsouthindustriesllc.com/showroom/",
+    "len": 17
+  },
+  "sparkys.html": {
+    "url": "https://sparkysmachines.com",
+    "status": 403,
+    "final": "https://sparkysmachines.com",
+    "len": 17
+  },
+  "duc.html": {
+    "url": "http://www.ducautocollection.com/inventory.html",
+    "status": 200,
+    "final": "https://www.ducautocollection.com/inventory.html",
+    "len": 447280
+  },
+  "fourbie.html": {
+    "url": "https://www.fourbieexchange.com",
+    "status": 200,
+    "final": "https://www.fourbieexchange.com",
+    "len": 146446
+  },
+  "worldwide.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/",
+    "len": 322767
+  },
+  "gateway.html": {
+    "url": "https://www.gatewayclassiccars.com/",
+    "status": 200,
+    "final": "https://www.gatewayclassiccars.com/",
+    "len": 860714
+  },
+  "s_grautogallery_k10_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_grautogallery_k10_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_grautogallery_k10_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_grautogallery_k-10_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_grautogallery_k-10_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_grautogallery_k-10_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_grautogallery_k1500_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_grautogallery_k1500_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_grautogallery_k1500_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_grautogallery_k15_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_grautogallery_k15_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_grautogallery_k15_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_grautogallery_v10_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_grautogallery_v10_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_grautogallery_v10_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_grautogallery_4x4_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_grautogallery_4x4_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_grautogallery_4x4_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_grautogallery_sierra_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_grautogallery_sierra_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_grautogallery_sierra_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_grautogallery_silverado_p1.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_grautogallery_silverado_p2.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_grautogallery_silverado_p3.html": {
+    "url": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.grautogallery.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_k10_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_k10_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_k10_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_k-10_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_k-10_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_k-10_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_k1500_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_k1500_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_k1500_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_k15_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_k15_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_k15_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_v10_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_v10_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_v10_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_4x4_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_4x4_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_4x4_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_sierra_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_sierra_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_sierra_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_fastlanecars_silverado_p1.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_fastlanecars_silverado_p2.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_fastlanecars_silverado_p3.html": {
+    "url": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.fastlanecars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k10_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k10_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k10_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k-10_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k-10_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k-10_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k1500_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k1500_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k1500_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k15_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k15_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_k15_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_v10_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_v10_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_v10_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_4x4_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_4x4_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_4x4_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_sierra_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_sierra_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_sierra_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_uniqueclassiccars_silverado_p1.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_uniqueclassiccars_silverado_p2.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_uniqueclassiccars_silverado_p3.html": {
+    "url": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.uniqueclassiccars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k10_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k10_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k10_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k-10_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k-10_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k-10_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k1500_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k1500_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k1500_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k15_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k15_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_k15_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_v10_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_v10_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_v10_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_4x4_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_4x4_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_4x4_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_sierra_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_sierra_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_sierra_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_vanguardmotorsales_silverado_p1.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_vanguardmotorsales_silverado_p2.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_vanguardmotorsales_silverado_p3.html": {
+    "url": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.vanguardmotorsales.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_volocars_k10_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_volocars_k10_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_volocars_k10_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_volocars_k-10_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_volocars_k-10_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_volocars_k-10_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_volocars_k1500_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_volocars_k1500_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_volocars_k1500_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_volocars_k15_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_volocars_k15_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_volocars_k15_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_volocars_v10_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_volocars_v10_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_volocars_v10_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_volocars_4x4_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_volocars_4x4_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_volocars_4x4_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_volocars_sierra_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_volocars_sierra_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_volocars_sierra_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_volocars_silverado_p1.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_volocars_silverado_p2.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_volocars_silverado_p3.html": {
+    "url": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.volocars.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_k10_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_k10_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_k10_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_k-10_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_k-10_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_k-10_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_k1500_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_k1500_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_k1500_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_k15_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_k15_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_k15_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_v10_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_v10_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_v10_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_4x4_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_4x4_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_4x4_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_sierra_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_sierra_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_sierra_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_streetsideclassics_silverado_p1.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_streetsideclassics_silverado_p2.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_streetsideclassics_silverado_p3.html": {
+    "url": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.streetsideclassics.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_k10_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_k10_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_k10_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_k-10_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_k-10_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_k-10_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_k1500_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_k1500_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_k1500_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_k15_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_k15_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_k15_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_v10_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_v10_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_v10_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_4x4_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_4x4_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_4x4_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_sierra_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_sierra_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_sierra_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 0
+  },
+  "s_classiccardeals_silverado_p1.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 0
+  },
+  "s_classiccardeals_silverado_p2.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 0
+  },
+  "s_classiccardeals_silverado_p3.html": {
+    "url": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 202,
+    "final": "https://www.classiccardeals.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 0
+  },
+  "s_worldwidevintageautos_k10_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k10&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k10&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k10_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k10&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k10&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k10_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k10&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k10&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k-10_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k-10&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k-10_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k-10&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k-10_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k-10&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k-10&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k1500_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k1500&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k1500_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k1500&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k1500_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k1500&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k1500&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k15_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k15&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k15&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k15_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k15&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k15&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_k15_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=k15&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=k15&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_v10_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=v10&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=v10&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_v10_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=v10&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=v10&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_v10_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=v10&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=v10&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_4x4_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=4x4&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_4x4_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=4x4&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_4x4_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=4x4&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=4x4&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_sierra_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=sierra&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_sierra_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=sierra&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_sierra_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=sierra&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=sierra&page=3",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_silverado_p1.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=1",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=silverado&page=1",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_silverado_p2.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=2",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=silverado&page=2",
+    "len": 322767
+  },
+  "s_worldwidevintageautos_silverado_p3.html": {
+    "url": "https://www.worldwidevintageautos.com/vehicles?q%5Bftx_search_cont%5D=silverado&page=3",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/?q%5Bftx_search_cont%5D=silverado&page=3",
+    "len": 322767
+  },
+  "bnb_trucks.html": {
+    "url": "https://www.bnbautosales.com/trucks",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/trucks",
+    "len": 191561
+  },
+  "bnb_inv.html": {
+    "url": "https://www.bnbautosales.com/inventory",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/inventory",
+    "len": 340189
+  },
+  "canyon_veh.html": {
+    "url": "https://www.canyonstateclassics.com/vehicles",
+    "status": 200,
+    "final": "https://www.canyonstateclassics.com/vehicles",
+    "len": 35461
+  },
+  "davis_inv.html": {
+    "url": "https://www.davisautosales.com/inventory",
+    "status": 200,
+    "final": "https://www.davisautosales.com/inventory",
+    "len": 314144
+  },
+  "fourbie_sm1.xml": {
+    "url": "https://fourbieexchange.com/sitemap/listings-1.xml",
+    "status": 200,
+    "final": "https://fourbieexchange.com/sitemap/listings-1.xml",
+    "len": 211616
+  },
+  "fourbie_sm2.xml": {
+    "url": "https://fourbieexchange.com/sitemap/listings-2.xml",
+    "status": 200,
+    "final": "https://fourbieexchange.com/sitemap/listings-2.xml",
+    "len": 213010
+  },
+  "fourbie_sm3.xml": {
+    "url": "https://fourbieexchange.com/sitemap/listings-3.xml",
+    "status": 200,
+    "final": "https://fourbieexchange.com/sitemap/listings-3.xml",
+    "len": 70867
+  },
+  "fourbie_sm4.xml": {
+    "url": "https://fourbieexchange.com/sitemap/listings-4.xml",
+    "status": 200,
+    "final": "https://fourbieexchange.com/sitemap/listings-4.xml",
+    "len": 110
+  },
+  "fourbie_smi.xml": {
+    "url": "https://www.fourbieexchange.com/sitemap.xml",
+    "status": 200,
+    "final": "https://www.fourbieexchange.com/sitemap.xml",
+    "len": 1367
+  },
+  "gw_sm_nat.xml": {
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-national.xml",
+    "status": 200,
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-national.xml",
+    "len": 1539
+  },
+  "bnb_p2.html": {
+    "url": "https://www.bnbautosales.com/inventory/page/2",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/inventory/page/2",
+    "len": 342838
+  },
+  "bnb_p3.html": {
+    "url": "https://www.bnbautosales.com/inventory/page/3",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/inventory/page/3",
+    "len": 343786
+  },
+  "bnb_p4.html": {
+    "url": "https://www.bnbautosales.com/inventory/page/4",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/inventory/page/4",
+    "len": 343767
+  },
+  "bnb_p5.html": {
+    "url": "https://www.bnbautosales.com/inventory/page/5",
+    "status": 200,
+    "final": "https://www.bnbautosales.com/inventory/page/5",
+    "len": 132667
+  },
+  "canyon_p2.html": {
+    "url": "https://www.canyonstateclassics.com/vehicles?page=2",
+    "status": 200,
+    "final": "https://www.canyonstateclassics.com/vehicles?page=2",
+    "len": 34986
+  },
+  "gateway_k10.html": {
+    "url": "https://www.gatewayclassiccars.com/vehicles?q=k10",
+    "status": 403,
+    "final": "https://www.gatewayclassiccars.com/vehicles?q=k10",
+    "len": 3000
+  },
+  "cc_k15.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/gmc/k15?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/gmc/k15?sort=newest",
+    "len": 17
+  },
+  "cc_sierra.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/gmc/sierra?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/gmc/sierra?sort=newest",
+    "len": 17
+  },
+  "cc_gmc6772.html": {
+    "url": "https://classiccars.com/listings/find/1967-1972/gmc/k1500?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1967-1972/gmc/k1500?sort=newest",
+    "len": 17
+  },
+  "cc_k10_p2.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/chevrolet/k10?sort=newest&page=2",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/chevrolet/k10?sort=newest&page=2",
+    "len": 17
+  },
+  "cc_silverado.html": {
+    "url": "https://classiccars.com/listings/find/1973-1987/chevrolet/silverado?sort=newest",
+    "status": 403,
+    "final": "https://classiccars.com/listings/find/1973-1987/chevrolet/silverado?sort=newest",
+    "len": 17
+  },
+  "hag_v10.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=Chevrolet&model=V10",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=Chevrolet&model=V10",
+    "len": 151577
+  },
+  "hag_k15.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=GMC&model=K15",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=GMC&model=K15",
+    "len": 144971
+  },
+  "hag_chevy.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=Chevrolet",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=Chevrolet",
+    "len": 361541
+  },
+  "hag_gmc_all.html": {
+    "url": "https://www.hagerty.com/marketplace/search?make=GMC",
+    "status": 200,
+    "final": "https://www.hagerty.com/marketplace/search?make=GMC",
+    "len": 225068
+  },
+  "ww_sm.xml": {
+    "url": "https://www.worldwidevintageautos.com/sitemap.xml",
+    "status": 200,
+    "final": "https://www.worldwidevintageautos.com/sitemap.xml",
+    "len": 67353
+  },
+  "bj_p2.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=2&type=vehicle&size=100&slug=2027-scottsdale&q=gmc",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=2&type=vehicle&size=100&slug=2027-scottsdale&q=gmc",
+    "len": 17
+  },
+  "bj_q0.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1970%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1970%20chevrolet",
+    "len": 17
+  },
+  "bj_q1.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1971%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1971%20chevrolet",
+    "len": 17
+  },
+  "bj_q2.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1972%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1972%20chevrolet",
+    "len": 17
+  },
+  "bj_q3.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1969%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1969%20chevrolet",
+    "len": 17
+  },
+  "bj_q4.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1973%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1973%20chevrolet",
+    "len": 17
+  },
+  "bj_q5.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1974%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1974%20chevrolet",
+    "len": 17
+  },
+  "bj_q6.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1975%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1975%20chevrolet",
+    "len": 17
+  },
+  "bj_q7.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1976%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1976%20chevrolet",
+    "len": 17
+  },
+  "bj_q8.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1977%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1977%20chevrolet",
+    "len": 17
+  },
+  "bj_q9.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1978%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1978%20chevrolet",
+    "len": 17
+  },
+  "bj_q10.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1979%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1979%20chevrolet",
+    "len": 17
+  },
+  "bj_q11.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1980%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1980%20chevrolet",
+    "len": 17
+  },
+  "bj_q12.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1981%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1981%20chevrolet",
+    "len": 17
+  },
+  "bj_q13.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1982%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1982%20chevrolet",
+    "len": 17
+  },
+  "bj_q14.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1983%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1983%20chevrolet",
+    "len": 17
+  },
+  "bj_q15.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1984%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1984%20chevrolet",
+    "len": 17
+  },
+  "bj_q16.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1985%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1985%20chevrolet",
+    "len": 17
+  },
+  "bj_q17.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1986%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1986%20chevrolet",
+    "len": 17
+  },
+  "bj_q18.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1987%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1987%20chevrolet",
+    "len": 17
+  },
+  "bj_q19.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1967%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1967%20chevrolet",
+    "len": 17
+  },
+  "bj_q20.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1968%20chevrolet",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=1968%20chevrolet",
+    "len": 17
+  },
+  "bj_q21.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=square",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=square",
+    "len": 17
+  },
+  "bj_q22.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=4x4",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=4x4",
+    "len": 17
+  },
+  "bj_q23.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k15",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k15",
+    "len": 17
+  },
+  "bj_q24.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=v10",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=v10",
+    "len": 17
+  },
+  "bj_q25.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k1500",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale&q=k1500",
+    "len": 17
+  },
+  "bj_all_1.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=1&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_2.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=2&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=2&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_3.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=3&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=3&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_4.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=4&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=4&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_5.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=5&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=5&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_6.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=6&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=6&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_7.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=7&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=7&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_8.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=8&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=8&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_9.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=9&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=9&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_10.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=10&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=10&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_11.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=11&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=11&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_12.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=12&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=12&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_13.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=13&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=13&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_14.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=14&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=14&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_15.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=15&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=15&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_16.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=16&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=16&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_17.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=17&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=17&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_18.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=18&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=18&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_19.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=19&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=19&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_20.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=20&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=20&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_21.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=21&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=21&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_22.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=22&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=22&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_23.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=23&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=23&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  },
+  "bj_all_24.json": {
+    "url": "https://www.barrett-jackson.com/api/docket?page=24&type=vehicle&size=100&slug=2027-scottsdale",
+    "status": 403,
+    "final": "https://www.barrett-jackson.com/api/docket?page=24&type=vehicle&size=100&slug=2027-scottsdale",
+    "len": 17
+  }
+}

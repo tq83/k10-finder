@@ -1,0 +1,110 @@
+{
+  "sparkys_cars.html": {
+    "status": 403,
+    "url": "https://sparkysmachines.com/our-cars/",
+    "final": "https://sparkysmachines.com/our-cars/",
+    "len": 17
+  },
+  "canyon_chevy.html": {
+    "status": 202,
+    "url": "https://www.canyonstateclassics.com/vehicles?q%5Bmake_eq%5D=Chevrolet",
+    "final": "https://www.canyonstateclassics.com/vehicles?q%5Bmake_eq%5D=Chevrolet",
+    "len": 0
+  },
+  "canyon_gmc.html": {
+    "status": 202,
+    "url": "https://www.canyonstateclassics.com/vehicles?q%5Bmake_eq%5D=GMC",
+    "final": "https://www.canyonstateclassics.com/vehicles?q%5Bmake_eq%5D=GMC",
+    "len": 0
+  },
+  "canyon_p3.html": {
+    "status": 200,
+    "url": "https://www.canyonstateclassics.com/vehicles?page=3",
+    "final": "https://www.canyonstateclassics.com/vehicles?page=3",
+    "len": 22358
+  },
+  "gw_sitemap-kansascity-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-kansascity-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-kansascity-vdp.xml",
+    "len": 9557
+  },
+  "gw_sitemap-houston-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-houston-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-houston-vdp.xml",
+    "len": 13731
+  },
+  "gw_sitemap-dallas-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-dallas-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-dallas-vdp.xml",
+    "len": 10650
+  },
+  "gw_sitemap-chicago-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-chicago-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-chicago-vdp.xml",
+    "len": 13114
+  },
+  "gw_sitemap-milwaukee-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-milwaukee-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-milwaukee-vdp.xml",
+    "len": 16783
+  },
+  "gw_sitemap-orlando-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-orlando-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-orlando-vdp.xml",
+    "len": 11625
+  },
+  "gw_sitemap-tulsa-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-tulsa-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-tulsa-vdp.xml",
+    "len": 22670
+  },
+  "gw_sitemap-stlouis-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-stlouis-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-stlouis-vdp.xml",
+    "len": 12473
+  },
+  "gw_sitemap-phoenix-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-phoenix-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-phoenix-vdp.xml",
+    "len": 18431
+  },
+  "gw_sitemap-detroit-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-detroit-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-detroit-vdp.xml",
+    "len": 12360
+  },
+  "gw_sitemap-philadelphia-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-philadelphia-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-philadelphia-vdp.xml",
+    "len": 17528
+  },
+  "gw_sitemap-sanantonio-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-sanantonio-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-sanantonio-vdp.xml",
+    "len": 11281
+  },
+  "gw_sitemap-lasvegas-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-lasvegas-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-lasvegas-vdp.xml",
+    "len": 7476
+  },
+  "gw_sitemap-nashville-vdp.xml": {
+    "status": 200,
+    "url": "https://www.gatewayclassiccars.com/sitemaps/sitemap-nashville-vdp.xml",
+    "final": "https://www.gatewayclassiccars.com/sitemaps/sitemap-nashville-vdp.xml",
+    "len": 9598
+  }
+}
