@@ -1,0 +1,80 @@
+{
+  "cc2_k10.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1973-1987/chevrolet/k-10?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1973-1987/chevrolet/k-10?ps=60&s=datelisted",
+    "len": 4565
+  },
+  "cc2_early.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1967-1972/chevrolet/k-10?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1967-1972/chevrolet/k-10?ps=60&s=datelisted",
+    "len": 4564
+  },
+  "cc2_gmc.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1973-1987/gmc/k1500?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1973-1987/gmc/k1500?ps=60&s=datelisted",
+    "len": 4565
+  },
+  "cc2_gmcearly.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1967-1972/gmc/k1500?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1967-1972/gmc/k1500?ps=60&s=datelisted",
+    "len": 4564
+  },
+  "cc2_sierra.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1973-1987/gmc/sierra-1500?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1973-1987/gmc/sierra-1500?ps=60&s=datelisted",
+    "len": 4565
+  },
+  "cc2_v10.html": {
+    "status": 403,
+    "url": "https://classiccars.com/listings/find/1987/chevrolet?ps=60&s=datelisted",
+    "final": "https://classiccars.com/listings/find/1987/chevrolet?ps=60&s=datelisted",
+    "len": 4565
+  },
+  "fourbie_sm4.xml": {
+    "status": 200,
+    "url": "https://fourbieexchange.com/sitemap/listings-4.xml",
+    "final": "https://fourbieexchange.com/sitemap/listings-4.xml",
+    "len": 110
+  },
+  "gr_p2.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=2",
+    "final": "https://www.grautogallery.com/vehicles?page=2",
+    "len": 118
+  },
+  "gr_p3.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=3",
+    "final": "https://www.grautogallery.com/vehicles?page=3",
+    "len": 118
+  },
+  "gr_p4.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=4",
+    "final": "https://www.grautogallery.com/vehicles?page=4",
+    "len": 118
+  },
+  "gr_p5.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=5",
+    "final": "https://www.grautogallery.com/vehicles?page=5",
+    "len": 118
+  },
+  "gr_p6.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=6",
+    "final": "https://www.grautogallery.com/vehicles?page=6",
+    "len": 118
+  },
+  "gr_p7.html": {
+    "status": 403,
+    "url": "https://www.grautogallery.com/vehicles?page=7",
+    "final": "https://www.grautogallery.com/vehicles?page=7",
+    "len": 118
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:39:36-07:00",
+  "updated": "2026-12-31T08:44:50-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -493,7 +493,7 @@
         "dealer"
       ],
       "redFlags": "Modified (LS swap, digital dash). Ask for build records. 3.5% fee if paying by card.",
-      "notes": "PRICE CUT on GR Auto Gallery's own site: $39,900 -> $34,900 (Dec 7; https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10). Dec 8: GR site still $34,900; the ClassicCars.com copy now also cut, $40,110 -> $35,110. Stock BW4575, VIN 2GCEK14HXG1189924, frame-off, 5.3 LS swap, 700R4, 4in lift, Metro Detroit. Dec 10: also on eBay as item 147722035509 (https://www.ebay.com/itm/147722035509), GR Auto Gallery Detroit, $34,900 OBO, 124 mi; no price change vs GR's site.",
+      "notes": "PRICE CUT on GR Auto Gallery's own site: $39,900 -> $34,900 (Dec 7; https://www.grautogallery.com/vehicles/bw4575/1986-chevrolet-k-10). Dec 8: GR site still $34,900; the ClassicCars.com copy now also cut, $40,110 -> $35,110. Stock BW4575, VIN 2GCEK14HXG1189924, frame-off, 5.3 LS swap, 700R4, 4in lift, Metro Detroit. Dec 10: also on eBay as item 147722035509 (https://www.ebay.com/itm/147722035509), GR Auto Gallery Detroit, $34,900 OBO, 124 mi; no price change vs GR's site. Dec 31: re-posted on eBay as item 147750651877 (https://www.ebay.com/itm/147750651877), still $34,900.",
       "valueRating": "fair",
       "firstSeen": "2026-10-17T18:21:04-07:00",
       "id": "k10-31"
@@ -6537,58 +6537,6 @@
       "id": "k10-345"
     },
     {
-      "year": 1985,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Scottsdale short bed 4x4, 6.2 diesel, blue/silver",
-      "engine": "6.2L diesel V8",
-      "transmission": "Automatic, 4WD",
-      "price": 34900,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": 72989,
-      "mileageNote": "72,989 shown",
-      "location": "Texas (consignor's home)",
-      "state": "TX",
-      "lat": 31.0,
-      "lng": -99.0,
-      "source": "Classic Car Deals (consignment)",
-      "url": "https://www.classiccardeals.com/vehicles/cbl02505/1985-chevrolet-c-k-10-4wd",
-      "imageUrl": "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156102/1920x1440/1985-chevrolet-c-k-10-4wd",
-      "imageUrls": [
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156102/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156104/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156105/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156107/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156106/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156108/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156109/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156110/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156111/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156112/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156115/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156114/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156113/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156116/1920x1440/1985-chevrolet-c-k-10-4wd",
-        "https://cdn.dealeraccelerate.com/classiccardeals/2/11268/156117/1920x1440/1985-chevrolet-c-k-10-4wd"
-      ],
-      "condition": [
-        "A/C",
-        "power windows and locks",
-        "bedliner",
-        "new 31x10.5 tires",
-        "Sony stereo",
-        "short bed"
-      ],
-      "redFlags": "6.2 non-turbo diesel is slow; check injection pump/glow plugs. Consignment broker (truck at owner's home in TX). Previously cross-listed by a TX dealer at $28,900 (k10-233, removed Nov 27).",
-      "notes": "CCD stock CBL02505 (was old Listing 432378). Relist/still live: this truck was tracked as k10-233 (TX dealer, $28,900, removed Nov 27); the CCD consignment copy is still up at $34,900. Not a brand-new find.",
-      "valueRating": "fair",
-      "firstSeen": "2026-12-12T08:36:00-07:00",
-      "title": "1985 Chevrolet K10 short bed 4x4, 6.2 diesel",
-      "valueReason": "$34,900 is fair-to-high for a clean stock 6.2 diesel K10; it was $28,900 at the TX dealer.",
-      "id": "k10-346"
-    },
-    {
       "year": 1976,
       "make": "Chevrolet",
       "model": "K20",
@@ -7820,7 +7768,7 @@
       "trim": "Custom Deluxe 4x4 Long Bed",
       "engine": "V8 (replaced)",
       "transmission": "4-speed manual (granny gear)",
-      "price": 21000,
+      "price": 19760,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": null,
@@ -7852,10 +7800,11 @@
         "locking hubs"
       ],
       "redFlags": "Located in Mammoth Lakes, CA (high-Sierra snow country) — inspect cab corners, rockers, floor pans, and frame carefully for rust. Replaced V8 with 5-digit odometer (TMU). Seller calls it a 'work horse' for a mechanically minded buyer; verify 3/4-ton upgrade details.",
-      "notes": "VIN CKL146F383770. Gray/tan vinyl, long bed, $21,000 OBO. Formerly owned by 'Flyin' Brian Jones' (featured in Trailer Life magazine). Upgraded to 3/4-ton running gear, granny-gear 4-speed, locking hubs, auxiliary fuel tank, aftermarket wheels.",
-      "valueRating": "fair",
+      "notes": "VIN CKL146F383770. Gray/tan vinyl, long bed, $21,000 OBO. Formerly owned by 'Flyin' Brian Jones' (featured in Trailer Life magazine). Upgraded to 3/4-ton running gear, granny-gear 4-speed, locking hubs, auxiliary fuel tank, aftermarket wheels. Dec 31: price cut $21,000 → $19,760 OBO.",
+      "valueRating": "great",
       "firstSeen": "2026-12-23T08:33:41-07:00",
-      "id": "k10-382"
+      "id": "k10-382",
+      "valueReason": "At $19,760 OBO this is below other current asks for mid-1970s K10s, such as k10-394, a 1974 K10 Silverado asking $26,500 in Tucson. It is a working truck for a mechanically minded buyer."
     },
     {
       "year": 1987,
@@ -7947,7 +7896,7 @@
       "trim": "Silverado 4x4",
       "engine": "383 Stroker V8",
       "transmission": "Not specified",
-      "price": 49500,
+      "price": 39500,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": null,
@@ -7971,10 +7920,11 @@
         "clean title"
       ],
       "redFlags": "No VIN listed, transmission not specified, no mention of A/C or undercarriage/rust details. Ask for VIN, build receipts, and underside photos before making an offer.",
-      "notes": "Buy It Now $49,500 or Best Offer ($500 deposit; listing ends Jan 20, 2027). Claimed complete frame-off, nut-and-bolt restoration; blue cloth bench, chrome trim, rubber bed mat.",
-      "valueRating": "pricey",
+      "notes": "Buy It Now $49,500 or Best Offer ($500 deposit; listing ends Jan 20, 2027). Claimed complete frame-off, nut-and-bolt restoration; blue cloth bench, chrome trim, rubber bed mat. Dec 31: price cut $49,500 → $39,500 or Best Offer.",
+      "valueRating": "fair",
       "firstSeen": "2026-12-24T08:41:46-07:00",
-      "id": "k10-385"
+      "id": "k10-385",
+      "valueReason": "At $39,500, down from $49,500, it is closer to recent sales of 1975 K10s: $35,250 for a 1975 K10 Cheyenne on BaT (Oct 3, 2026). Still a premium unless the frame-off restoration is documented."
     },
     {
       "year": 1972,
@@ -8115,11 +8065,12 @@
         "Ride-Rite air springs",
         "dealer"
       ],
-      "redFlags": "Mileage listed as 0 (exempt/TMU). Repainted tan over original Medium Olive, non-original 454 big block and 8-lug conversion, and no A/C mentioned. Pacific Northwest truck—still inspect cab corners, rockers, bed seams and frame closely for rust.",
-      "notes": "Listed Dec 2026 by Affordable Classics Inc (Gladstone, OR, stock #166269). True 1972 K10 Cheyenne long bed with 454, 4-speed + overdrive (8 forward gears), 4-wheel power discs, 8-lug conversion, triple tanks, SPID label and extensive records. Recent oil change, tune-up and new starter. At $32,500, it looks fairly priced to strong value for a documented 2nd-gen 4x4 Cheyenne if rust-free.",
+      "redFlags": "Dec 31: no price is shown now (Contact Seller); previously $32,500. Mileage listed as 0 (exempt/TMU). Repainted tan over original Medium Olive, non-original 454 big block and 8-lug conversion, and no A/C mentioned. Pacific Northwest truck—still inspect cab corners, rockers, bed seams and frame closely for rust.",
+      "notes": "Listed Dec 2026 by Affordable Classics Inc (Gladstone, OR, stock #166269). True 1972 K10 Cheyenne long bed with 454, 4-speed + overdrive (8 forward gears), 4-wheel power discs, 8-lug conversion, triple tanks, SPID label and extensive records. Recent oil change, tune-up and new starter. At $32,500, it looks fairly priced to strong value for a documented 2nd-gen 4x4 Cheyenne if rust-free. Dec 31: still listed as for sale, but the price is no longer shown (Contact Seller); previously $32,500.",
       "valueRating": "fair",
       "firstSeen": "2026-12-25T08:38:04-07:00",
-      "id": "k10-388"
+      "id": "k10-388",
+      "valueReason": "No asking price shown as of Dec 31, 2026; previously $32,500."
     },
     {
       "year": 1986,
@@ -9249,7 +9200,7 @@
       "trim": "Custom Pickup 4x4, black with red interior",
       "engine": "350ci V8, overhauled over a decade ago",
       "transmission": "Turbo Hydramatic 3-speed automatic / dual-range transfer case",
-      "price": 16000,
+      "price": 22000,
       "priceType": "bid",
       "auctionEnd": "2027-01-06T11:02:00-07:00",
       "mileage": null,
@@ -9290,7 +9241,7 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-30T08:39:36-07:00",
       "city": "Helena",
-      "valueReason": "Current bid is early and well below comparable sales: 1972 K10s sold for $25,025 (Hagerty, Nov 25, 2026) and $25,250 (BaT, Nov 6, 2026). Bidding has a week left.",
+      "valueReason": "Current bid is still below comparable sales: 1972 K10s sold for $25,025 (Hagerty, Nov 25, 2026) and $25,250 (BaT, Nov 6, 2026). Dec 31: bid rose from $16,000 to $22,000.",
       "title": "1970 Chevrolet K10",
       "id": "k10-415"
     },
@@ -9452,7 +9403,7 @@
         "VIN CKL147F485071"
       ],
       "redFlags": "TMU odometer; rust and title not described; plus fees and taxes on the asking price.",
-      "notes": "Posted Dec 30, 2026; about 90 miles from Mesa.",
+      "notes": "Posted Dec 30, 2026; about 90 miles from Mesa. Dec 31: same truck also posted on Facebook Marketplace (Phoenix) at the same $34,895, 96,228 mi, clean title, original paint: https://www.facebook.com/marketplace/item/1507119030791014/",
       "valueRating": "fair",
       "firstSeen": "2026-12-30T08:39:36-07:00",
       "city": "Payson",
@@ -9537,6 +9488,58 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-30T08:39:36-07:00",
       "id": "k10-421"
+    },
+    {
+      "year": 1973,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Cheyenne short bed 4x4 custom build, two-tone Marina Blue and white (titled as 1975)",
+      "engine": "BluePrint Engines 389ci (advertised as 396) SBC stroker, 530 HP, Edelbrock Pro-Flo 4 EFI",
+      "transmission": "Tremec TR-4050 5-speed manual, rebuilt transfer case, 4WD",
+      "price": 45000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Odometer shows 10,000; not verified as total vehicle miles. Seller reports about 10,000 miles on the engine.",
+      "location": "Gillette, WY",
+      "state": "WY",
+      "lat": 44.2911,
+      "lng": -105.5022,
+      "source": "Craigslist",
+      "url": "https://www.craigslist.org/view/d/gillette-1973-chevy-cheyenne-k10-with/mfuwH2bQcTSF4RU2kaTiJJ",
+      "imageUrl": "photos/k10-422/af887d155753.jpg",
+      "imageUrls": [
+        "photos/k10-422/af887d155753.jpg",
+        "photos/k10-422/3251bdb6a4b0.jpg",
+        "photos/k10-422/294af02d7947.jpg",
+        "photos/k10-422/0199a0d4067b.jpg",
+        "photos/k10-422/8d6632b4ae2f.jpg",
+        "photos/k10-422/9609b9d895f0.jpg",
+        "photos/k10-422/ad2348957695.jpg",
+        "photos/k10-422/4c53c49b754f.jpg",
+        "photos/k10-422/bdd7139c51e6.jpg",
+        "photos/k10-422/c5edc75adb22.jpg",
+        "photos/k10-422/3f528213b96d.jpg",
+        "photos/k10-422/8d9fb5e2a45a.jpg",
+        "photos/k10-422/6f3c66f6bbfd.jpg",
+        "photos/k10-422/635389571d09.jpg",
+        "photos/k10-422/465a606db8ea.jpg"
+      ],
+      "condition": [
+        "clean title",
+        "restomod",
+        "4-inch lift",
+        "5-speed manual",
+        "previous rust repair",
+        "replaced floor pan"
+      ],
+      "redFlags": "Built from a 1973 frame, 1975 cab and 1978 bed; clean Wyoming title shows 1975. Seller repaired frame cracking near the steering gearbox with welded braces. Front floor pan was replaced due to rust and rot; light surface rust remains on the frame and underside of the floor pan. Wiper motor broken and removed; A/C needs a recharge. Cash only; no test drives without cash in hand. Seller promises better photos after detailing.",
+      "notes": "New Dec 31 AM. Private seller about 15 minutes south of Gillette, WY, posted on Craigslist Phoenix on Dec 30, 2026. $45,000, reasonable offers welcome. Hedman longtube headers, custom 3-inch exhaust, complete rewiring, 46-gallon bed-mounted fuel cell, Dakota Digital gauges, 33-inch BFG KO2 tires, 4.10 gears, limited-slip rear, new brakes and steering parts, restored Rallye wheels, factory A/C converted to R134a, reproduction interior, repaint with minor chips. Seller says receipts and repair photos are available.",
+      "valueRating": "pricey",
+      "firstSeen": "2026-12-31T08:44:50-07:00",
+      "city": "Gillette",
+      "valueReason": "High relative to sold comps, though the build is extensive. On BaT, a 1975 K10 Cheyenne sold for $35,250 (Oct 3, 2026), a 1976 K10 stepside for $33,000 (Oct 1, 2026), and a 1977 K10 Silverado for $32,500 (Dec 11, 2026). The modified frame and mixed-year title argue for negotiating toward roughly $37,000-$40,000.",
+      "id": "k10-422"
     }
   ],
   "comps": [
@@ -10011,17 +10014,6 @@
     }
   ],
   "removed": [
-    {
-      "id": "k10-10",
-      "year": 1972,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Short Bed 4x4",
-      "lastPrice": 46000,
-      "url": "https://phoenix.craigslist.org/nph/cto/d/scottsdale-1972-chevrolet-10-pick-up/7973517285.html",
-      "reason": "removed (gone/sold elsewhere)",
-      "removedAt": "2026-10-20T13:16:17-07:00"
-    },
     {
       "id": "k10-03",
       "year": 1975,
@@ -12204,6 +12196,17 @@
       "url": "https://www.worldwidevintageautos.com/vehicles/22695/1972-gmc-k1500",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-29T08:34:32-07:00"
+    },
+    {
+      "id": "k10-346",
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Scottsdale short bed 4x4, 6.2 diesel, blue/silver",
+      "lastPrice": 34900,
+      "url": "https://www.classiccardeals.com/vehicles/cbl02505/1985-chevrolet-c-k-10-4wd",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2026-12-31T08:44:50-07:00"
     }
   ]
 }
