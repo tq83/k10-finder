@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T08:44:50-07:00",
+  "updated": "2027-01-01T08:51:53-07:00",
   "listings": [
     {
       "id": "k10-02",
@@ -443,7 +443,7 @@
         "dealer"
       ],
       "redFlags": "Michigan truck: check the cab corners, rockers and frame for rust. Sold as-is; 3.5% fee if paying by card.",
-      "notes": "GR Auto Gallery. White over burgundy cloth bench, 6.5 ft bed. VIN 1GCEK14H1FS195464. ClassicCars.com ask went from $25,900 to $26,110 on Oct 25. GR Auto Gallery's own site still shows $25,900. Dec 2: CC ask cut $26,110 -> $24,110. GR's own inventory list shows no price.",
+      "notes": "GR Auto Gallery. White over burgundy cloth bench, 6.5 ft bed. VIN 1GCEK14H1FS195464. ClassicCars.com ask went from $25,900 to $26,110 on Oct 25. GR Auto Gallery's own site still shows $25,900. Dec 2: CC ask cut $26,110 -> $24,110. GR's own inventory list shows no price. Jan 1: same truck also listed at https://www.ebay.com/itm/147752271110; eBay $22,900 or best offer, $210 below this ClassicCars.com card; GR Auto Gallery stock B6788.",
       "valueRating": "fair",
       "firstSeen": "2026-10-17T18:21:04-07:00",
       "id": "k10-30"
@@ -983,7 +983,7 @@
       "trim": "4x4 (K15)",
       "engine": "Rebuilt 350 V8",
       "transmission": "4-speed automatic (likely overdrive swap)",
-      "price": 26900,
+      "price": 28900,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": 71600,
@@ -1015,7 +1015,7 @@
         "dealer"
       ],
       "redFlags": "Title status not stated. Bed may not be factory.",
-      "notes": "Matte green, saddle interior, power running boards, LED lights.",
+      "notes": "Matte green, saddle interior, power running boards, LED lights. Jan 1: asking price increased from $26,900 to $28,900.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-19T08:41:35-07:00",
       "id": "k10-61"
@@ -1482,7 +1482,7 @@
         "driver-quality paint"
       ],
       "redFlags": "Headlights and gauge lights don't work. Dealer notes some cosmetic paint flaws and says it was never detailed. Long bed. A/C isn't mentioned.",
-      "notes": "Classics & Beyond. VIN CKE142... is a real K10. Dealer says the underbody is exceptionally solid and rust-free, with Rhino-lined bed, PS/PB, and floor-shift transfer case.",
+      "notes": "Classics & Beyond. VIN CKE142... is a real K10. Dealer says the underbody is exceptionally solid and rust-free, with Rhino-lined bed, PS/PB, and floor-shift transfer case. Jan 1: same truck also listed at https://www.classic.com/veh/1971-chevrolet-k10-long-bed-pickup-cke142s130147-45GEg5W/; Classic.com $39,995, no price change; VIN CKE142S130147.",
       "valueRating": "fair",
       "firstSeen": "2026-10-20T18:19:17-07:00",
       "id": "k10-86"
@@ -1530,7 +1530,7 @@
         "retro radio"
       ],
       "redFlags": "Gateway Classic Cars pricing at the top of the range for a long-bed 307 truck. The description is generic, with no restoration or rust details and no A/C mentioned.",
-      "notes": "Gateway St. Louis consignment. VIN KS148... is a real K10. Blue with a blue houndstooth bench. Dec 10: confirmed same truck as Gateway St. Louis stock 10050-STL (https://www.gatewayclassiccars.com/vehicles/stl/10050/1968-chevrolet-k10), 307 V8 / 4-speed per Gateway copies, still $49,000.",
+      "notes": "Gateway St. Louis consignment. VIN KS148... is a real K10. Blue with a blue houndstooth bench. Dec 10: confirmed same truck as Gateway St. Louis stock 10050-STL (https://www.gatewayclassiccars.com/vehicles/stl/10050/1968-chevrolet-k10), 307 V8 / 4-speed per Gateway copies, still $49,000. Jan 1: same truck also listed at https://www.classic.com/veh/1968-chevrolet-k10-long-bed-pickup-ks148s112318-nwJG6P4/; Classic.com $49,000, no price change; VIN fragment KS148S112318.",
       "valueRating": "pricey",
       "firstSeen": "2026-10-20T18:19:17-07:00",
       "id": "k10-87"
@@ -3832,8 +3832,8 @@
         "35in Mickey Thompson Baja Legend MTZ",
         "bed liner"
       ],
-      "redFlags": "Michigan truck, so inspect the frame, cab corners and rockers. Thin dealer copy with no rust or title details. The dealer says 350 but the VIN (1GCEK14H1FS195464) decodes as a 305, so the engine may have been swapped or the copy is wrong.",
-      "notes": "Listed Oct 21. Classic.com showed $26,110; a search snippet showed $25,900 on GR's own site, which blocks fetches (403). Dec 4: price DROP to $23,900 on eBay https://www.ebay.com/itm/147713482652 (VIN match, 1GCEK14H1FS195464), down from $26,110. A short bed 4x4 at this price is in the low part of the band. Dec 13: relisted on eBay as 147723710933 (VIN 1GCEK14H1FS195464 matches, GR Auto Gallery stock B6788 B), same $23,900 OBO, no price change. The seller's (GR Auto Gallery's) eBay feedback includes buyer complaints, so get an independent inspection and check the photos and title carefully before sending a deposit.",
+      "redFlags": "Michigan truck, so inspect the frame, cab corners and rockers. Thin dealer copy with no rust or title details. The dealer says 350 but the VIN (1GCEK14H1FS195464) decodes as a 305, so the engine may have been swapped or the copy is wrong. Current eBay description says 350 V8 while item specifics say 5.0L V8; eBay asks a $500 deposit.",
+      "notes": "Listed Oct 21. Classic.com showed $26,110; a search snippet showed $25,900 on GR's own site, which blocks fetches (403). Dec 4: price DROP to $23,900 on eBay https://www.ebay.com/itm/147713482652 (VIN match, 1GCEK14H1FS195464), down from $26,110. A short bed 4x4 at this price is in the low part of the band. Dec 13: relisted on eBay as 147723710933 (VIN 1GCEK14H1FS195464 matches, GR Auto Gallery stock B6788 B), same $23,900 OBO, no price change. The seller's (GR Auto Gallery's) eBay feedback includes buyer complaints, so get an independent inspection and check the photos and title carefully before sending a deposit. Jan 1: same truck also listed at https://www.ebay.com/itm/147752271110; eBay $22,900 or best offer, same as this card; down $1,000 from the Dec 13 eBay listing at $23,900; GR Auto Gallery stock B6788.",
       "valueRating": "fair",
       "firstSeen": "2026-11-10T08:34:52-07:00",
       "id": "k10-223"
@@ -5016,7 +5016,7 @@
         "clean title"
       ],
       "redFlags": "RELIST of k10-219 (eBay 267848219714 ended Nov 26 with no sale) at the same $48,997 - no price cut. Classic.com dates it to Sep 22, so it has been for sale 2.5+ months (carsforsale says 90+ days). Fourbie's spec box wrongly says RWD; the VIN (1GCEV14K...) is a factory V10 4x4. Heavily modified: 6in Rough Country lift, 22x14 American Force wheels, cowl hood, aftermarket Red Head steering box. Mileage unverified.",
-      "notes": "Skyway Classics stock SN2793, VIN 1GCEV14K1HS108846. TBI 350 / 700R4, 4-wheel power disc, A/C, PW/PL, tilt, dual tanks, lockout hubs, dual Fox shocks + dual Fox steering stabilizer, stainless headers/exhaust, Rhino liner, Pioneer/Kicker stereo, billet door inserts, receiver hitch. Also relisted on eBay as 267855347884 ($48,997 or Best Offer) and on carsforsale.com (listing 113057413). Comps: BaT '87 V10 Silverado $46,000 (11/27), BaT '87 GMC V1500 6.0L $45,000 (8/14), BaT '86 K10 383 $37,500 (11/1). Fair for a lifted 22in-wheel build is about $35-42k; at $48,997 with no movement in 2.5 months, an offer well under ask is reasonable.",
+      "notes": "Skyway Classics stock SN2793, VIN 1GCEV14K1HS108846. TBI 350 / 700R4, 4-wheel power disc, A/C, PW/PL, tilt, dual tanks, lockout hubs, dual Fox shocks + dual Fox steering stabilizer, stainless headers/exhaust, Rhino liner, Pioneer/Kicker stereo, billet door inserts, receiver hitch. Also relisted on eBay as 267855347884 ($48,997 or Best Offer) and on carsforsale.com (listing 113057413). Comps: BaT '87 V10 Silverado $46,000 (11/27), BaT '87 GMC V1500 6.0L $45,000 (8/14), BaT '86 K10 383 $37,500 (11/1). Fair for a lifted 22in-wheel build is about $35-42k; at $48,997 with no movement in 2.5 months, an offer well under ask is reasonable. Jan 1: same truck also listed at https://www.ebay.com/itm/267887194165; eBay $48,997 or best offer, no price change.",
       "valueRating": "pricey",
       "firstSeen": "2026-12-06T08:37:27-07:00",
       "id": "k10-298"
@@ -7060,50 +7060,6 @@
       "title": "1973 Chevrolet K20 4x4, no-rust California truck",
       "city": "Yucaipa",
       "id": "k10-363"
-    },
-    {
-      "year": 1973,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "4x4 (80's front clip swap, 454 V8)",
-      "engine": "454ci V8 (slightly modified)",
-      "transmission": "Fresh TH350 3-speed automatic, NP203 transfer case, 4WD",
-      "price": 33000,
-      "priceType": "ask",
-      "auctionEnd": null,
-      "mileage": null,
-      "mileageNote": "5,000 shown on odometer (likely since build/gauges; Autometer gauges installed, total TMU)",
-      "location": "Ramona, CA",
-      "state": "CA",
-      "lat": 33.042,
-      "lng": -116.868,
-      "source": "Craigslist (San Diego, by owner)",
-      "url": "https://www.craigslist.org/view/d/ramona-1973-chevrolet-k10-4x4/vXNwGovb719Q7nEvUHY21t",
-      "imageUrl": "photos/k10-364/b576ff159fa8.jpg",
-      "imageUrls": [
-        "photos/k10-364/b576ff159fa8.jpg",
-        "photos/k10-364/c80e60f6e4fa.jpg",
-        "photos/k10-364/f4b7fb88bf21.jpg",
-        "photos/k10-364/643b8cc1a515.jpg",
-        "photos/k10-364/c1d05e472d5d.jpg",
-        "photos/k10-364/8e515be0e0a2.jpg",
-        "photos/k10-364/67488fe4a866.jpg",
-        "photos/k10-364/8f85ed5d4130.jpg",
-        "photos/k10-364/a14551e86b54.jpg"
-      ],
-      "condition": [
-        "454 V8",
-        "A/C",
-        "Fresh Paint",
-        "New Suspension",
-        "Autometer Gauges",
-        "Smog Exempt (CA)"
-      ],
-      "redFlags": "Rebuilt title; 1980s front clip swapped onto 1973 body/frame (not period-correct); NP203 full-time transfer case; Odometer 5,000 (TMU, aftermarket Autometer gauges)",
-      "notes": "Posted ~8:00 AM AZ Dec 18 on San Diego Craigslist (Ramona, CA). 1973 K10 4x4 with 80s front clip, slightly modified 454 V8, fresh TH350, NP203, new paint/wheels/suspension/bumpers, Autometer gauges, RetroSound stereo, A/C. Smog-exempt in CA. Rebuilt title + mismatched front clip cap value well below $33k ask (~$20-25k fair).",
-      "valueRating": "pricey",
-      "firstSeen": "2026-12-18T08:40:24-07:00",
-      "id": "k10-364"
     },
     {
       "year": 1985,
@@ -9200,7 +9156,7 @@
       "trim": "Custom Pickup 4x4, black with red interior",
       "engine": "350ci V8, overhauled over a decade ago",
       "transmission": "Turbo Hydramatic 3-speed automatic / dual-range transfer case",
-      "price": 22000,
+      "price": 25000,
       "priceType": "bid",
       "auctionEnd": "2027-01-06T11:02:00-07:00",
       "mileage": null,
@@ -9241,7 +9197,7 @@
       "valueRating": "fair",
       "firstSeen": "2026-12-30T08:39:36-07:00",
       "city": "Helena",
-      "valueReason": "Current bid is still below comparable sales: 1972 K10s sold for $25,025 (Hagerty, Nov 25, 2026) and $25,250 (BaT, Nov 6, 2026). Dec 31: bid rose from $16,000 to $22,000.",
+      "valueReason": "Current bid is still below comparable sales: 1972 K10s sold for $25,025 (Hagerty, Nov 25, 2026) and $25,250 (BaT, Nov 6, 2026). Dec 31: bid rose from $16,000 to $22,000. Jan 1: bid changed from $22,000 to $25,000.",
       "title": "1970 Chevrolet K10",
       "id": "k10-415"
     },
@@ -9381,7 +9337,7 @@
       "trim": "Short bed 4x4, original paint, lifted",
       "engine": "350 V8",
       "transmission": "Manual, 4WD",
-      "price": 34895,
+      "price": 34500,
       "priceType": "ask",
       "auctionEnd": null,
       "mileage": null,
@@ -9392,8 +9348,12 @@
       "lng": -111.3251,
       "source": "Classic.com",
       "url": "https://www.classic.com/veh/1977-chevrolet-k10-short-bed-pickup-ckl147f485071-pGrz0gW/",
-      "imageUrl": "https://images.classic.com/vehicles/0ae7fccae1bff7222e198d7838575c09.jpg?ar=16%3A10&auto=format&fit=crop&h=480&w=768",
+      "imageUrl": "photos/k10-419/bd475e60aa33.jpg",
       "imageUrls": [
+        "photos/k10-419/bd475e60aa33.jpg",
+        "photos/k10-419/351c35f98734.jpg",
+        "photos/k10-419/0dbfc6dc9776.jpg",
+        "photos/k10-419/5a6833a531a6.jpg",
         "https://images.classic.com/vehicles/0ae7fccae1bff7222e198d7838575c09.jpg?ar=16%3A10&auto=format&fit=crop&h=480&w=768"
       ],
       "condition": [
@@ -9402,12 +9362,13 @@
         "interior described as very good for age",
         "VIN CKL147F485071"
       ],
-      "redFlags": "TMU odometer; rust and title not described; plus fees and taxes on the asking price.",
-      "notes": "Posted Dec 30, 2026; about 90 miles from Mesa. Dec 31: same truck also posted on Facebook Marketplace (Phoenix) at the same $34,895, 96,228 mi, clean title, original paint: https://www.facebook.com/marketplace/item/1507119030791014/",
-      "valueRating": "fair",
+      "redFlags": "TMU odometer; rust and modifications not described. Facebook seller reports a clean title and no significant damage. Classic.com price excludes fees and taxes.",
+      "notes": "Posted Dec 30, 2026; about 90 miles from Mesa. Dec 31: same truck also posted on Facebook Marketplace (Phoenix) at the same $34,895, 96,228 mi, clean title, original paint: https://www.facebook.com/marketplace/item/1507119030791014/ Jan 1: same truck also listed at https://www.facebook.com/marketplace/item/1148378071367114/; new Facebook asking price $34,500, down $395 from $34,895.",
+      "valueRating": "pricey",
       "firstSeen": "2026-12-30T08:39:36-07:00",
       "city": "Payson",
-      "id": "k10-419"
+      "id": "k10-419",
+      "valueReason": "Lowered to $34,500 on Facebook Jan 1, still above comparable sales: a lifted 1977 K10 short bed sold for $28,500 (BaT, Nov 29, 2026) and a 1977 K10 Silverado for $32,500 (BaT, Dec 2026). Original paint and the nearby Arizona location add appeal; about $30,000-$32,000 is fairer."
     },
     {
       "year": 1979,
@@ -9540,6 +9501,385 @@
       "city": "Gillette",
       "valueReason": "High relative to sold comps, though the build is extensive. On BaT, a 1975 K10 Cheyenne sold for $35,250 (Oct 3, 2026), a 1976 K10 stepside for $33,000 (Oct 1, 2026), and a 1977 K10 Silverado for $32,500 (Dec 11, 2026). The modified frame and mixed-year title argue for negotiating toward roughly $37,000-$40,000.",
       "id": "k10-422"
+    },
+    {
+      "year": 1972,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom pickup 4x4, metallic green with woodgrain trim",
+      "engine": "402ci V8 (installed 2025), Edelbrock intake, Holley carburetor",
+      "transmission": "TH350 3-speed automatic / dual-range transfer case, 4WD",
+      "price": 17777,
+      "priceType": "bid",
+      "auctionEnd": "2027-01-07T12:57:00-07:00",
+      "mileage": null,
+      "mileageNote": "412 shown on five-digit odometer; true mileage unknown",
+      "location": "Oceanside, CA",
+      "state": "CA",
+      "lat": 33.1959,
+      "lng": -117.3795,
+      "source": "Bring a Trailer",
+      "url": "https://bringatrailer.com/listing/1972-chevrolet-k10-pickup-63/",
+      "imageUrl": "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03713-scaled-copy-2026-12-30-4eo-225d825a375adc34e00b579710652404.jpg",
+      "imageUrls": [
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03713-scaled-copy-2026-12-30-4eo-225d825a375adc34e00b579710652404.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03671-1-scaled-copy-2026-12-30-gq5-0d212114c02854c91f9f7582d0f4136e.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03679-scaled-copy-2026-12-30-8c2-2e7f9dfb88ae84cf2dfe8c4b7645db27.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03717-1-scaled-copy-2026-12-30-wsf-2ff0c53a13d98e42e2b4cd5092953ad8.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03715-1-scaled-copy-2026-12-30-4s3-2ec292ff6c65a96b84072ee3f6100731.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/DSC03746-scaled-copy-2026-12-30-uuc-ebdc1c929edd3af7877541cc5694c8b3.jpg",
+        "https://bringatrailer.com/wp-content/uploads/2026/12/IMG_6156-scaled-copy-2026-12-30-80z-646a0e8871b44bf55768766e3ced0621.jpg"
+      ],
+      "condition": [
+        "clean title",
+        "repaint",
+        "TMU",
+        "early 1967-72",
+        "reserve"
+      ],
+      "redFlags": "True mileage unknown. Listing shows paint blemishes; horn doesn't work, fuel gauge reads backwards, and emergency brake light stays on. Rust condition isn't described.",
+      "notes": "Chassis CKE142S129517. Private seller; clean California title in seller's name. Refurbished before the seller bought it in 2026. Reserve auction. 17-inch wheels, 33-inch tires, A/C, power steering, front discs.",
+      "valueRating": "fair",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Oceanside",
+      "valueReason": "Early current bid. Comparable early trucks: 1972 K10 sold for $25,025 (Hagerty, Nov 25, 2026); 1972 GMC K1500 sold for $31,900 (Mecum, Dec 4, 2026). Roughly $25k-$35k before buyer's premium seems reasonable.",
+      "id": "k10-423"
+    },
+    {
+      "year": 1974,
+      "make": "GMC",
+      "model": "K15 (possible)",
+      "trim": "MAYBE K15 — regular cab short bed, heavily modified off-road build",
+      "engine": "Not stated",
+      "transmission": "Manual",
+      "price": 25000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Listed as 1,000 miles; treated as a placeholder or miles since the build, not total vehicle miles.",
+      "location": "Yorba Linda, CA",
+      "state": "CA",
+      "lat": 33.8886,
+      "lng": -117.8131,
+      "source": "Facebook Marketplace",
+      "url": "https://www.facebook.com/marketplace/item/1594553077065350/",
+      "imageUrl": "photos/k10-424/017e2f95c4f6.jpg",
+      "imageUrls": [
+        "photos/k10-424/017e2f95c4f6.jpg",
+        "photos/k10-424/68dbf50f1269.jpg",
+        "photos/k10-424/e58aeb02b590.jpg",
+        "photos/k10-424/2b0d98e767c6.jpg"
+      ],
+      "condition": [
+        "unconfirmed K15/4x4",
+        "modified",
+        "Dana 44 front axle",
+        "33-inch tires"
+      ],
+      "redFlags": "The listing does not explicitly say K15 or 4x4; 4x4 is inferred from the front Dana 44 and off-road build. Confirm the drivetrain with the seller. Rust, title, and engine not stated. Description appears cut off.",
+      "notes": "New Jan 1. Listed as a 1974 GMC 1500. Bilstein shocks, Atlas springs, shackle reversal, PSC steering, 33-inch BFG KO2 tires, Dana 44 front axle, 12-bolt rear with TruTrac, new Painless wiring, LEDs, new brakes, dual fuel tanks. Seller says more details are in the pictures.",
+      "valueRating": "fair",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Yorba Linda",
+      "valueReason": "Fair for the amount of suspension and driveline work if it is actually a 4x4. A 1977 GMC K1500 Sierra Classic sold for $22,250 and a 1972 GMC K1500 for $31,900. Worth less if it turns out to be 2WD or a converted truck.",
+      "id": "k10-424"
+    },
+    {
+      "year": 1979,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "4x4 pickup, 383 stroker build (relist)",
+      "engine": "383 stroker V8 with Holley EFI",
+      "transmission": "TCI Turbo 350 automatic / NP203 twin-stick transfer case, 4WD",
+      "price": 38000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "5,994 miles shown; seller says these are miles on the engine, not total vehicle miles.",
+      "location": "Puyallup, WA",
+      "state": "WA",
+      "lat": 47.1854,
+      "lng": -122.2929,
+      "source": "eBay Motors",
+      "url": "https://www.ebay.com/itm/198902455782",
+      "imageUrl": "https://i.ebayimg.com/images/g/LCYAAeSwVIxqww96/s-l1600.jpg",
+      "imageUrls": [
+        "https://i.ebayimg.com/images/g/LCYAAeSwVIxqww96/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/xVcAAeSw7bpqwxBV/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/Oh4AAeSwZztqww95/s-l1600.jpg",
+        "https://i.ebayimg.com/images/g/OdgAAeSwkNpqww96/s-l1600.jpg"
+      ],
+      "condition": [
+        "clean title",
+        "modified",
+        "EFI",
+        "lift",
+        "35-inch tires"
+      ],
+      "redFlags": "Relist of k10-244 (previously removed), up $1,000 from its last tracked price of $37,000. Listing price is $38,000 or best offer, but the description says $50,000 or best offer; confirm before sending the $500 deposit. True vehicle mileage unknown. A similar 1979 383/Holley EFI truck is tracked in Fort Lauderdale (k10-105, k10-138); VIN not confirmed between them.",
+      "notes": "Seller says the body is clean and has never needed rust work; slight cosmetic issues; no working audio system. Rough Country suspension, 35-inch tires, digital gauges, A/C. Previous eBay listing: https://www.ebay.com/itm/198768393742",
+      "valueRating": "pricey",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Puyallup",
+      "valueReason": "Pricey for a heavily modified truck. A 1986 K10 with a 383 stroker sold for $37,500 (BaT, Nov 1, 2026), and a 1970 modified K10 sold for $45,750. Roughly $30,000-$35,000 would be a better offer.",
+      "id": "k10-425"
+    },
+    {
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Long bed 4x4",
+      "engine": "305 V8 (as listed by Classic.com)",
+      "transmission": "Not stated; 4WD",
+      "price": 39999,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 22873,
+      "mileageNote": "22,873 miles listed; not independently verified.",
+      "location": "Shelbyville, TN",
+      "state": "TN",
+      "lat": 35.4834,
+      "lng": -86.4603,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1985-chevrolet-k10-long-bed-pickup-1gcek14h0ff3629-4yjlADn/",
+      "imageUrl": "https://images.classic.com/vehicles/4510ac7dadb428ae620b40737fe970f8.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/4510ac7dadb428ae620b40737fe970f8.jpg",
+        "https://images.classic.com/vehicles/b51183588c0af319e5d8ebaf9214377c.jpg",
+        "https://images.classic.com/vehicles/ace8d1375dd84d333add89c99e547c85.jpg"
+      ],
+      "condition": [
+        "long bed",
+        "VIN fragment 1GCEK14H0FF3629"
+      ],
+      "redFlags": "Originally listed Oct 2, 2026. No condition, rust, or title details shown. Confirm availability.",
+      "notes": "New to the dashboard Jan 1; listed on Classic.com Oct 2, 2026. Classic.com price excludes fees and taxes.",
+      "valueRating": "pricey",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Shelbyville",
+      "valueReason": "High for a long-bed 305 truck unless the low mileage and condition are documented. Comparable 1985 K10s sold for about $30,800 (Mecum, Dec 4, 2026) and $35,200 (Barrett-Jackson); fair would be roughly $30,000-$35,000.",
+      "id": "k10-426"
+    },
+    {
+      "year": 1979,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom Deluxe stepside 4x4",
+      "engine": "350 V8",
+      "transmission": "Not stated; 4WD",
+      "price": 39900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 99197,
+      "mileageNote": "99,197 miles listed; not independently verified.",
+      "location": "Bismarck, ND",
+      "state": "ND",
+      "lat": 46.8083,
+      "lng": -100.7837,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1979-chevrolet-k10-customdeluxe-step-side-pickup-c-nwOOzyn/",
+      "imageUrl": "https://images.classic.com/vehicles/24305603fda1fcdddf50bf9ffb8ea98c.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/24305603fda1fcdddf50bf9ffb8ea98c.jpg",
+        "https://images.classic.com/vehicles/952c0ca4213e49fd7b14414ecde48b44.jpg",
+        "https://images.classic.com/vehicles/6d2e8b7092b4f32580eb5f92399552b2.jpg"
+      ],
+      "condition": [
+        "stepside"
+      ],
+      "redFlags": "Originally listed Sep 19, 2026. No condition, rust, or title details shown. North Dakota history makes an underside inspection worthwhile. Confirm availability.",
+      "notes": "New to the dashboard Jan 1; listed on Classic.com Sep 19, 2026. Classic.com price excludes fees and taxes.",
+      "valueRating": "pricey",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Bismarck",
+      "valueReason": "A 1976 K10 Custom Deluxe stepside sold for $33,000 (BaT, Oct 1, 2026). With about 99,000 miles, roughly $30,000-$34,000 is more reasonable unless this truck is exceptionally restored.",
+      "id": "k10-427"
+    },
+    {
+      "year": 1986,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado long bed 4x4, black over black",
+      "engine": "305 V8 (as listed by Classic.com)",
+      "transmission": "Automatic, 4WD",
+      "price": 24999,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Mileage unknown.",
+      "location": "Brainerd, MN",
+      "state": "MN",
+      "lat": 46.358,
+      "lng": -94.2008,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1986-chevrolet-k10-silverado-long-bed-pickup-1gcek-4ayePM4/",
+      "imageUrl": "https://images.classic.com/vehicles/934d97de3edb3195b420ca8e62c611d2.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/934d97de3edb3195b420ca8e62c611d2.jpg",
+        "https://images.classic.com/vehicles/bf23d7cb7adc578e682082ede3f7fcb7.jpg",
+        "https://images.classic.com/vehicles/42d2c8338e7f11874594acf32b6e7f7a.jpg"
+      ],
+      "condition": [
+        "long bed",
+        "modified",
+        "black exterior",
+        "black interior"
+      ],
+      "redFlags": "Mileage unknown. Minnesota truck; rust and title not described. Originally listed Aug 20, 2026; confirm availability.",
+      "notes": "New to the dashboard Jan 1; modified, black exterior and interior. Classic.com price excludes fees and taxes.",
+      "valueRating": "fair",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Brainerd",
+      "valueReason": "Fair to attractive on price if the body and frame are solid. A 1984 K10 Silverado sold for $29,500 and a 1986 GMC K1500 Sierra Classic for $32,500. The unknown mileage, Minnesota location, and an estimated shipping cost to Arizona limit the upside.",
+      "id": "k10-428"
+    },
+    {
+      "year": 1983,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Custom long bed 4x4, red",
+      "engine": "305 V8 (as listed by Classic.com)",
+      "transmission": "Not stated; 4WD",
+      "price": 39995,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 21973,
+      "mileageNote": "21,973 miles listed; not independently verified.",
+      "location": "Jackson, WY",
+      "state": "WY",
+      "lat": 43.4799,
+      "lng": -110.7624,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1983-chevrolet-k10-long-bed-pickup-2gcek14h9d11715-pERq0D4/",
+      "imageUrl": "https://images.classic.com/vehicles/9e35e6b5e35ec351a602536be5c9422d.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/9e35e6b5e35ec351a602536be5c9422d.jpg",
+        "https://images.classic.com/vehicles/1e6665d536b27bd464136cc0176d23bf.jpg",
+        "https://images.classic.com/vehicles/c19cb6f6e678180a1c8d01249c66ebe3.jpg"
+      ],
+      "condition": [
+        "long bed",
+        "red exterior",
+        "VIN fragment 2GCEK14H9D11715"
+      ],
+      "redFlags": "Originally listed Aug 19, 2026. No rust, title, or condition details shown. Confirm availability.",
+      "notes": "New to the dashboard Jan 1; red exterior. Classic.com price excludes fees and taxes.",
+      "valueRating": "pricey",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Jackson",
+      "valueReason": "A 1983 K10 Custom long bed with a 5.3 LS sold for $33,000 at Barrett-Jackson (Jan 20, 2026). This 305 truck would need documented low mileage and excellent condition to approach $40,000; roughly $30,000-$34,000 is fairer.",
+      "id": "k10-429"
+    },
+    {
+      "year": 1985,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado 4x4",
+      "engine": "305 V8 (as listed by Classic.com)",
+      "transmission": "Not stated; 4WD",
+      "price": 39500,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "Mileage unknown.",
+      "location": "Sarasota, FL",
+      "state": "FL",
+      "lat": 27.3364,
+      "lng": -82.5307,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1985-chevrolet-k10-1gcek14h9ff406046-pPKBGXW/",
+      "imageUrl": "https://images.classic.com/vehicles/81c3d5bcd0eab6b276496d965031d670.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/81c3d5bcd0eab6b276496d965031d670.jpg",
+        "https://images.classic.com/vehicles/5c66acd3fb0051d6ecd44886e23c8daa.jpg",
+        "https://images.classic.com/vehicles/335ff5b3e86d8dd62250eb23565bb499.jpg"
+      ],
+      "condition": [
+        "VIN 1GCEK14H9FF406046"
+      ],
+      "redFlags": "Mileage unknown. Originally listed Aug 19, 2026. No condition, rust, or title details shown. Confirm availability.",
+      "notes": "New to the dashboard Jan 1. Classic.com price excludes fees and taxes.",
+      "valueRating": "pricey",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Sarasota",
+      "valueReason": "Pricey with unknown mileage and no condition details. A 1985 K10 sold for about $30,800 at Mecum (Dec 4, 2026), and a 1984 K10 Silverado for $29,500. Roughly $29,000-$33,000 is fairer.",
+      "id": "k10-430"
+    },
+    {
+      "year": 1984,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado 4x4, custom shaved trim, red",
+      "engine": "GM Performance crate 350 V8 (per Classic.com AI summary)",
+      "transmission": "Conflicting: 700R4 automatic per AI summary; manual per specs; 4WD",
+      "price": 27900,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": 25000,
+      "mileageNote": "25,000 miles listed; not independently verified.",
+      "location": "Belville, NC",
+      "state": "NC",
+      "lat": 34.23,
+      "lng": -77.9892,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1984-chevrolet-k10-silverado-2gcek14h7e1144646-peBJDz4/",
+      "imageUrl": "https://images.classic.com/vehicles/37251e5708aa8854548322558fc3459a.jpg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/37251e5708aa8854548322558fc3459a.jpg",
+        "https://images.classic.com/vehicles/6ee2c1b916638c8b94b37e4a084ad982.jpg",
+        "https://images.classic.com/vehicles/a8dea409fc46b9cd7b46f2dbcc18bb48.jpg"
+      ],
+      "condition": [
+        "custom",
+        "red paint",
+        "bucket seats",
+        "VIN 2GCEK14H7E1144646"
+      ],
+      "redFlags": "Listing dates from Sep 16, 2025, more than a year ago; still marked for sale on Jan 1, 2027, but verify it is available. Transmission details conflict. Rust and title not described.",
+      "notes": "New to the dashboard Jan 1; custom truck with shaved trim, red paint, and upgraded bucket seats. Classic.com price excludes fees and taxes.",
+      "valueRating": "fair",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Belville",
+      "valueReason": "Fair if the crate 350 and claimed mileage check out. A 1984 K10 Silverado sold for $29,500 (BaT, Oct 2, 2026); lower auction results, such as $17,000 for a modified 1984 K10, show condition matters.",
+      "id": "k10-431"
+    },
+    {
+      "year": 1973,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "Silverado short bed 4x4, yellow over black",
+      "engine": "Rebuilt 350 V8 (reported)",
+      "transmission": "Automatic, 4WD",
+      "price": 22000,
+      "priceType": "ask",
+      "auctionEnd": null,
+      "mileage": null,
+      "mileageNote": "27,173 miles shown; true mileage unknown.",
+      "location": "Meridian, ID",
+      "state": "ID",
+      "lat": 43.6121,
+      "lng": -116.3915,
+      "source": "Classic.com",
+      "url": "https://www.classic.com/veh/1973-chevrolet-k10-silverado-short-bed-pickup-cky1-n3Mg0Rp/",
+      "imageUrl": "https://images.classic.com/vehicles/ca52a9a2d853603848ed016d999afb02.jpeg",
+      "imageUrls": [
+        "https://images.classic.com/vehicles/ca52a9a2d853603848ed016d999afb02.jpeg",
+        "https://images.classic.com/vehicles/a7a280b6ab96f68bb847c53bc815fcfd.jpeg",
+        "https://images.classic.com/vehicles/bf5d9ba18dea77a47ab3d02b141a795d.jpg"
+      ],
+      "condition": [
+        "short bed",
+        "modified",
+        "yellow exterior",
+        "TMU"
+      ],
+      "redFlags": "Listing dates from Jan 29, 2025 and may be stale, though still marked for sale on Jan 1, 2027. True mileage unknown; rust and title not described.",
+      "notes": "New to the dashboard Jan 1; newer radiator, carburetor, exhaust, and body mounts. Classic.com price excludes fees and taxes.",
+      "valueRating": "great",
+      "firstSeen": "2027-01-01T08:51:53-07:00",
+      "city": "Meridian",
+      "valueReason": "Attractive price for a short-bed Silverado if it is still available and rust-free. A 1973 K10 Cheyenne sold for $27,000 (BaT, Oct 29, 2026). Confirm the listing is current before counting on the savings.",
+      "id": "k10-432"
     }
   ],
   "comps": [
@@ -10014,17 +10354,6 @@
     }
   ],
   "removed": [
-    {
-      "id": "k10-03",
-      "year": 1975,
-      "make": "Chevrolet",
-      "model": "K10",
-      "trim": "Cheyenne 4x4 Long Bed",
-      "lastPrice": 23500,
-      "url": "https://bringatrailer.com/listing/1975-chevrolet-k10-pickup-11-2/",
-      "reason": "removed (gone/sold elsewhere)",
-      "removedAt": "2026-10-20T18:19:17-07:00"
-    },
     {
       "id": "k10-01",
       "year": 1976,
@@ -12207,6 +12536,17 @@
       "url": "https://www.classiccardeals.com/vehicles/cbl02505/1985-chevrolet-c-k-10-4wd",
       "reason": "removed (gone/sold elsewhere)",
       "removedAt": "2026-12-31T08:44:50-07:00"
+    },
+    {
+      "id": "k10-364",
+      "year": 1973,
+      "make": "Chevrolet",
+      "model": "K10",
+      "trim": "4x4 (80's front clip swap, 454 V8)",
+      "lastPrice": 33000,
+      "url": "https://www.craigslist.org/view/d/ramona-1973-chevrolet-k10-4x4/vXNwGovb719Q7nEvUHY21t",
+      "reason": "removed (gone/sold elsewhere)",
+      "removedAt": "2027-01-01T08:51:53-07:00"
     }
   ]
 }
